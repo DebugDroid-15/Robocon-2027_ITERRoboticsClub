@@ -1,0 +1,10 @@
+robot_id: "br"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+source: "IMPL_BRIEF Section B + synthetic 25kg fixture"
+wheel_axis_modes: ["shaft_bore_candidate", "cad_reported_z"]
+wheel_radius_m: 0.0381
+wheel_layout_radius_m: 0.280
+synthetic_fixture_mass_kg:
+  value: 25.0
+  status: "SYNTHETIC_FIXTURE"
+  note: "Artificial fixture mass for Gazebo rigid-body stepping; real BR-27 physical mass (U01) is UNRESOLVED."

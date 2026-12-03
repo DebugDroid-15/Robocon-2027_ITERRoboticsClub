@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_6_vacuum_gripper",
+  "robot_id": "tr",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["No native Gazebo Harmonic vacuum plugin; DetachableJoint synthetic attachment + analytical vacuum model."]
+}

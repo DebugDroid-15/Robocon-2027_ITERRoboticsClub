@@ -1,0 +1,6 @@
+bench_id: "bench_5_jaw_contact"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+joint_e_limits_m: [0.0, 0.110]
+joint_f_limits_m: [-0.110, 0.0]
+test_objects: ["earth_block", "sky_block"]
+source: "IMPL_BRIEF Section 7.3 / 9.1 + synthetic jaw fixture"

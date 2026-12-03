@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bench_6_vacuum_gripper_1795881210",
+  "bench_id": "bench_6_vacuum_gripper",
+  "robot_id": "tr",
+  "physics_engine": "dart",
+  "gazebo_version": "8.11.0",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "iterations": 500,
+  "sim_time_s": 0.5,
+  "wall_elapsed_s": 3.1428,
+  "real_time_factor": 0.1591,
+  "start_time": "2026-11-28T15:53:27.580945+00:00",
+  "end_time": "2026-11-28T15:53:30.723746+00:00",
+  "returncode": 0,
+  "status": "PASS",
+  "known_limitations": [
+    "No native Gazebo Harmonic vacuum plugin; DetachableJoint synthetic attachment + analytical vacuum model."
+  ]
+}

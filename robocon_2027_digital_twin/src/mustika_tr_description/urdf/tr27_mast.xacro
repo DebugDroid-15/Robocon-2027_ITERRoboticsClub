@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_mast" params="prefix parent">
+    <joint name="${prefix}fixed_mast_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}fixed_mast_link"/>
+      <origin xyz="-0.071 0.0 0.356" rpy="0 0 0"/>
+    </joint>
+
+    <link name="${prefix}fixed_mast_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.190 0.462 0.531"/></geometry>
+        <material name="tr_dark_steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.190 0.462 0.531"/></geometry>
+      </collision>
+    </link>
+
+    <!-- Native Joint A: 0 to 0.415 m along +Z -->
+    <joint name="${prefix}mast_joint" type="prismatic">
+      <parent link="${prefix}fixed_mast_link"/>
+      <child link="${prefix}mast_link"/>
+      <origin xyz="0.025 0.0 0.130" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="0.0" upper="0.415" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}mast_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.084 0.442 0.525"/></geometry>
+        <material name="tr_alu_grey"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.084 0.442 0.525"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

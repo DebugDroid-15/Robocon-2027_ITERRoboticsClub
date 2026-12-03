@@ -1,0 +1,34 @@
+# Game Object Registry (SI units)
+# Specifications from IMPL_BRIEF Section 9.1 / E3 (Rulebook V1.1).
+objects:
+  earth_block:
+    model_name: "earth_block"
+    shape: "box"
+    nominal_size_m: [0.350, 0.350, 0.350]
+    size_tolerance_pct: 5.0
+    nominal_mass_kg: 0.600
+    mass_tolerance_pct: 20.0
+    material_note: "Rulebook V1.1 Earth block"
+    source: "IMPL_BRIEF Section 9.1 / E3"
+    status: "SOURCE_VERIFIED"
+
+  sky_block:
+    model_name: "sky_block"
+    shape: "box"
+    nominal_size_m: [0.200, 0.200, 0.200]
+    size_tolerance_pct: 5.0
+    nominal_mass_kg: 0.220
+    mass_tolerance_pct: 20.0
+    material_note: "Corrugated cardboard"
+    source: "IMPL_BRIEF Section 9.1 / E3"
+    status: "SOURCE_VERIFIED"
+
+  mustika_ball:
+    model_name: "mustika_ball"
+    shape: "sphere"
+    nominal_diameter_m: 0.210
+    nominal_mass_kg: 0.270
+    mass_range_kg: [0.260, 0.280]
+    material_note: "Mustika sphere"
+    source: "IMPL_BRIEF Section 9.1 / E3"
+    status: "SOURCE_VERIFIED"

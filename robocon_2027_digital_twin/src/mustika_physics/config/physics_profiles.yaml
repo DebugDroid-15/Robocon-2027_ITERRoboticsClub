@@ -1,0 +1,12 @@
+profiles:
+  fixture_dart_1ms:
+    fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+    physics_engine: "dart"
+    step_size_s: 0.001
+    real_time_factor: 1.0
+    gravity_m_s2: [0.0, 0.0, -9.80665]
+    source: "Checkpoint 1 & 6 baseline"
+    calibration_status: "uncalibrated_fixture"
+    limitations:
+      - "Synthetic inertial/friction test-fixture values; not verified robot dynamics."
+      - "DART does not guarantee ODE-style mu2 anisotropic roller friction."

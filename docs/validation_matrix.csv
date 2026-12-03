@@ -1,0 +1,10 @@
+artifact_id,test_method,expected,observed,uncertainty,timestamp,source_hash,disposition
+ENG_LIB_HASH,sha256_manifest,538_files_hashed,538_files_hashed_0_missing_imgs,0,2026-12-03T10:59:00+05:30,docs/asset-manifest.csv,PASS
+PART_FINDER_463,csv_image_pdf_check,340_BR_123_TR_valid,340_BR_123_TR_0_missing,0,2026-12-03T10:59:00+05:30,Part_Finder.csv,PASS
+SCHEMAS_DRAFT2020,validate_schemas.py,all_schemas_and_12_params_valid,all_valid,0,2026-12-03T09:42:00+05:30,scripts/validate_schemas.py,PASS
+PYTEST_SUITE_63,pytest,63_passed,63_passed_0_failed,0,2026-12-03T09:42:00+05:30,pytest.ini,PASS
+GZ_DUAL_BOT_RENDER,gz_gui_screenshot,BR27_and_TR27_visible_in_arena,both_robots_and_game_objects_rendered,visual,2026-12-03T10:02:50+05:30,robocon_2027_arena_with_bots.png,PASS_WITH_LIMITATIONS
+TR27_GZ_ODOM,control_test.launch.py,odom_displacement_on_cmd_vel,DELTA_X=-0.8390m_21_odom_20_js,sign_inverted_vs_cmd,2026-11-29T00:03:00+05:30,control_test_world.sdf,PASS_WITH_LIMITATIONS
+PCB_H7_SHIELD,kicad_connectivity_review,clean_erc_drc_and_routing,25_unconnected_incomplete_erc_drc,P0_only,2026-12-03T10:56:00+05:30,README_Presentation.txt,BLOCKED
+RULEBOOK_V1_1,rule_source_audit,official_scoring_rules_verified,4_official_pdfs_missing,N/A,2026-11-28T22:37:00+05:30,rule_source_audit.md,BLOCKED
+LEVEL_C_PHYSICAL,physical_hardware_test,weighed_bom_and_hardware_runs,not_performed,N/A,2026-12-03T10:59:00+05:30,N/A,NOT_PERFORMED

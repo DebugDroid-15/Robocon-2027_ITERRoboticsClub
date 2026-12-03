@@ -1,0 +1,6 @@
+bench_id: "bench_7_climbing_stability"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+front_climb_stroke_m: 0.332
+rear_serial_stage_stroke_m: 0.175
+step_height_m: 0.150
+source: "IMPL_BRIEF Section B / E3 + synthetic stability fixture"

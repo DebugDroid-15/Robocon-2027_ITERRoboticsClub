@@ -1,0 +1,25 @@
+# TR-27 Component Provenance (Checkpoint 3)
+robot_id: "TR-27"
+model_mode: "visual_only_kinematic_demo"
+inertial_status: "UNRESOLVED"
+components:
+  - component_id: "TR_CHASSIS"
+    geometry: { type: "visual_proxy", source: "TR_cad.json / IMPL_BRIEF Section A", status: "PROVISIONAL_PROXY" }
+    collision: { available: true, type: "simplified_box_proxy", status: "PROVISIONAL_PROXY" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "TR_MECANUM_WHEELS"
+    geometry: { type: "cylinder_proxy", source: "IMPL_BRIEF Section B (152mm); timeline 286/294 roller overlap excluded", status: "PROVISIONAL_PROXY" }
+    collision: { available: true, type: "cylinder_proxy", status: "PROVISIONAL_PROXY" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "TR_MAST_CARRIAGE_BOOM_WRIST"
+    geometry: { type: "visual_proxy", source: "IMPL_BRIEF Section A/B", status: "PROVISIONAL_PROXY" }
+    collision: { available: true, type: "simplified_box_proxy", status: "PROVISIONAL_PROXY" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "TR_VACUUM_HEAD_5_CUPS"
+    geometry: { type: "cylinder_proxy_4x38mm_1x78mm", source: "IMPL_BRIEF Section 8.4", status: "PROVISIONAL_PROXY" }
+    collision: { available: false, status: "UNRESOLVED" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "TR_BALL_QUILL"
+    geometry: { type: "cylinder_proxy", source: "IMPL_BRIEF Section 8.5", status: "PROVISIONAL_PROXY" }
+    collision: { available: false, status: "UNRESOLVED" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }

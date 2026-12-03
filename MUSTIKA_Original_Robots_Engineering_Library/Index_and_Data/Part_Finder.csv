@@ -1,0 +1,464 @@
+﻿ID,volume,catalogue_page,position,component,body,quantity,card_material,card_mass_g,volume_cm3,size_local_XYZ_mm,source_dossier_page,image
+BR-001,2,2,left,6061-T6 pocketed chassis | CNC plate,T6 baseplate | main profile,1,Aluminum 6061,3631.49631,1344.99863,510.000 / 546.000 / 7.000,49,Images/BR/02_Part_Views/BR-001.jpg
+BR-002,2,2,right,6061-T6 pocketed chassis | CNC plate,Short nose ribs and transverse mast tie / 1,1,Steel,193.0786,24.596,86.000 / 11.000 / 26.000,50,Images/BR/02_Part_Views/BR-002.jpg
+BR-003,2,3,left,6061-T6 pocketed chassis | CNC plate,Short nose ribs and transverse mast tie / 2,1,Steel,303.7008,38.688,16.000 / 93.000 / 26.000,51,Images/BR/02_Part_Views/BR-003.jpg
+BR-004,2,3,right,6061-T6 pocketed chassis | CNC plate,Short nose ribs and transverse mast tie / 3,1,Steel,303.7008,38.688,16.000 / 93.000 / 26.000,52,Images/BR/02_Part_Views/BR-004.jpg
+BR-005,2,4,left,6061-T6 pocketed chassis | CNC plate,Short nose ribs and transverse mast tie / 4,1,Steel,193.0786,24.596,86.000 / 11.000 / 26.000,53,Images/BR/02_Part_Views/BR-005.jpg
+BR-006,2,4,right,Battery and controls | mechanical reservations,Battery tray | removable,1,Steel,1279.6285,163.01,244.000 / 135.000 / 5.000,54,Images/BR/02_Part_Views/BR-006.jpg
+BR-007,2,5,left,Battery and controls | mechanical reservations,At most 24 V nominal battery pack | envelope,1,Steel,13004.31,1656.6,212.000 / 119.000 / 66.000,55,Images/BR/02_Part_Views/BR-007.jpg
+BR-008,2,5,right,Battery and controls | mechanical reservations,Battery saddle straps / 1,1,Steel,123.4805,15.73,226.000 / 14.000 / 5.000,56,Images/BR/02_Part_Views/BR-008.jpg
+BR-009,2,6,left,Battery and controls | mechanical reservations,Battery saddle straps / 2,1,Steel,123.4805,15.73,226.000 / 14.000 / 5.000,57,Images/BR/02_Part_Views/BR-009.jpg
+BR-010,2,6,right,Battery and controls | mechanical reservations,Pi 5 and STM32 control stack | envelope / 1,1,Steel,297.5778,37.908,98.000 / 10.000 / 39.000,58,Images/BR/02_Part_Views/BR-010.jpg
+BR-011,2,7,left,Battery and controls | mechanical reservations,Pi 5 and STM32 control stack | envelope / 2,1,Steel,1440.1296,183.456,98.000 / 49.000 / 39.000,59,Images/BR/02_Part_Views/BR-011.jpg
+BR-012,2,7,right,Battery and controls | mechanical reservations,Hardwired E-stop location | bezel and mount,1,Steel,215.73882,27.48265,54.000 / 54.000 / 12.000,60,Images/BR/02_Part_Views/BR-012.jpg
+BR-013,2,8,left,Battery and controls | mechanical reservations,Red E-stop cap | placeholder,1,Steel,165.82394,21.12407,41.000 / 41.000 / 16.000,61,Images/BR/02_Part_Views/BR-013.jpg
+BR-014,2,8,right,Pneumatics | reserved packaging only,Purpose-built reservoir reservation | max 600 kPa system,1,Steel,10517.42789,1339.79973,206.000 / 91.000 / 91.000,62,Images/BR/02_Part_Views/BR-014.jpg
+BR-015,2,9,left,Pneumatics | reserved packaging only,Reservoir saddles | preliminary,1,Steel,566.7072,72.192,188.000 / 56.000 / 7.000,63,Images/BR/02_Part_Views/BR-015.jpg
+BR-016,2,9,right,Pneumatics | reserved packaging only,5-2 valves and regulator envelope,1,Steel,831.472,105.92,84.000 / 40.000 / 32.000,64,Images/BR/02_Part_Views/BR-016.jpg
+BR-017,2,10,left,Belt elevator | fixed gantry,Open gantry uprights / 1,1,Steel,4265.376,543.36,60.000 / 56.000 / 566.000,65,Images/BR/02_Part_Views/BR-017.jpg
+BR-018,2,10,right,Belt elevator | fixed gantry,Open gantry uprights / 2,1,Steel,4265.376,543.36,60.000 / 56.000 / 566.000,66,Images/BR/02_Part_Views/BR-018.jpg
+BR-019,2,11,left,Belt elevator | fixed gantry,Fixed rear gantry tie,1,Steel,605.7688,77.168,362.000 / 8.000 / 27.000,67,Images/BR/02_Part_Views/BR-019.jpg
+BR-020,2,11,right,Belt elevator | fixed gantry,Left rear brace,1,Steel,345.92595,44.067,6.000 / 97.000 / 183.000,68,Images/BR/02_Part_Views/BR-020.jpg
+BR-021,2,12,left,Belt elevator | fixed gantry,Right rear brace,1,Steel,345.92595,44.067,6.000 / 97.000 / 183.000,69,Images/BR/02_Part_Views/BR-021.jpg
+BR-022,2,12,right,Belt elevator | fixed gantry,Relieved gantry mounting feet | rail clearance / 1,1,Steel,181.14472,23.07576,72.000 / 67.000 / 5.000,70,Images/BR/02_Part_Views/BR-022.jpg
+BR-023,2,13,left,Belt elevator | fixed gantry,Relieved gantry mounting feet | rail clearance / 2,1,Steel,181.14472,23.07576,72.000 / 67.000 / 5.000,71,Images/BR/02_Part_Views/BR-023.jpg
+BR-024,2,13,right,Belt elevator | fixed gantry,Mast home sensor bracket | fixed-side mount,1,Steel,16.13175,2.055,39.000 / 11.000 / 5.000,72,Images/BR/02_Part_Views/BR-024.jpg
+BR-025,2,14,left,Belt elevator | fixed gantry,Mast stow sensor | reserved housing,1,Steel,25.8736,3.296,16.000 / 14.000 / 16.000,73,Images/BR/02_Part_Views/BR-025.jpg
+BR-026,2,14,right,NEMA 23 with 5-1 reducer and guarded GT2 drive,Stepper frame | 57 mm nominal,1,Steel,1657.4019,211.134,57.000 / 66.000 / 57.000,74,Images/BR/02_Part_Views/BR-026.jpg
+BR-027,2,15,left,NEMA 23 with 5-1 reducer and guarded GT2 drive,Stepper support | tied to rear plate,1,Steel,351.99192,44.83973,78.000 / 8.000 / 74.000,75,Images/BR/02_Part_Views/BR-027.jpg
+BR-028,2,15,right,NEMA 23 with 5-1 reducer and guarded GT2 drive,Reducer envelope,1,Steel,908.72704,115.76141,56.000 / 47.000 / 56.000,76,Images/BR/02_Part_Views/BR-028.jpg
+BR-029,2,16,left,NEMA 23 with 5-1 reducer and guarded GT2 drive,Drive pulley pitch reference and front idler,1,Steel,68.80612,8.76511,38.197 / 8.000 / 38.197,77,Images/BR/02_Part_Views/BR-029.jpg
+BR-030,2,16,right,NEMA 23 with 5-1 reducer and guarded GT2 drive,Belt lower run guard | service removable,1,Steel,149.57116,19.05365,68.000 / 5.000 / 59.000,78,Images/BR/02_Part_Views/BR-030.jpg
+BR-031,2,17,left,NEMA 23 with 5-1 reducer and guarded GT2 drive,Rear motor support uprights / 1,1,Steel,101.108,12.88,8.000 / 24.000 / 70.000,79,Images/BR/02_Part_Views/BR-031.jpg
+BR-032,2,17,right,NEMA 23 with 5-1 reducer and guarded GT2 drive,Rear motor support uprights / 2,1,Steel,101.108,12.88,8.000 / 24.000 / 70.000,80,Images/BR/02_Part_Views/BR-032.jpg
+BR-033,2,18,left,Livox and RealSense | sensor packaging,Rear LiDAR post | hollow,1,Steel,1362.5088,173.568,35.000 / 35.000 / 452.000,81,Images/BR/02_Part_Views/BR-033.jpg
+BR-034,2,18,right,Livox and RealSense | sensor packaging,LiDAR top plate,1,Steel,206.70552,26.33191,74.000 / 73.000 / 5.000,82,Images/BR/02_Part_Views/BR-034.jpg
+BR-035,2,19,left,Livox and RealSense | sensor packaging,Livox Mid-360 | 65 x 65 x 60 enclosure,1,Steel,1943.817,247.62,65.000 / 65.000 / 60.000,83,Images/BR/02_Part_Views/BR-035.jpg
+BR-036,2,19,right,Livox and RealSense | sensor packaging,LiDAR mast pedestal to base | square tube,1,Steel,229.0944,29.184,35.000 / 35.000 / 76.000,84,Images/BR/02_Part_Views/BR-036.jpg
+BR-037,2,20,left,Livox and RealSense | sensor packaging,LiDAR pedestal mounting flange,1,Steel,86.54495,11.02483,47.000 / 50.000 / 5.000,85,Images/BR/02_Part_Views/BR-037.jpg
+BR-038,3,2,left,Front climb | bolted feet and braced guide frames,M5 outrigger riser pair | four-through-hole pattern / 1,1,Steel,204.57338,26.0603,38.000 / 36.000 / 21.000,86,Images/BR/02_Part_Views/BR-038.jpg
+BR-039,3,2,right,Front climb | bolted feet and braced guide frames,M5 outrigger riser pair | four-through-hole pattern / 2,1,Steel,204.57338,26.0603,38.000 / 36.000 / 21.000,87,Images/BR/02_Part_Views/BR-039.jpg
+BR-040,3,3,left,Front climb | bolted feet and braced guide frames,Inboard bolted outrigger blanks | left and right / 1,1,Steel,601.44111,76.6167,189.000 / 116.000 / 9.000,88,Images/BR/02_Part_Views/BR-040.jpg
+BR-041,3,3,right,Front climb | bolted feet and braced guide frames,Inboard bolted outrigger blanks | left and right / 2,1,Steel,601.44111,76.6167,189.000 / 116.000 / 9.000,89,Images/BR/02_Part_Views/BR-041.jpg
+BR-042,3,4,left,Front climb | bolted feet and braced guide frames,Closed sills | 32 x 24 x 3 tube to bolted feet / 1,1,Steel,367.38,46.8,32.000 / 156.000 / 24.000,90,Images/BR/02_Part_Views/BR-042.jpg
+BR-043,3,4,right,Front climb | bolted feet and braced guide frames,Closed sills | 32 x 24 x 3 tube to bolted feet / 2,1,Steel,367.38,46.8,32.000 / 156.000 / 24.000,91,Images/BR/02_Part_Views/BR-043.jpg
+BR-044,3,5,left,Front climb | bolted feet and braced guide frames,Continuous posts | 32 x 42 x 3 hollow sections / 1,1,Steel,1245.8892,158.712,32.000 / 42.000 / 389.000,92,Images/BR/02_Part_Views/BR-044.jpg
+BR-045,3,5,right,Front climb | bolted feet and braced guide frames,Continuous posts | 32 x 42 x 3 hollow sections / 2,1,Steel,1245.8892,158.712,32.000 / 42.000 / 389.000,93,Images/BR/02_Part_Views/BR-045.jpg
+BR-046,3,6,left,Front climb | bolted feet and braced guide frames,Port inboard diagonal plate | mitered abutments,1,Steel,181.37425,23.105,5.000 / 87.000 / 210.000,94,Images/BR/02_Part_Views/BR-046.jpg
+BR-047,3,6,right,Front climb | bolted feet and braced guide frames,Port outboard diagonal plate | mitered abutments,1,Steel,181.37425,23.105,5.000 / 87.000 / 210.000,95,Images/BR/02_Part_Views/BR-047.jpg
+BR-048,3,7,left,Front climb | bolted feet and braced guide frames,Port guide backplate | full height,1,Steel,1059.15485,134.92419,6.000 / 48.000 / 471.000,96,Images/BR/02_Part_Views/BR-048.jpg
+BR-049,3,7,right,Front climb | bolted feet and braced guide frames,Starboard inboard diagonal plate | mitered abutments,1,Steel,181.37425,23.105,5.000 / 87.000 / 210.000,97,Images/BR/02_Part_Views/BR-049.jpg
+BR-050,3,8,left,Front climb | bolted feet and braced guide frames,Starboard outboard diagonal plate | mitered abutments,1,Steel,181.37425,23.105,5.000 / 87.000 / 210.000,98,Images/BR/02_Part_Views/BR-050.jpg
+BR-051,3,8,right,Front climb | bolted feet and braced guide frames,Starboard guide backplate | full height,1,Steel,1059.15485,134.92419,6.000 / 48.000 / 471.000,99,Images/BR/02_Part_Views/BR-051.jpg
+BR-052,3,9,left,Front climb | bolted feet and braced guide frames,Four T-section tracks | outward facing / 1,1,Steel,438.1276,55.81243,11.000 / 14.000 / 462.000,100,Images/BR/02_Part_Views/BR-052.jpg
+BR-053,3,9,right,Front climb | bolted feet and braced guide frames,Four T-section tracks | outward facing / 2,1,Steel,438.1276,55.81243,11.000 / 14.000 / 462.000,101,Images/BR/02_Part_Views/BR-053.jpg
+BR-054,3,10,left,Front climb | bolted feet and braced guide frames,Four T-section tracks | outward facing / 3,1,Steel,438.1276,55.81243,11.000 / 14.000 / 462.000,102,Images/BR/02_Part_Views/BR-054.jpg
+BR-055,3,10,right,Front climb | bolted feet and braced guide frames,Four T-section tracks | outward facing / 4,1,Steel,438.1276,55.81243,11.000 / 14.000 / 462.000,103,Images/BR/02_Part_Views/BR-055.jpg
+BR-056,3,11,left,Front climb | bolted feet and braced guide frames,Lower pneumatic adapter lug | pin-axis datum / 1,1,Steel,31.85161,4.05753,19.000 / 39.000 / 6.000,104,Images/BR/02_Part_Views/BR-056.jpg
+BR-057,3,11,right,Front climb | bolted feet and braced guide frames,Lower pneumatic adapter lug | pin-axis datum / 2,1,Steel,31.85161,4.05753,19.000 / 39.000 / 6.000,105,Images/BR/02_Part_Views/BR-057.jpg
+BR-058,3,12,left,Front climb | bolted feet and braced guide frames,Upper pneumatic adapter lug | pin-axis datum / 1,1,Steel,31.85161,4.05753,19.000 / 39.000 / 6.000,106,Images/BR/02_Part_Views/BR-058.jpg
+BR-059,3,12,right,Front climb | bolted feet and braced guide frames,Upper pneumatic adapter lug | pin-axis datum / 2,1,Steel,31.85161,4.05753,19.000 / 39.000 / 6.000,107,Images/BR/02_Part_Views/BR-059.jpg
+BR-060,3,13,left,Front climb | bolted feet and braced guide frames,Port home sensor bracket | rear edge of fixed backplate,1,Steel,35.28575,4.495,31.000 / 29.000 / 5.000,108,Images/BR/02_Part_Views/BR-060.jpg
+BR-061,3,13,right,Front climb | bolted feet and braced guide frames,Port home sensor envelope | 2 mm home gap,1,Steel,12.4501,1.586,10.000 / 13.000 / 13.000,109,Images/BR/02_Part_Views/BR-061.jpg
+BR-062,3,14,left,Front climb | bolted feet and braced guide frames,Starboard home sensor bracket | rear edge of fixed backplate,1,Steel,35.28575,4.495,31.000 / 29.000 / 5.000,110,Images/BR/02_Part_Views/BR-062.jpg
+BR-063,3,14,right,Front climb | bolted feet and braced guide frames,Starboard home sensor envelope | 2 mm home gap,1,Steel,12.4501,1.586,10.000 / 13.000 / 13.000,111,Images/BR/02_Part_Views/BR-063.jpg
+BR-064,3,15,left,Front climb | bolted feet and braced guide frames,Stowed mechanical travel stops | two pad faces / 1,1,Steel,12.31194,1.5684,17.000 / 30.000 / 6.000,112,Images/BR/02_Part_Views/BR-064.jpg
+BR-065,3,15,right,Front climb | bolted feet and braced guide frames,Stowed mechanical travel stops | two pad faces / 2,1,Steel,12.31194,1.5684,17.000 / 30.000 / 6.000,113,Images/BR/02_Part_Views/BR-065.jpg
+BR-066,3,16,left,Front climb | bolted feet and braced guide frames,Port Stowed stop mounting boss,1,Steel,7.10489,0.90508,11.300 / 8.000 / 12.000,114,Images/BR/02_Part_Views/BR-066.jpg
+BR-067,3,16,right,Front climb | bolted feet and braced guide frames,Port Stowed stop screw | nominal head,1,Steel,1.20841,0.15394,4.000 / 7.000 / 7.000,115,Images/BR/02_Part_Views/BR-067.jpg
+BR-068,3,17,left,Front climb | bolted feet and braced guide frames,Port Stowed stop screw | nominal shank,1,Steel,1.08701,0.13847,11.300 / 3.950 / 3.950,116,Images/BR/02_Part_Views/BR-068.jpg
+BR-069,3,17,right,Front climb | bolted feet and braced guide frames,Port Stowed stop screw | thread core,1,Steel,0.34092,0.04343,5.400 / 3.200 / 3.200,117,Images/BR/02_Part_Views/BR-069.jpg
+BR-070,3,18,left,Front climb | bolted feet and braced guide frames,Starboard Stowed stop mounting boss,1,Steel,7.10489,0.90508,11.300 / 8.000 / 12.000,118,Images/BR/02_Part_Views/BR-070.jpg
+BR-071,3,18,right,Front climb | bolted feet and braced guide frames,Starboard Stowed stop screw | nominal head,1,Steel,1.20841,0.15394,4.000 / 7.000 / 7.000,119,Images/BR/02_Part_Views/BR-071.jpg
+BR-072,3,19,left,Front climb | bolted feet and braced guide frames,Starboard Stowed stop screw | nominal shank,1,Steel,1.08701,0.13847,11.300 / 3.950 / 3.950,120,Images/BR/02_Part_Views/BR-072.jpg
+BR-073,3,19,right,Front climb | bolted feet and braced guide frames,Starboard Stowed stop screw | thread core,1,Steel,0.34092,0.04343,5.400 / 3.200 / 3.200,121,Images/BR/02_Part_Views/BR-073.jpg
+BR-074,3,20,left,Front climb | bolted feet and braced guide frames,Bottom mechanical travel stops | two pad faces / 1,1,Steel,12.31194,1.5684,17.000 / 30.000 / 6.000,122,Images/BR/02_Part_Views/BR-074.jpg
+BR-075,3,20,right,Front climb | bolted feet and braced guide frames,Bottom mechanical travel stops | two pad faces / 2,1,Steel,12.31194,1.5684,17.000 / 30.000 / 6.000,123,Images/BR/02_Part_Views/BR-075.jpg
+BR-076,3,21,left,Front climb | bolted feet and braced guide frames,Port Bottom stop mounting boss,1,Steel,7.81453,0.99548,11.300 / 8.000 / 13.000,124,Images/BR/02_Part_Views/BR-076.jpg
+BR-077,3,21,right,Front climb | bolted feet and braced guide frames,Port Bottom stop screw | nominal head,1,Steel,1.20841,0.15394,4.000 / 7.000 / 7.000,125,Images/BR/02_Part_Views/BR-077.jpg
+BR-078,3,22,left,Front climb | bolted feet and braced guide frames,Port Bottom stop screw | nominal shank,1,Steel,1.08701,0.13847,11.300 / 3.950 / 3.950,126,Images/BR/02_Part_Views/BR-078.jpg
+BR-079,3,22,right,Front climb | bolted feet and braced guide frames,Port Bottom stop screw | thread core,1,Steel,0.34092,0.04343,5.400 / 3.200 / 3.200,127,Images/BR/02_Part_Views/BR-079.jpg
+BR-080,3,23,left,Front climb | bolted feet and braced guide frames,Starboard Bottom stop mounting boss,1,Steel,7.81453,0.99548,11.300 / 8.000 / 13.000,128,Images/BR/02_Part_Views/BR-080.jpg
+BR-081,3,23,right,Front climb | bolted feet and braced guide frames,Starboard Bottom stop screw | nominal head,1,Steel,1.20841,0.15394,4.000 / 7.000 / 7.000,129,Images/BR/02_Part_Views/BR-081.jpg
+BR-082,3,24,left,Front climb | bolted feet and braced guide frames,Starboard Bottom stop screw | nominal shank,1,Steel,1.08701,0.13847,11.300 / 3.950 / 3.950,130,Images/BR/02_Part_Views/BR-082.jpg
+BR-083,3,24,right,Front climb | bolted feet and braced guide frames,Starboard Bottom stop screw | thread core,1,Steel,0.34092,0.04343,5.400 / 3.200 / 3.200,131,Images/BR/02_Part_Views/BR-083.jpg
+BR-084,4,2,left,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 1,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,132,Images/BR/02_Part_Views/BR-084.jpg
+BR-085,4,2,right,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 2,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,133,Images/BR/02_Part_Views/BR-085.jpg
+BR-086,4,3,left,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 3,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,134,Images/BR/02_Part_Views/BR-086.jpg
+BR-087,4,3,right,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 4,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,135,Images/BR/02_Part_Views/BR-087.jpg
+BR-088,4,4,left,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 5,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,136,Images/BR/02_Part_Views/BR-088.jpg
+BR-089,4,4,right,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 6,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,137,Images/BR/02_Part_Views/BR-089.jpg
+BR-090,4,5,left,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 7,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,138,Images/BR/02_Part_Views/BR-090.jpg
+BR-091,4,5,right,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 8,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,139,Images/BR/02_Part_Views/BR-091.jpg
+BR-092,4,6,left,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 9,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,140,Images/BR/02_Part_Views/BR-092.jpg
+BR-093,4,6,right,Recessed M4 guide mounting screws | 20 positions,Port M4 screw heads | nominal / 10,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,141,Images/BR/02_Part_Views/BR-093.jpg
+BR-094,4,7,left,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 1,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,142,Images/BR/02_Part_Views/BR-094.jpg
+BR-095,4,7,right,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 2,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,143,Images/BR/02_Part_Views/BR-095.jpg
+BR-096,4,8,left,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 3,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,144,Images/BR/02_Part_Views/BR-096.jpg
+BR-097,4,8,right,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 4,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,145,Images/BR/02_Part_Views/BR-097.jpg
+BR-098,4,9,left,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 5,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,146,Images/BR/02_Part_Views/BR-098.jpg
+BR-099,4,9,right,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 6,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,147,Images/BR/02_Part_Views/BR-099.jpg
+BR-100,4,10,left,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 7,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,148,Images/BR/02_Part_Views/BR-100.jpg
+BR-101,4,10,right,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 8,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,149,Images/BR/02_Part_Views/BR-101.jpg
+BR-102,4,11,left,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 9,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,150,Images/BR/02_Part_Views/BR-102.jpg
+BR-103,4,11,right,Recessed M4 guide mounting screws | 20 positions,Port M4 shank envelope | guide clamp / 10,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,151,Images/BR/02_Part_Views/BR-103.jpg
+BR-104,4,12,left,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 1,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,152,Images/BR/02_Part_Views/BR-104.jpg
+BR-105,4,12,right,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 2,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,153,Images/BR/02_Part_Views/BR-105.jpg
+BR-106,4,13,left,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 3,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,154,Images/BR/02_Part_Views/BR-106.jpg
+BR-107,4,13,right,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 4,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,155,Images/BR/02_Part_Views/BR-107.jpg
+BR-108,4,14,left,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 5,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,156,Images/BR/02_Part_Views/BR-108.jpg
+BR-109,4,14,right,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 6,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,157,Images/BR/02_Part_Views/BR-109.jpg
+BR-110,4,15,left,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 7,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,158,Images/BR/02_Part_Views/BR-110.jpg
+BR-111,4,15,right,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 8,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,159,Images/BR/02_Part_Views/BR-111.jpg
+BR-112,4,16,left,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 9,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,160,Images/BR/02_Part_Views/BR-112.jpg
+BR-113,4,16,right,Recessed M4 guide mounting screws | 20 positions,Port screw thread cores | thread form omitted / 10,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,161,Images/BR/02_Part_Views/BR-113.jpg
+BR-114,5,2,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 1,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,162,Images/BR/02_Part_Views/BR-114.jpg
+BR-115,5,2,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 2,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,163,Images/BR/02_Part_Views/BR-115.jpg
+BR-116,5,3,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 3,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,164,Images/BR/02_Part_Views/BR-116.jpg
+BR-117,5,3,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 4,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,165,Images/BR/02_Part_Views/BR-117.jpg
+BR-118,5,4,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 5,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,166,Images/BR/02_Part_Views/BR-118.jpg
+BR-119,5,4,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 6,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,167,Images/BR/02_Part_Views/BR-119.jpg
+BR-120,5,5,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 7,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,168,Images/BR/02_Part_Views/BR-120.jpg
+BR-121,5,5,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 8,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,169,Images/BR/02_Part_Views/BR-121.jpg
+BR-122,5,6,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 9,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,170,Images/BR/02_Part_Views/BR-122.jpg
+BR-123,5,6,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 screw heads | nominal / 10,1,Steel,0.96425,0.12283,4.000 / 7.000 / 7.000,171,Images/BR/02_Part_Views/BR-123.jpg
+BR-124,5,7,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 1,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,172,Images/BR/02_Part_Views/BR-124.jpg
+BR-125,5,7,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 2,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,173,Images/BR/02_Part_Views/BR-125.jpg
+BR-126,5,8,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 3,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,174,Images/BR/02_Part_Views/BR-126.jpg
+BR-127,5,8,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 4,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,175,Images/BR/02_Part_Views/BR-127.jpg
+BR-128,5,9,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 5,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,176,Images/BR/02_Part_Views/BR-128.jpg
+BR-129,5,9,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 6,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,177,Images/BR/02_Part_Views/BR-129.jpg
+BR-130,5,10,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 7,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,178,Images/BR/02_Part_Views/BR-130.jpg
+BR-131,5,10,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 8,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,179,Images/BR/02_Part_Views/BR-131.jpg
+BR-132,5,11,left,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 9,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,180,Images/BR/02_Part_Views/BR-132.jpg
+BR-133,5,11,right,Recessed M4 guide mounting screws | 20 positions,Starboard M4 shank envelope | guide clamp / 10,1,Steel,0.64932,0.08272,6.750 / 3.950 / 3.950,181,Images/BR/02_Part_Views/BR-133.jpg
+BR-134,5,12,left,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 1,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,182,Images/BR/02_Part_Views/BR-134.jpg
+BR-135,5,12,right,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 2,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,183,Images/BR/02_Part_Views/BR-135.jpg
+BR-136,5,13,left,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 3,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,184,Images/BR/02_Part_Views/BR-136.jpg
+BR-137,5,13,right,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 4,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,185,Images/BR/02_Part_Views/BR-137.jpg
+BR-138,5,14,left,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 5,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,186,Images/BR/02_Part_Views/BR-138.jpg
+BR-139,5,14,right,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 6,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,187,Images/BR/02_Part_Views/BR-139.jpg
+BR-140,5,15,left,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 7,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,188,Images/BR/02_Part_Views/BR-140.jpg
+BR-141,5,15,right,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 8,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,189,Images/BR/02_Part_Views/BR-141.jpg
+BR-142,5,16,left,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 9,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,190,Images/BR/02_Part_Views/BR-142.jpg
+BR-143,5,16,right,Recessed M4 guide mounting screws | 20 positions,Starboard screw thread cores | thread form omitted / 10,1,Steel,0.33145,0.04222,5.250 / 3.200 / 3.200,191,Images/BR/02_Part_Views/BR-143.jpg
+BR-144,6,2,left,Rear powered support jack mounts | L2 concept,Rear outer guide tubes / 1,1,Steel,1301.5614,165.804,44.000 / 44.000 / 337.000,192,Images/BR/02_Part_Views/BR-144.jpg
+BR-145,6,2,right,Rear powered support jack mounts | L2 concept,Rear outer guide tubes / 2,1,Steel,1301.5614,165.804,44.000 / 44.000 / 337.000,193,Images/BR/02_Part_Views/BR-145.jpg
+BR-146,6,3,left,Rear powered support jack mounts | L2 concept,Rear support mounting links / 1,1,Steel,96.0212,12.232,26.000 / 44.000 / 11.000,194,Images/BR/02_Part_Views/BR-146.jpg
+BR-147,6,3,right,Rear powered support jack mounts | L2 concept,Rear support mounting links / 2,1,Steel,96.0212,12.232,26.000 / 44.000 / 11.000,195,Images/BR/02_Part_Views/BR-147.jpg
+BR-148,6,4,left,Rear powered support jack mounts | L2 concept,Rear drive caps | actuator envelopes / 1,1,Steel,129.7448,16.528,46.000 / 46.000 / 8.000,196,Images/BR/02_Part_Views/BR-148.jpg
+BR-149,6,4,right,Rear powered support jack mounts | L2 concept,Rear drive caps | actuator envelopes / 2,1,Steel,129.7448,16.528,46.000 / 46.000 / 8.000,197,Images/BR/02_Part_Views/BR-149.jpg
+BR-150,6,5,left,Rear powered support jack mounts | L2 concept,Relieved rear crossbeam ahead of roller sweep,1,Steel,751.245,95.7,350.000 / 25.000 / 11.000,198,Images/BR/02_Part_Views/BR-150.jpg
+BR-151,6,5,right,Rear powered support jack mounts | L2 concept,Rear jack mounting tabs / 1,1,Steel,58.0272,7.392,42.000 / 11.000 / 16.000,199,Images/BR/02_Part_Views/BR-151.jpg
+BR-152,6,6,left,Rear powered support jack mounts | L2 concept,Rear jack mounting tabs / 2,1,Steel,58.0272,7.392,42.000 / 11.000 / 16.000,200,Images/BR/02_Part_Views/BR-152.jpg
+BR-153,6,6,right,Rear powered support jack mounts | L2 concept,Rear fixed guide wear liners | pair / 1,1,Steel,22.10403,2.8158,38.000 / 38.000 / 20.000,201,Images/BR/02_Part_Views/BR-153.jpg
+BR-154,6,7,left,Rear powered support jack mounts | L2 concept,Rear fixed guide wear liners | pair / 2,1,Steel,22.10403,2.8158,38.000 / 38.000 / 20.000,202,Images/BR/02_Part_Views/BR-154.jpg
+BR-155,6,7,right,Rear powered support jack mounts | L2 concept,Rear jack home sensor | reserved housing pair / 1,1,Steel,14.9464,1.904,8.000 / 18.000 / 14.000,203,Images/BR/02_Part_Views/BR-155.jpg
+BR-156,6,8,left,Rear powered support jack mounts | L2 concept,Rear jack home sensor | reserved housing pair / 2,1,Steel,14.9464,1.904,8.000 / 18.000 / 14.000,204,Images/BR/02_Part_Views/BR-156.jpg
+BR-157,6,8,right,Rear powered support jack mounts | L2 concept,Rear bolt-on home sensor side brackets / 1,1,Steel,7.065,0.9,10.000 / 18.000 / 5.000,205,Images/BR/02_Part_Views/BR-157.jpg
+BR-158,6,9,left,Rear powered support jack mounts | L2 concept,Rear bolt-on home sensor side brackets / 2,1,Steel,7.065,0.9,10.000 / 18.000 / 5.000,206,Images/BR/02_Part_Views/BR-158.jpg
+BR-159,6,9,right,Drive 1 | Rhino candidate envelope,Candidate BLDC envelope | vendor drawing required,1,Steel,1725.2416,219.776,101.000 / 48.000 / 48.000,207,Images/BR/02_Part_Views/BR-159.jpg
+BR-160,6,10,left,Drive 1 | Rhino candidate envelope,Gearhead flange | mounting holes indicative only,1,Steel,121.92647,15.53203,8.000 / 53.000 / 53.000,208,Images/BR/02_Part_Views/BR-160.jpg
+BR-161,6,10,right,Drive 1 | Rhino candidate envelope,Shaft envelope,1,Steel,34.62475,4.4108,39.000 / 12.000 / 12.000,209,Images/BR/02_Part_Views/BR-161.jpg
+BR-162,6,11,left,Drive 1 | Rhino candidate envelope,Top saddle to underside of plate,1,Steel,118.064,15.04,70.000 / 44.000 / 5.000,210,Images/BR/02_Part_Views/BR-162.jpg
+BR-163,6,11,right,Drive 1 | Rhino candidate envelope,Drive shaft bearing | 12 mm nominal bore,1,Steel,5.52418,0.70372,8.000 / 16.000 / 16.000,211,Images/BR/02_Part_Views/BR-163.jpg
+BR-164,6,12,left,Drive 2 | Rhino candidate envelope,Candidate BLDC envelope | vendor drawing required,1,Steel,1725.2416,219.776,101.000 / 48.000 / 48.000,212,Images/BR/02_Part_Views/BR-164.jpg
+BR-165,6,12,right,Drive 2 | Rhino candidate envelope,Gearhead flange | mounting holes indicative only,1,Steel,121.92647,15.53203,8.000 / 53.000 / 53.000,213,Images/BR/02_Part_Views/BR-165.jpg
+BR-166,6,13,left,Drive 2 | Rhino candidate envelope,Shaft envelope,1,Steel,34.62475,4.4108,39.000 / 12.000 / 12.000,214,Images/BR/02_Part_Views/BR-166.jpg
+BR-167,6,13,right,Drive 2 | Rhino candidate envelope,Top saddle to underside of plate,1,Steel,118.064,15.04,70.000 / 44.000 / 5.000,215,Images/BR/02_Part_Views/BR-167.jpg
+BR-168,6,14,left,Drive 2 | Rhino candidate envelope,Drive shaft bearing | 12 mm nominal bore,1,Steel,5.52418,0.70372,8.000 / 16.000 / 16.000,216,Images/BR/02_Part_Views/BR-168.jpg
+BR-169,6,14,right,Drive 3 | Rhino candidate envelope,Candidate BLDC envelope | vendor drawing required,1,Steel,1725.2416,219.776,101.000 / 48.000 / 48.000,217,Images/BR/02_Part_Views/BR-169.jpg
+BR-170,6,15,left,Drive 3 | Rhino candidate envelope,Gearhead flange | mounting holes indicative only,1,Steel,121.92647,15.53203,8.000 / 53.000 / 53.000,218,Images/BR/02_Part_Views/BR-170.jpg
+BR-171,6,15,right,Drive 3 | Rhino candidate envelope,Shaft envelope,1,Steel,34.62475,4.4108,39.000 / 12.000 / 12.000,219,Images/BR/02_Part_Views/BR-171.jpg
+BR-172,6,16,left,Drive 3 | Rhino candidate envelope,Top saddle to underside of plate,1,Steel,118.064,15.04,70.000 / 44.000 / 5.000,220,Images/BR/02_Part_Views/BR-172.jpg
+BR-173,6,16,right,Drive 3 | Rhino candidate envelope,Drive shaft bearing | 12 mm nominal bore,1,Steel,5.52418,0.70372,8.000 / 16.000 / 16.000,221,Images/BR/02_Part_Views/BR-173.jpg
+BR-174,6,17,left,Drive 4 | Rhino candidate envelope,Candidate BLDC envelope | vendor drawing required,1,Steel,1725.2416,219.776,101.000 / 48.000 / 48.000,222,Images/BR/02_Part_Views/BR-174.jpg
+BR-175,6,17,right,Drive 4 | Rhino candidate envelope,Gearhead flange | mounting holes indicative only,1,Steel,121.92647,15.53203,8.000 / 53.000 / 53.000,223,Images/BR/02_Part_Views/BR-175.jpg
+BR-176,6,18,left,Drive 4 | Rhino candidate envelope,Shaft envelope,1,Steel,34.62475,4.4108,39.000 / 12.000 / 12.000,224,Images/BR/02_Part_Views/BR-176.jpg
+BR-177,6,18,right,Drive 4 | Rhino candidate envelope,Top saddle to underside of plate,1,Steel,118.064,15.04,70.000 / 44.000 / 5.000,225,Images/BR/02_Part_Views/BR-177.jpg
+BR-178,6,19,left,Drive 4 | Rhino candidate envelope,Drive shaft bearing | 12 mm nominal bore,1,Steel,5.52418,0.70372,8.000 / 16.000 / 16.000,226,Images/BR/02_Part_Views/BR-178.jpg
+BR-179,7,2,left,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 1,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,227,Images/BR/02_Part_Views/BR-179.jpg
+BR-180,7,2,right,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 2,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,228,Images/BR/02_Part_Views/BR-180.jpg
+BR-181,7,3,left,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 3,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,229,Images/BR/02_Part_Views/BR-181.jpg
+BR-182,7,3,right,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 4,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,230,Images/BR/02_Part_Views/BR-182.jpg
+BR-183,7,4,left,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 5,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,231,Images/BR/02_Part_Views/BR-183.jpg
+BR-184,7,4,right,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 6,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,232,Images/BR/02_Part_Views/BR-184.jpg
+BR-185,7,5,left,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 7,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,233,Images/BR/02_Part_Views/BR-185.jpg
+BR-186,7,5,right,Eight M5 x 50 fastener stacks | front outriggers,M5 shanks | 50 mm under head / 8,1,Steel,7.70672,0.98175,5.000 / 5.000 / 50.000,234,Images/BR/02_Part_Views/BR-186.jpg
+BR-187,7,6,left,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 1,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,235,Images/BR/02_Part_Views/BR-187.jpg
+BR-188,7,6,right,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 2,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,236,Images/BR/02_Part_Views/BR-188.jpg
+BR-189,7,7,left,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 3,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,237,Images/BR/02_Part_Views/BR-189.jpg
+BR-190,7,7,right,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 4,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,238,Images/BR/02_Part_Views/BR-190.jpg
+BR-191,7,8,left,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 5,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,239,Images/BR/02_Part_Views/BR-191.jpg
+BR-192,7,8,right,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 6,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,240,Images/BR/02_Part_Views/BR-192.jpg
+BR-193,7,9,left,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 7,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,241,Images/BR/02_Part_Views/BR-193.jpg
+BR-194,7,9,right,Eight M5 x 50 fastener stacks | front outriggers,Socket heads | simplified ISO 4762 / 8,1,Steel,1.68338,0.21444,8.500 / 8.500 / 5.000,242,Images/BR/02_Part_Views/BR-194.jpg
+BR-195,7,10,left,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 1,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,243,Images/BR/02_Part_Views/BR-195.jpg
+BR-196,7,10,right,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 2,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,244,Images/BR/02_Part_Views/BR-196.jpg
+BR-197,7,11,left,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 3,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,245,Images/BR/02_Part_Views/BR-197.jpg
+BR-198,7,11,right,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 4,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,246,Images/BR/02_Part_Views/BR-198.jpg
+BR-199,7,12,left,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 5,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,247,Images/BR/02_Part_Views/BR-199.jpg
+BR-200,7,12,right,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 6,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,248,Images/BR/02_Part_Views/BR-200.jpg
+BR-201,7,13,left,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 7,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,249,Images/BR/02_Part_Views/BR-201.jpg
+BR-202,7,13,right,Eight M5 x 50 fastener stacks | front outriggers,Lower washers | M5 ISO 7089 / 8,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,250,Images/BR/02_Part_Views/BR-202.jpg
+BR-203,7,14,left,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 1,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,251,Images/BR/02_Part_Views/BR-203.jpg
+BR-204,7,14,right,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 2,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,252,Images/BR/02_Part_Views/BR-204.jpg
+BR-205,7,15,left,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 3,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,253,Images/BR/02_Part_Views/BR-205.jpg
+BR-206,7,15,right,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 4,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,254,Images/BR/02_Part_Views/BR-206.jpg
+BR-207,7,16,left,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 5,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,255,Images/BR/02_Part_Views/BR-207.jpg
+BR-208,7,16,right,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 6,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,256,Images/BR/02_Part_Views/BR-208.jpg
+BR-209,7,17,left,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 7,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,257,Images/BR/02_Part_Views/BR-209.jpg
+BR-210,7,17,right,Eight M5 x 50 fastener stacks | front outriggers,Upper washers | M5 ISO 7089 / 8,1,Steel,0.44335,0.05648,10.000 / 10.000 / 1.000,258,Images/BR/02_Part_Views/BR-210.jpg
+BR-211,7,18,left,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 1,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,259,Images/BR/02_Part_Views/BR-211.jpg
+BR-212,7,18,right,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 2,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,260,Images/BR/02_Part_Views/BR-212.jpg
+BR-213,7,19,left,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 3,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,261,Images/BR/02_Part_Views/BR-213.jpg
+BR-214,7,19,right,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 4,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,262,Images/BR/02_Part_Views/BR-214.jpg
+BR-215,7,20,left,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 5,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,263,Images/BR/02_Part_Views/BR-215.jpg
+BR-216,7,20,right,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 6,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,264,Images/BR/02_Part_Views/BR-216.jpg
+BR-217,7,21,left,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 7,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,265,Images/BR/02_Part_Views/BR-217.jpg
+BR-218,7,21,right,Eight M5 x 50 fastener stacks | front outriggers,M5 prevailing-torque nuts | simplified 8 mm AF / 8,1,Steel,1.68574,0.21474,8.000 / 9.238 / 6.000,266,Images/BR/02_Part_Views/BR-218.jpg
+BR-219,8,2,left,02 | Moving cascade mast and MGN12 rails,Moving lift tubes | stock sections / 1,1,Steel,2858.7816,364.176,44.000 / 45.000 / 562.000,267,Images/BR/02_Part_Views/BR-219.jpg
+BR-220,8,2,right,02 | Moving cascade mast and MGN12 rails,Moving lift tubes | stock sections / 2,1,Steel,2858.7816,364.176,44.000 / 45.000 / 562.000,268,Images/BR/02_Part_Views/BR-220.jpg
+BR-221,8,3,left,02 | Moving cascade mast and MGN12 rails,600 mm MGN12 rails | twin profiles / 1,1,Steel,452.16,57.6,12.000 / 8.000 / 600.000,269,Images/BR/02_Part_Views/BR-221.jpg
+BR-222,8,3,right,02 | Moving cascade mast and MGN12 rails,600 mm MGN12 rails | twin profiles / 2,1,Steel,452.16,57.6,12.000 / 8.000 / 600.000,270,Images/BR/02_Part_Views/BR-222.jpg
+BR-223,8,4,left,02 | Moving cascade mast and MGN12 rails,Head crossmember | rail retention flange,1,Steel,3339.0603,425.358,346.000 / 46.000 / 27.000,271,Images/BR/02_Part_Views/BR-223.jpg
+BR-224,8,4,right,02 | Moving cascade mast and MGN12 rails,Moving GT2 pulley and clamp bracket | concept,1,Steel,60.20536,7.66947,38.197 / 7.000 / 38.197,272,Images/BR/02_Part_Views/BR-224.jpg
+BR-225,8,5,left,02 | Moving cascade mast and MGN12 rails,Belt idler bracket | bolted to the moving bridge,1,Steel,259.5681,33.066,68.000 / 15.000 / 33.000,273,Images/BR/02_Part_Views/BR-225.jpg
+BR-226,8,5,right,02 | Moving cascade mast and MGN12 rails,Belt attachment plates | mounted to idler bracket / 1,1,Steel,27.39282,3.48953,18.000 / 8.000 / 27.000,274,Images/BR/02_Part_Views/BR-226.jpg
+BR-227,8,6,left,02 | Moving cascade mast and MGN12 rails,Belt attachment plates | mounted to idler bracket / 2,1,Steel,27.39282,3.48953,18.000 / 8.000 / 27.000,275,Images/BR/02_Part_Views/BR-227.jpg
+BR-228,8,6,right,02 | Moving cascade mast and MGN12 rails,Mast stow target flag | moving,1,Steel,3.5168,0.448,16.000 / 7.000 / 4.000,276,Images/BR/02_Part_Views/BR-228.jpg
+BR-229,8,7,left,03 | Elevator carriage and gripper reach,Carriage backplate with lightening slots,1,Steel,1147.40407,146.16612,340.000 / 8.000 / 70.000,277,Images/BR/02_Part_Views/BR-229.jpg
+BR-230,8,7,right,03 | Elevator carriage and gripper reach,Four MGN12H slide blocks | catalog envelopes / 1,1,Steel,134.71542,17.1612,27.000 / 14.000 / 45.400,278,Images/BR/02_Part_Views/BR-230.jpg
+BR-231,8,8,left,03 | Elevator carriage and gripper reach,Four MGN12H slide blocks | catalog envelopes / 2,1,Steel,134.71542,17.1612,27.000 / 14.000 / 45.400,279,Images/BR/02_Part_Views/BR-231.jpg
+BR-232,8,8,right,03 | Elevator carriage and gripper reach,Four MGN12H slide blocks | catalog envelopes / 3,1,Steel,134.71542,17.1612,27.000 / 14.000 / 45.400,280,Images/BR/02_Part_Views/BR-232.jpg
+BR-233,8,9,left,03 | Elevator carriage and gripper reach,Four MGN12H slide blocks | catalog envelopes / 4,1,Steel,134.71542,17.1612,27.000 / 14.000 / 45.400,281,Images/BR/02_Part_Views/BR-233.jpg
+BR-234,8,9,right,03 | Elevator carriage and gripper reach,Spaced cantilever boom | hollow weldment,1,Steel,2049.164,261.04,72.000 / 251.000 / 42.000,282,Images/BR/02_Part_Views/BR-234.jpg
+BR-235,8,10,left,03 | Elevator carriage and gripper reach,Port arm braces,1,Steel,208.8414,26.604,6.000 / 192.000 / 60.000,283,Images/BR/02_Part_Views/BR-235.jpg
+BR-236,8,10,right,03 | Elevator carriage and gripper reach,Starboard arm braces,1,Steel,208.8414,26.604,6.000 / 192.000 / 60.000,284,Images/BR/02_Part_Views/BR-236.jpg
+BR-237,8,11,left,03 | Elevator carriage and gripper reach,Front wrist drive housing | envelope,1,Steel,1139.01597,145.09758,84.000 / 37.000 / 84.000,285,Images/BR/02_Part_Views/BR-237.jpg
+BR-238,8,11,right,03 | Elevator carriage and gripper reach,Wrist bearing face,1,Steel,6.68173,0.85118,68.000 / 1.000 / 68.000,286,Images/BR/02_Part_Views/BR-238.jpg
+BR-239,8,12,left,03 | Elevator carriage and gripper reach,Shouldered reach bushing | rectangular running bore,1,Steel,174.94772,22.28633,59.500 / 16.000 / 59.500,287,Images/BR/02_Part_Views/BR-239.jpg
+BR-240,8,12,right,RealSense D435i | moving mount and envelope,Camera mounting shelf,1,Steel,138.16,17.6,102.000 / 35.000 / 5.000,288,Images/BR/02_Part_Views/BR-240.jpg
+BR-241,8,13,left,RealSense D435i | moving mount and envelope,Depth camera | approximate 90 mm housing,1,Steel,376.1406,47.916,90.000 / 22.000 / 25.000,289,Images/BR/02_Part_Views/BR-241.jpg
+BR-242,8,13,right,RealSense D435i | moving mount and envelope,Depth camera face,1,Steel,24.22743,3.0863,86.000 / 2.000 / 21.000,290,Images/BR/02_Part_Views/BR-242.jpg
+BR-243,8,14,left,04 | Rotating dual-range gripper | drive frame,Roll spindle,1,Steel,55.05835,7.0138,31.500 / 9.000 / 31.500,291,Images/BR/02_Part_Views/BR-243.jpg
+BR-244,8,14,right,04 | Rotating dual-range gripper | drive frame,Roll flange and jaw carrier web,1,Steel,1186.05753,151.09013,426.000 / 7.000 / 69.000,292,Images/BR/02_Part_Views/BR-244.jpg
+BR-245,8,15,left,04 | Rotating dual-range gripper | drive frame,Upper and lower linear jaw guides / 1,1,Steel,385.749,49.14,420.000 / 13.000 / 9.000,293,Images/BR/02_Part_Views/BR-245.jpg
+BR-246,8,15,right,04 | Rotating dual-range gripper | drive frame,Upper and lower linear jaw guides / 2,1,Steel,293.56621,37.39697,420.000 / 13.000 / 8.000,294,Images/BR/02_Part_Views/BR-246.jpg
+BR-247,8,16,left,04 | Rotating dual-range gripper | drive frame,Floating jaw carriage guide cap,1,Steel,359.844,45.84,420.000 / 22.000 / 5.000,295,Images/BR/02_Part_Views/BR-247.jpg
+BR-248,8,16,right,04 | Rotating dual-range gripper | drive frame,Cylinder trunnions | pair / 1,1,Steel,54.97946,7.00375,20.000 / 16.000 / 26.000,296,Images/BR/02_Part_Views/BR-248.jpg
+BR-249,8,17,left,04 | Rotating dual-range gripper | drive frame,Cylinder trunnions | pair / 2,1,Steel,54.97946,7.00375,20.000 / 16.000 / 26.000,297,Images/BR/02_Part_Views/BR-249.jpg
+BR-250,8,17,right,04 | Rotating dual-range gripper | drive frame,Left Janatics envelope | 16 mm bore,1,Steel,140.07733,17.84425,71.000 / 24.000 / 24.000,298,Images/BR/02_Part_Views/BR-250.jpg
+BR-251,8,18,left,04 | Rotating dual-range gripper | drive frame,Left 6 mm piston rod | illustrative position,1,Steel,10.65377,1.35717,48.000 / 6.000 / 6.000,299,Images/BR/02_Part_Views/BR-251.jpg
+BR-252,8,18,right,04 | Rotating dual-range gripper | drive frame,Right Janatics envelope | 16 mm bore,1,Steel,140.07733,17.84425,71.000 / 24.000 / 24.000,300,Images/BR/02_Part_Views/BR-252.jpg
+BR-253,8,19,left,04 | Rotating dual-range gripper | drive frame,Right 6 mm piston rod | illustrative position,1,Steel,10.65377,1.35717,48.000 / 6.000 / 6.000,301,Images/BR/02_Part_Views/BR-253.jpg
+BR-254,8,19,right,04 | Rotating dual-range gripper | drive frame,Input pinions | 10 mm pitch radius concept / 1,1,Steel,9.8646,1.25664,20.000 / 4.000 / 20.000,302,Images/BR/02_Part_Views/BR-254.jpg
+BR-255,8,20,left,04 | Rotating dual-range gripper | drive frame,Input pinions | 10 mm pitch radius concept / 2,1,Steel,9.8646,1.25664,20.000 / 4.000 / 20.000,303,Images/BR/02_Part_Views/BR-255.jpg
+BR-256,8,20,right,04 | Rotating dual-range gripper | drive frame,Output pinions | 22 mm pitch radius concept / 1,1,Steel,80.79108,10.29186,44.000 / 7.000 / 44.000,304,Images/BR/02_Part_Views/BR-256.jpg
+BR-257,8,21,left,04 | Rotating dual-range gripper | drive frame,Output pinions | 22 mm pitch radius concept / 2,1,Steel,80.79108,10.29186,44.000 / 7.000 / 44.000,305,Images/BR/02_Part_Views/BR-257.jpg
+BR-258,8,21,right,04 | Rotating dual-range gripper | drive frame,Jaw rack shield,1,Steel,133.58762,17.01753,312.000 / 4.000 / 14.000,306,Images/BR/02_Part_Views/BR-258.jpg
+BR-259,8,22,left,04 | Rotating dual-range gripper | drive frame,Raised actuator bridge struts / 1,1,Steel,57.9173,7.378,18.000 / 15.000 / 31.000,307,Images/BR/02_Part_Views/BR-259.jpg
+BR-260,8,22,right,04 | Rotating dual-range gripper | drive frame,Raised actuator bridge struts / 2,1,Steel,57.9173,7.378,18.000 / 15.000 / 31.000,308,Images/BR/02_Part_Views/BR-260.jpg
+BR-261,8,23,left,04 | Rotating dual-range gripper | drive frame,Janatics rod-end gland | pair,1,Steel,23.2529,2.96215,7.000 / 24.000 / 24.000,309,Images/BR/02_Part_Views/BR-261.jpg
+BR-262,8,23,right,04 | Rotating dual-range gripper | drive frame,Janatics rod-end gland | opposite,1,Steel,23.2529,2.96215,7.000 / 24.000 / 24.000,310,Images/BR/02_Part_Views/BR-262.jpg
+BR-263,9,2,left,Left jaw | guided parallel slide,Left high and low slider shoes / 1,1,Steel,107.06615,13.639,47.000 / 23.000 / 13.000,311,Images/BR/02_Part_Views/BR-263.jpg
+BR-264,9,2,right,Left jaw | guided parallel slide,Left high and low slider shoes / 2,1,Steel,98.5803,12.558,47.000 / 23.000 / 12.000,312,Images/BR/02_Part_Views/BR-264.jpg
+BR-265,9,3,left,Left jaw | guided parallel slide,Left distal jaw | steel finger,1,Steel,286.9646,36.556,8.000 / 99.000 / 94.000,313,Images/BR/02_Part_Views/BR-265.jpg
+BR-266,9,3,right,Left jaw | guided parallel slide,Left silicone contact pad | cardboard or Mustika,1,Steel,114.924,14.64,5.000 / 60.000 / 50.000,314,Images/BR/02_Part_Views/BR-266.jpg
+BR-267,9,4,left,Left jaw | guided parallel slide,Left output rack envelope,1,Steel,32.5775,4.15,106.000 / 8.000 / 5.000,315,Images/BR/02_Part_Views/BR-267.jpg
+BR-268,9,4,right,Left jaw | guided parallel slide,Left offset rack riser | clears actuator,1,Steel,45.0119,5.734,7.000 / 9.000 / 94.000,316,Images/BR/02_Part_Views/BR-268.jpg
+BR-269,9,5,left,Left jaw | guided parallel slide,Left upper rack link | envelope,1,Steel,5.4322,0.692,7.000 / 25.000 / 4.000,317,Images/BR/02_Part_Views/BR-269.jpg
+BR-270,9,5,right,Left jaw | guided parallel slide,Left compact rack spacer,1,Steel,0.41213,0.0525,7.000 / 1.500 / 5.000,318,Images/BR/02_Part_Views/BR-270.jpg
+BR-271,9,6,left,Right jaw | guided parallel slide,Right high and low slider shoes / 1,1,Steel,107.06615,13.639,47.000 / 23.000 / 13.000,319,Images/BR/02_Part_Views/BR-271.jpg
+BR-272,9,6,right,Right jaw | guided parallel slide,Right high and low slider shoes / 2,1,Steel,98.5803,12.558,47.000 / 23.000 / 12.000,320,Images/BR/02_Part_Views/BR-272.jpg
+BR-273,9,7,left,Right jaw | guided parallel slide,Right distal jaw | steel finger,1,Steel,286.9646,36.556,8.000 / 99.000 / 94.000,321,Images/BR/02_Part_Views/BR-273.jpg
+BR-274,9,7,right,Right jaw | guided parallel slide,Right silicone contact pad | cardboard or Mustika,1,Steel,114.924,14.64,5.000 / 60.000 / 50.000,322,Images/BR/02_Part_Views/BR-274.jpg
+BR-275,9,8,left,Right jaw | guided parallel slide,Right output rack envelope,1,Steel,32.5775,4.15,106.000 / 8.000 / 5.000,323,Images/BR/02_Part_Views/BR-275.jpg
+BR-276,9,8,right,Right jaw | guided parallel slide,Right offset rack riser | clears actuator,1,Steel,45.0119,5.734,7.000 / 9.000 / 94.000,324,Images/BR/02_Part_Views/BR-276.jpg
+BR-277,9,9,left,Right jaw | guided parallel slide,Right upper rack link | envelope,1,Steel,5.4322,0.692,7.000 / 25.000 / 4.000,325,Images/BR/02_Part_Views/BR-277.jpg
+BR-278,9,9,right,Right jaw | guided parallel slide,Right compact rack spacer,1,Steel,0.41213,0.0525,7.000 / 1.500 / 5.000,326,Images/BR/02_Part_Views/BR-278.jpg
+BR-279,9,10,left,Rear L2 support | middle stage,Rear first telescope square tubes / 1,1,Steel,1010.295,128.7,36.000 / 36.000 / 325.000,327,Images/BR/02_Part_Views/BR-279.jpg
+BR-280,9,10,right,Rear L2 support | middle stage,Rear first telescope square tubes / 2,1,Steel,1010.295,128.7,36.000 / 36.000 / 325.000,328,Images/BR/02_Part_Views/BR-280.jpg
+BR-281,9,11,left,Rear L2 support | middle stage,Rear captive inner-stage wear liners | pair / 1,1,Steel,17.33123,2.2078,30.000 / 30.000 / 20.000,329,Images/BR/02_Part_Views/BR-281.jpg
+BR-282,9,11,right,Rear L2 support | middle stage,Rear captive inner-stage wear liners | pair / 2,1,Steel,17.33123,2.2078,30.000 / 30.000 / 20.000,330,Images/BR/02_Part_Views/BR-282.jpg
+BR-283,9,12,left,Rear L2 support | driven roller stage,Rear second telescope square tubes / 1,1,Steel,755.955,96.3,28.000 / 28.000 / 321.000,331,Images/BR/02_Part_Views/BR-283.jpg
+BR-284,9,12,right,Rear L2 support | driven roller stage,Rear second telescope square tubes / 2,1,Steel,755.955,96.3,28.000 / 28.000 / 321.000,332,Images/BR/02_Part_Views/BR-284.jpg
+BR-285,9,13,left,Rear L2 support | driven roller stage,Rear follower tire 1,1,Steel,167.69822,21.36283,20.000 / 44.000 / 44.000,333,Images/BR/02_Part_Views/BR-285.jpg
+BR-286,9,13,right,Rear L2 support | driven roller stage,Rear roller hub 1,1,Steel,92.93194,11.83846,30.000 / 23.800 / 23.800,334,Images/BR/02_Part_Views/BR-286.jpg
+BR-287,9,14,left,Rear L2 support | driven roller stage,Rear fork pair 1,1,Steel,28.87966,3.67894,4.000 / 34.000 / 30.000,335,Images/BR/02_Part_Views/BR-287.jpg
+BR-288,9,14,right,Rear L2 support | driven roller stage,Rear fork pair opposite 1,1,Steel,28.87966,3.67894,4.000 / 34.000 / 30.000,336,Images/BR/02_Part_Views/BR-288.jpg
+BR-289,9,15,left,Rear L2 support | driven roller stage,Rear follower tire 2,1,Steel,167.69822,21.36283,20.000 / 44.000 / 44.000,337,Images/BR/02_Part_Views/BR-289.jpg
+BR-290,9,15,right,Rear L2 support | driven roller stage,Rear roller hub 2,1,Steel,92.93194,11.83846,30.000 / 23.800 / 23.800,338,Images/BR/02_Part_Views/BR-290.jpg
+BR-291,9,16,left,Rear L2 support | driven roller stage,Rear fork pair 2,1,Steel,28.87966,3.67894,4.000 / 34.000 / 30.000,339,Images/BR/02_Part_Views/BR-291.jpg
+BR-292,9,16,right,Rear L2 support | driven roller stage,Rear fork pair opposite 2,1,Steel,28.87966,3.67894,4.000 / 34.000 / 30.000,340,Images/BR/02_Part_Views/BR-292.jpg
+BR-293,9,17,left,Rear L2 support | driven roller stage,Rear jack-retracted metal target flags / 1,1,Steel,3.3912,0.432,9.000 / 16.000 / 3.000,341,Images/BR/02_Part_Views/BR-293.jpg
+BR-294,9,17,right,Rear L2 support | driven roller stage,Rear jack-retracted metal target flags / 2,1,Steel,3.3912,0.432,9.000 / 16.000 / 3.000,342,Images/BR/02_Part_Views/BR-294.jpg
+BR-295,9,18,left,10 | Swedish 90-degree omni | shared 3-inch wheel,Aluminum hub | bored for shaft,4,Steel,473.24227,60.28564,34.000 / 50.000 / 50.000,343,Images/BR/02_Part_Views/BR-295.jpg
+BR-296,9,18,right,10 | Swedish 90-degree omni | shared 3-inch wheel,Crowned roller row | simplified swept envelope 1,4,Steel,292.46446,37.25662,15.000 / 76.200 / 76.200,344,Images/BR/02_Part_Views/BR-296.jpg
+BR-297,9,19,left,10 | Swedish 90-degree omni | shared 3-inch wheel,Crowned roller row | simplified swept envelope 2,4,Steel,292.46446,37.25662,15.000 / 76.200 / 76.200,345,Images/BR/02_Part_Views/BR-297.jpg
+BR-298,9,19,right,10 | Swedish 90-degree omni | shared 3-inch wheel,Outer wheel hub cap,4,Steel,28.35062,3.61154,4.000 / 36.000 / 36.000,346,Images/BR/02_Part_Views/BR-298.jpg
+BR-299,9,20,left,03B | Telescoping wrist reach,Nested reach tube | 185 mm travel with captive guide,1,Steel,1212.7936,154.496,46.000 / 284.000 / 30.000,347,Images/BR/02_Part_Views/BR-299.jpg
+BR-300,9,20,right,03B | Telescoping wrist reach,Traveling wrist bearing cartridge,1,Steel,137.14353,17.47051,62.000 / 6.000 / 62.000,348,Images/BR/02_Part_Views/BR-300.jpg
+BR-301,10,2,left,Port climb | captive carriage and landing fork,Lower captive pads | two guide tracks / 1,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,349,Images/BR/02_Part_Views/BR-301.jpg
+BR-302,10,2,right,Port climb | captive carriage and landing fork,Lower captive pads | two guide tracks / 2,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,350,Images/BR/02_Part_Views/BR-302.jpg
+BR-303,10,3,left,Port climb | captive carriage and landing fork,Upper captive pads | two guide tracks / 1,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,351,Images/BR/02_Part_Views/BR-303.jpg
+BR-304,10,3,right,Port climb | captive carriage and landing fork,Upper captive pads | two guide tracks / 2,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,352,Images/BR/02_Part_Views/BR-304.jpg
+BR-305,10,4,left,Port climb | captive carriage and landing fork,Traveling spine | joins both guide pad stations,1,Steel,311.2368,39.648,6.000 / 76.000 / 104.000,353,Images/BR/02_Part_Views/BR-305.jpg
+BR-306,10,4,right,Port climb | captive carriage and landing fork,Inner fork cheek | pierced plate,1,Steel,322.99302,41.14561,6.000 / 204.000 / 116.000,354,Images/BR/02_Part_Views/BR-306.jpg
+BR-307,10,5,left,Port climb | captive carriage and landing fork,Outer fork cheek | pierced plate,1,Steel,322.99302,41.14561,6.000 / 204.000 / 116.000,355,Images/BR/02_Part_Views/BR-307.jpg
+BR-308,10,5,right,Port climb | captive carriage and landing fork,Fork cross-spacers | clear of rolling diameter / 1,1,Steel,14.8365,1.89,18.000 / 7.000 / 15.000,356,Images/BR/02_Part_Views/BR-308.jpg
+BR-309,10,6,left,Port climb | captive carriage and landing fork,Fork cross-spacers | clear of rolling diameter / 2,1,Steel,36.0315,4.59,18.000 / 15.000 / 17.000,357,Images/BR/02_Part_Views/BR-309.jpg
+BR-310,10,6,right,Port climb | captive carriage and landing fork,Integral headed landing axle | 12 mm journal,1,Steel,34.19934,4.3566,34.000 / 19.000 / 19.000,358,Images/BR/02_Part_Views/BR-310.jpg
+BR-311,10,7,left,Port climb | captive carriage and landing fork,Axle retaining collar,1,Steel,3.3293,0.42412,3.000 / 18.000 / 18.000,359,Images/BR/02_Part_Views/BR-311.jpg
+BR-312,10,7,right,Port climb | captive carriage and landing fork,Inner axle spacer washer,1,Steel,0.87593,0.11158,0.800 / 18.000 / 18.000,360,Images/BR/02_Part_Views/BR-312.jpg
+BR-313,10,8,left,Port climb | captive carriage and landing fork,Outer axle spacer washer,1,Steel,0.87593,0.11158,0.800 / 18.000 / 18.000,361,Images/BR/02_Part_Views/BR-313.jpg
+BR-314,10,8,right,Port climb | captive carriage and landing fork,"Pneumatic pickup tab | edge joined, pin-axis datum",1,Steel,39.39161,5.01804,26.000 / 27.000 / 8.000,362,Images/BR/02_Part_Views/BR-314.jpg
+BR-315,10,9,left,Port climb | captive carriage and landing fork,Carriage home flag | non-contact target,1,Steel,3.5325,0.45,6.000 / 15.000 / 5.000,363,Images/BR/02_Part_Views/BR-315.jpg
+BR-316,10,9,right,Port climb | landing roller on bearings,Landing tire | 48 mm rolling diameter,1,Steel,89.07735,11.34743,16.800 / 48.000 / 48.000,364,Images/BR/02_Part_Views/BR-316.jpg
+BR-317,10,10,left,Port climb | landing roller on bearings,Machined roller hub | bearing seats,1,Steel,68.36168,8.70849,16.800 / 38.000 / 38.000,365,Images/BR/02_Part_Views/BR-317.jpg
+BR-318,10,10,right,Port climb | landing roller on bearings,Center bearing shoulder,1,Steel,0.73985,0.09425,0.400 / 28.000 / 28.000,366,Images/BR/02_Part_Views/BR-318.jpg
+BR-319,10,11,left,Port climb | landing roller on bearings,First bearing | 12 x 28 x 8 envelope,1,Steel,31.56672,4.02124,8.000 / 28.000 / 28.000,367,Images/BR/02_Part_Views/BR-319.jpg
+BR-320,10,11,right,Port climb | landing roller on bearings,Second bearing | 12 x 28 x 8 envelope,1,Steel,31.56672,4.02124,8.000 / 28.000 / 28.000,368,Images/BR/02_Part_Views/BR-320.jpg
+BR-321,10,12,left,Starboard climb | captive carriage and landing fork,Lower captive pads | two guide tracks / 1,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,369,Images/BR/02_Part_Views/BR-321.jpg
+BR-322,10,12,right,Starboard climb | captive carriage and landing fork,Lower captive pads | two guide tracks / 2,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,370,Images/BR/02_Part_Views/BR-322.jpg
+BR-323,10,13,left,Starboard climb | captive carriage and landing fork,Upper captive pads | two guide tracks / 1,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,371,Images/BR/02_Part_Views/BR-323.jpg
+BR-324,10,13,right,Starboard climb | captive carriage and landing fork,Upper captive pads | two guide tracks / 2,1,Steel,33.94403,4.32408,14.500 / 20.000 / 24.000,372,Images/BR/02_Part_Views/BR-324.jpg
+BR-325,10,14,left,Starboard climb | captive carriage and landing fork,Traveling spine | joins both guide pad stations,1,Steel,311.2368,39.648,6.000 / 76.000 / 104.000,373,Images/BR/02_Part_Views/BR-325.jpg
+BR-326,10,14,right,Starboard climb | captive carriage and landing fork,Inner fork cheek | pierced plate,1,Steel,322.99302,41.14561,6.000 / 204.000 / 116.000,374,Images/BR/02_Part_Views/BR-326.jpg
+BR-327,10,15,left,Starboard climb | captive carriage and landing fork,Outer fork cheek | pierced plate,1,Steel,322.99302,41.14561,6.000 / 204.000 / 116.000,375,Images/BR/02_Part_Views/BR-327.jpg
+BR-328,10,15,right,Starboard climb | captive carriage and landing fork,Fork cross-spacers | clear of rolling diameter / 1,1,Steel,14.8365,1.89,18.000 / 7.000 / 15.000,376,Images/BR/02_Part_Views/BR-328.jpg
+BR-329,10,16,left,Starboard climb | captive carriage and landing fork,Fork cross-spacers | clear of rolling diameter / 2,1,Steel,36.0315,4.59,18.000 / 15.000 / 17.000,377,Images/BR/02_Part_Views/BR-329.jpg
+BR-330,10,16,right,Starboard climb | captive carriage and landing fork,Integral headed landing axle | 12 mm journal,1,Steel,34.19934,4.3566,34.000 / 19.000 / 19.000,378,Images/BR/02_Part_Views/BR-330.jpg
+BR-331,10,17,left,Starboard climb | captive carriage and landing fork,Axle retaining collar,1,Steel,3.3293,0.42412,3.000 / 18.000 / 18.000,379,Images/BR/02_Part_Views/BR-331.jpg
+BR-332,10,17,right,Starboard climb | captive carriage and landing fork,Inner axle spacer washer,1,Steel,0.87593,0.11158,0.800 / 18.000 / 18.000,380,Images/BR/02_Part_Views/BR-332.jpg
+BR-333,10,18,left,Starboard climb | captive carriage and landing fork,Outer axle spacer washer,1,Steel,0.87593,0.11158,0.800 / 18.000 / 18.000,381,Images/BR/02_Part_Views/BR-333.jpg
+BR-334,10,18,right,Starboard climb | captive carriage and landing fork,"Pneumatic pickup tab | edge joined, pin-axis datum",1,Steel,39.39161,5.01804,26.000 / 27.000 / 8.000,382,Images/BR/02_Part_Views/BR-334.jpg
+BR-335,10,19,left,Starboard climb | captive carriage and landing fork,Carriage home flag | non-contact target,1,Steel,3.5325,0.45,6.000 / 15.000 / 5.000,383,Images/BR/02_Part_Views/BR-335.jpg
+BR-336,10,19,right,Starboard climb | landing roller on bearings,Landing tire | 48 mm rolling diameter,1,Steel,89.07735,11.34743,16.800 / 48.000 / 48.000,384,Images/BR/02_Part_Views/BR-336.jpg
+BR-337,10,20,left,Starboard climb | landing roller on bearings,Machined roller hub | bearing seats,1,Steel,68.36168,8.70849,16.800 / 38.000 / 38.000,385,Images/BR/02_Part_Views/BR-337.jpg
+BR-338,10,20,right,Starboard climb | landing roller on bearings,Center bearing shoulder,1,Steel,0.73985,0.09425,0.400 / 28.000 / 28.000,386,Images/BR/02_Part_Views/BR-338.jpg
+BR-339,10,21,left,Starboard climb | landing roller on bearings,First bearing | 12 x 28 x 8 envelope,1,Steel,31.56672,4.02124,8.000 / 28.000 / 28.000,387,Images/BR/02_Part_Views/BR-339.jpg
+BR-340,10,21,right,Starboard climb | landing roller on bearings,Second bearing | 12 x 28 x 8 envelope,1,Steel,31.56672,4.02124,8.000 / 28.000 / 28.000,388,Images/BR/02_Part_Views/BR-340.jpg
+TR-001,11,2,left,01  |  Chassis and fixed structure,54 x 48 x 3 side box rails / 1,1,Steel,2337.6672,297.792,54.000 / 517.000 / 48.000,389,Images/TR/02_Part_Views/TR-001.jpg
+TR-002,11,2,right,01  |  Chassis and fixed structure,54 x 48 x 3 side box rails / 2,1,Steel,2337.6672,297.792,54.000 / 517.000 / 48.000,390,Images/TR/02_Part_Views/TR-002.jpg
+TR-003,11,3,left,01  |  Chassis and fixed structure,Rear and mast crossmembers / 1,1,Steel,1544.88,196.8,410.000 / 42.000 / 44.000,391,Images/TR/02_Part_Views/TR-003.jpg
+TR-004,11,3,right,01  |  Chassis and fixed structure,Rear and mast crossmembers / 2,1,Steel,1583.502,201.72,410.000 / 44.000 / 44.000,392,Images/TR/02_Part_Views/TR-004.jpg
+TR-005,11,4,left,Laser-cut rear deck,Rear deck with access windows,1,Steel,2743.89378,349.54061,500.000 / 196.000 / 4.000,393,Images/TR/02_Part_Views/TR-005.jpg
+TR-006,11,4,right,CNC drive plates and bumpers,Port drive plates / 1,1,Steel,478.26724,60.92576,6.000 / 114.000 / 99.000,394,Images/TR/02_Part_Views/TR-006.jpg
+TR-007,11,5,left,CNC drive plates and bumpers,Port drive plates / 2,1,Steel,478.26724,60.92576,6.000 / 114.000 / 99.000,395,Images/TR/02_Part_Views/TR-007.jpg
+TR-008,11,5,right,CNC drive plates and bumpers,Starboard drive plates / 1,1,Steel,478.26724,60.92576,6.000 / 114.000 / 99.000,396,Images/TR/02_Part_Views/TR-008.jpg
+TR-009,11,6,left,CNC drive plates and bumpers,Starboard drive plates / 2,1,Steel,478.26724,60.92576,6.000 / 114.000 / 99.000,397,Images/TR/02_Part_Views/TR-009.jpg
+TR-010,11,6,right,CNC drive plates and bumpers,Replaceable nose and tail bumpers / 1,1,Steel,281.3754,35.844,62.000 / 22.000 / 29.000,398,Images/TR/02_Part_Views/TR-010.jpg
+TR-011,11,7,left,CNC drive plates and bumpers,Replaceable nose and tail bumpers / 2,1,Steel,281.3754,35.844,62.000 / 22.000 / 29.000,399,Images/TR/02_Part_Views/TR-011.jpg
+TR-012,11,7,right,CNC drive plates and bumpers,Replaceable nose and tail bumpers / 3,1,Steel,281.3754,35.844,62.000 / 22.000 / 29.000,400,Images/TR/02_Part_Views/TR-012.jpg
+TR-013,11,8,left,CNC drive plates and bumpers,Replaceable nose and tail bumpers / 4,1,Steel,281.3754,35.844,62.000 / 22.000 / 29.000,401,Images/TR/02_Part_Views/TR-013.jpg
+TR-014,11,8,right,Low-mounted battery and controls | placeholders,Battery and controller housings / 1,1,Steel,10745.3626,1368.836,158.000 / 141.000 / 62.000,402,Images/TR/02_Part_Views/TR-014.jpg
+TR-015,11,9,left,Low-mounted battery and controls | placeholders,Battery and controller housings / 2,1,Steel,1876.7152,239.072,63.000 / 62.000 / 62.000,403,Images/TR/02_Part_Views/TR-015.jpg
+TR-016,11,9,right,Low-mounted battery and controls | placeholders,Battery and controller housings / 3,1,Steel,1876.7152,239.072,63.000 / 62.000 / 62.000,404,Images/TR/02_Part_Views/TR-016.jpg
+TR-017,11,10,left,Low-mounted battery and controls | placeholders,Battery retaining straps / 1,1,Steel,114.8455,14.63,174.000 / 17.000 / 5.000,405,Images/TR/02_Part_Views/TR-017.jpg
+TR-018,11,10,right,Low-mounted battery and controls | placeholders,Battery retaining straps / 2,1,Steel,114.8455,14.63,174.000 / 17.000 / 5.000,406,Images/TR/02_Part_Views/TR-018.jpg
+TR-019,11,11,left,Low-mounted battery and controls | placeholders,Accessible E-stop bezel,1,Steel,200.37471,25.52544,50.000 / 50.000 / 13.000,407,Images/TR/02_Part_Views/TR-019.jpg
+TR-020,11,11,right,Low-mounted battery and controls | placeholders,E-stop | mechanical reservation,1,Steel,160.25044,20.41407,38.000 / 38.000 / 18.000,408,Images/TR/02_Part_Views/TR-020.jpg
+TR-021,11,12,left,Fixed open-channel mast,Open guide channels | fixed uprights / 1,1,Steel,3769.3188,480.168,52.000 / 66.000 / 526.500,409,Images/TR/02_Part_Views/TR-021.jpg
+TR-022,11,12,right,Fixed open-channel mast,Open guide channels | fixed uprights / 2,1,Steel,3769.3188,480.168,52.000 / 66.000 / 526.500,410,Images/TR/02_Part_Views/TR-022.jpg
+TR-023,11,13,left,Fixed open-channel mast,Rear mast cross-tie,1,Steel,723.58549,92.1765,454.000 / 8.000 / 26.000,411,Images/TR/02_Part_Views/TR-023.jpg
+TR-024,11,13,right,Fixed open-channel mast,Machined mast foot blocks / 1,1,Steel,715.92,91.2,64.000 / 97.000 / 15.000,412,Images/TR/02_Part_Views/TR-024.jpg
+TR-025,11,14,left,Fixed open-channel mast,Machined mast foot blocks / 2,1,Steel,715.92,91.2,64.000 / 97.000 / 15.000,413,Images/TR/02_Part_Views/TR-025.jpg
+TR-026,11,14,right,Fixed open-channel mast,Port mast gusset,1,Steel,346.06725,44.085,6.000 / 109.000 / 157.000,414,Images/TR/02_Part_Views/TR-026.jpg
+TR-027,11,15,left,Fixed open-channel mast,Starboard mast gusset,1,Steel,346.06725,44.085,6.000 / 109.000 / 157.000,415,Images/TR/02_Part_Views/TR-027.jpg
+TR-028,11,15,right,Fixed open-channel mast,Mast braces | rear mounting cleats / 1,1,Steel,151.662,19.32,44.000 / 33.000 / 14.000,416,Images/TR/02_Part_Views/TR-028.jpg
+TR-029,11,16,left,Fixed open-channel mast,Mast braces | rear mounting cleats / 2,1,Steel,151.662,19.32,44.000 / 33.000 / 14.000,417,Images/TR/02_Part_Views/TR-029.jpg
+TR-030,11,16,right,Fixed open-channel mast,Lower mast guide bands | replaceable wear pads / 1,1,Steel,68.14588,8.681,42.000 / 56.000 / 20.000,418,Images/TR/02_Part_Views/TR-030.jpg
+TR-031,11,17,left,Fixed open-channel mast,Lower mast guide bands | replaceable wear pads / 2,1,Steel,68.14588,8.681,42.000 / 56.000 / 20.000,419,Images/TR/02_Part_Views/TR-031.jpg
+TR-032,11,17,right,Fixed open-channel mast,Upper mast guide bands | replaceable wear pads / 1,1,Steel,68.14588,8.681,42.000 / 56.000 / 20.000,420,Images/TR/02_Part_Views/TR-032.jpg
+TR-033,11,18,left,Fixed open-channel mast,Upper mast guide bands | replaceable wear pads / 2,1,Steel,68.14588,8.681,42.000 / 56.000 / 20.000,421,Images/TR/02_Part_Views/TR-033.jpg
+TR-034,11,18,right,Four drive cartridges | envelopes,Port gearmotor bodies / 1,1,Steel,1811.152,230.72,56.000 / 72.000 / 60.000,422,Images/TR/02_Part_Views/TR-034.jpg
+TR-035,11,19,left,Four drive cartridges | envelopes,Port gearmotor bodies / 2,1,Steel,1811.152,230.72,56.000 / 72.000 / 60.000,423,Images/TR/02_Part_Views/TR-035.jpg
+TR-036,11,19,right,Four drive cartridges | envelopes,Port output axles / 1,1,Steel,237.93417,30.31009,67.000 / 24.000 / 24.000,424,Images/TR/02_Part_Views/TR-036.jpg
+TR-037,11,20,left,Four drive cartridges | envelopes,Port output axles / 2,1,Steel,237.93417,30.31009,67.000 / 24.000 / 24.000,425,Images/TR/02_Part_Views/TR-037.jpg
+TR-038,11,20,right,Four drive cartridges | envelopes,Port motor end mounts / 1,1,Steel,115.552,14.72,5.000 / 64.000 / 48.000,426,Images/TR/02_Part_Views/TR-038.jpg
+TR-039,11,21,left,Four drive cartridges | envelopes,Port motor end mounts / 2,1,Steel,115.552,14.72,5.000 / 64.000 / 48.000,427,Images/TR/02_Part_Views/TR-039.jpg
+TR-040,11,21,right,Four drive cartridges | envelopes,Starboard gearmotor bodies / 1,1,Steel,1811.152,230.72,56.000 / 72.000 / 60.000,428,Images/TR/02_Part_Views/TR-040.jpg
+TR-041,11,22,left,Four drive cartridges | envelopes,Starboard gearmotor bodies / 2,1,Steel,1811.152,230.72,56.000 / 72.000 / 60.000,429,Images/TR/02_Part_Views/TR-041.jpg
+TR-042,11,22,right,Four drive cartridges | envelopes,Starboard output axles / 1,1,Steel,237.93417,30.31009,67.000 / 24.000 / 24.000,430,Images/TR/02_Part_Views/TR-042.jpg
+TR-043,11,23,left,Four drive cartridges | envelopes,Starboard output axles / 2,1,Steel,237.93417,30.31009,67.000 / 24.000 / 24.000,431,Images/TR/02_Part_Views/TR-043.jpg
+TR-044,11,23,right,Four drive cartridges | envelopes,Starboard motor end mounts / 1,1,Steel,115.552,14.72,5.000 / 64.000 / 48.000,432,Images/TR/02_Part_Views/TR-044.jpg
+TR-045,11,24,left,Four drive cartridges | envelopes,Starboard motor end mounts / 2,1,Steel,115.552,14.72,5.000 / 64.000 / 48.000,433,Images/TR/02_Part_Views/TR-045.jpg
+TR-046,12,2,left,Mast lift drive and idler pack | envelopes,Fixed winch base plate,1,Steel,333.05127,42.42691,140.000 / 52.000 / 6.000,434,Images/TR/02_Part_Views/TR-046.jpg
+TR-047,12,2,right,Mast lift drive and idler pack | envelopes,Winch gearbox | motor envelope,1,Steel,3765.7863,479.718,122.000 / 46.000 / 87.000,435,Images/TR/02_Part_Views/TR-047.jpg
+TR-048,12,3,left,Mast lift drive and idler pack | envelopes,Winch cover | pinch point guard,1,Steel,165.2896,21.056,116.000 / 46.000 / 4.000,436,Images/TR/02_Part_Views/TR-048.jpg
+TR-049,12,3,right,Mast lift drive and idler pack | envelopes,Idler saddle | on rear cross-tie,1,Steel,561.3849,71.514,94.000 / 29.000 / 27.000,437,Images/TR/02_Part_Views/TR-049.jpg
+TR-050,12,4,left,Mast lift drive and idler pack | envelopes,Two grooved idler representations,1,Steel,273.44674,34.83398,48.000 / 32.000 / 32.000,438,Images/TR/02_Part_Views/TR-050.jpg
+TR-051,12,4,right,Mast lift drive and idler pack | envelopes,Idler hub,1,Steel,38.22533,4.86947,62.000 / 10.000 / 10.000,439,Images/TR/02_Part_Views/TR-051.jpg
+TR-052,12,5,left,02  |  Telescoping mast,36 x 54 x 4 inner mast tubes / 1,1,Steel,2600.548,331.28,36.000 / 54.000 / 505.000,440,Images/TR/02_Part_Views/TR-052.jpg
+TR-053,12,5,right,02  |  Telescoping mast,36 x 54 x 4 inner mast tubes / 2,1,Steel,2600.548,331.28,36.000 / 54.000 / 505.000,441,Images/TR/02_Part_Views/TR-053.jpg
+TR-054,12,6,left,02  |  Telescoping mast,Bridge and upper stops,1,Steel,3368.906,429.16,442.000 / 49.000 / 20.000,442,Images/TR/02_Part_Views/TR-054.jpg
+TR-055,12,6,right,02  |  Telescoping mast,Vertical guide strips / 1,1,Steel,858.319,109.34,22.000 / 10.000 / 497.000,443,Images/TR/02_Part_Views/TR-055.jpg
+TR-056,12,7,left,02  |  Telescoping mast,Vertical guide strips / 2,1,Steel,858.319,109.34,22.000 / 10.000 / 497.000,444,Images/TR/02_Part_Views/TR-056.jpg
+TR-057,12,7,right,02  |  Telescoping mast,Bottom end stops / 1,1,Steel,42.4842,5.412,34.000 / 11.000 / 15.000,445,Images/TR/02_Part_Views/TR-057.jpg
+TR-058,12,8,left,02  |  Telescoping mast,Bottom end stops / 2,1,Steel,42.4842,5.412,34.000 / 11.000 / 15.000,446,Images/TR/02_Part_Views/TR-058.jpg
+TR-059,12,8,right,02  |  Telescoping mast,Carry mast lift lugs | upper actuator interface,1,Steel,220.64509,28.10765,92.000 / 10.000 / 33.000,447,Images/TR/02_Part_Views/TR-059.jpg
+TR-060,12,9,left,02  |  Telescoping mast,Lower stop shim plates to rail backs / 1,1,Steel,2.1823,0.278,22.000 / 1.000 / 13.000,448,Images/TR/02_Part_Views/TR-060.jpg
+TR-061,12,9,right,02  |  Telescoping mast,Lower stop shim plates to rail backs / 2,1,Steel,2.1823,0.278,22.000 / 1.000 / 13.000,449,Images/TR/02_Part_Views/TR-061.jpg
+TR-062,12,10,left,02  |  Telescoping mast,Mast lug attachment web to moving bridge,1,Steel,113.1813,14.418,86.000 / 19.000 / 9.000,450,Images/TR/02_Part_Views/TR-062.jpg
+TR-063,12,10,right,03  |  Lift carriage and fixed reach tube,Carriage load plate | boxed rib interfaces,1,Steel,1527.81752,194.62644,448.000 / 8.000 / 74.000,451,Images/TR/02_Part_Views/TR-063.jpg
+TR-064,12,11,left,03  |  Lift carriage and fixed reach tube,Linear guide shoes and wipers / 1,1,Steel,89.49,11.4,44.000 / 12.000 / 22.000,452,Images/TR/02_Part_Views/TR-064.jpg
+TR-065,12,11,right,03  |  Lift carriage and fixed reach tube,Linear guide shoes and wipers / 2,1,Steel,89.49,11.4,44.000 / 12.000 / 22.000,453,Images/TR/02_Part_Views/TR-065.jpg
+TR-066,12,12,left,03  |  Lift carriage and fixed reach tube,Linear guide shoes and wipers / 3,1,Steel,89.49,11.4,44.000 / 12.000 / 22.000,454,Images/TR/02_Part_Views/TR-066.jpg
+TR-067,12,12,right,03  |  Lift carriage and fixed reach tube,Linear guide shoes and wipers / 4,1,Steel,89.49,11.4,44.000 / 12.000 / 22.000,455,Images/TR/02_Part_Views/TR-067.jpg
+TR-068,12,13,left,03  |  Lift carriage and fixed reach tube,Reach outer channel | support and wear housing,1,Steel,2580.8916,328.776,68.000 / 266.000 / 54.000,456,Images/TR/02_Part_Views/TR-068.jpg
+TR-069,12,13,right,03  |  Lift carriage and fixed reach tube,Front guide cartridge with open bore,1,Steel,224.8897,28.64837,82.000 / 9.000 / 68.000,457,Images/TR/02_Part_Views/TR-069.jpg
+TR-070,12,14,left,03  |  Lift carriage and fixed reach tube,Port diagonal reach gusset,1,Steel,391.244,49.84,7.000 / 160.000 / 54.000,458,Images/TR/02_Part_Views/TR-070.jpg
+TR-071,12,14,right,03  |  Lift carriage and fixed reach tube,Starboard diagonal reach gusset,1,Steel,391.244,49.84,7.000 / 160.000 / 54.000,459,Images/TR/02_Part_Views/TR-071.jpg
+TR-072,12,15,left,03  |  Lift carriage and fixed reach tube,Reach drive mounting bed | motor envelope interface,1,Steel,538.01716,68.53722,96.000 / 92.000 / 8.000,460,Images/TR/02_Part_Views/TR-072.jpg
+TR-073,12,15,right,03  |  Lift carriage and fixed reach tube,Reach actuator housing | envelope,1,Steel,743.8032,94.752,60.000 / 67.000 / 24.000,461,Images/TR/02_Part_Views/TR-073.jpg
+TR-074,12,16,left,03  |  Lift carriage and fixed reach tube,Front reach wear cartridge | replaceable rectangular liner,1,Steel,17.33932,2.20883,56.000 / 9.000 / 38.000,462,Images/TR/02_Part_Views/TR-074.jpg
+TR-075,12,16,right,04  |  Extendable boom and wrist stator,52 x 36 x 3 inner boom,1,Steel,1123.9002,143.172,52.000 / 291.000 / 36.000,463,Images/TR/02_Part_Views/TR-075.jpg
+TR-076,12,17,left,04  |  Extendable boom and wrist stator,Wrist drive and bearing shell | actuator envelope,1,Steel,819.744,104.42599,74.000 / 25.000 / 74.000,464,Images/TR/02_Part_Views/TR-076.jpg
+TR-077,12,17,right,04  |  Extendable boom and wrist stator,Roll bearing insert,1,Steel,16.86847,2.14885,44.000 / 3.000 / 44.000,465,Images/TR/02_Part_Views/TR-077.jpg
+TR-078,13,2,left,05  |  Roll wrist and block vacuum head,Roll spindle journal,1,Steel,169.92803,21.64688,31.950 / 27.000 / 31.950,466,Images/TR/02_Part_Views/TR-078.jpg
+TR-079,13,2,right,05  |  Roll wrist and block vacuum head,Keyed face flange,1,Steel,160.65427,20.46551,62.000 / 7.000 / 62.000,467,Images/TR/02_Part_Views/TR-079.jpg
+TR-080,13,3,left,05  |  Roll wrist and block vacuum head,Wrist yoke and manifold support,1,Steel,236.756,30.16,102.000 / 10.000 / 52.000,468,Images/TR/02_Part_Views/TR-080.jpg
+TR-081,13,3,right,05  |  Roll wrist and block vacuum head,Vacuum manifold | block head,1,Steel,917.50684,116.87985,144.000 / 150.000 / 6.000,469,Images/TR/02_Part_Views/TR-081.jpg
+TR-082,13,4,left,05  |  Roll wrist and block vacuum head,Lightweight manifold protection flanges / 1,1,Steel,96.2724,12.264,8.000 / 130.000 / 12.000,470,Images/TR/02_Part_Views/TR-082.jpg
+TR-083,13,4,right,05  |  Roll wrist and block vacuum head,Lightweight manifold protection flanges / 2,1,Steel,96.2724,12.264,8.000 / 130.000 / 12.000,471,Images/TR/02_Part_Views/TR-083.jpg
+TR-084,13,5,left,05  |  Roll wrist and block vacuum head,Floating cup stems / 1,1,Steel,12.50338,1.59279,13.000 / 13.000 / 12.000,472,Images/TR/02_Part_Views/TR-084.jpg
+TR-085,13,5,right,05  |  Roll wrist and block vacuum head,Floating cup stems / 2,1,Steel,12.50338,1.59279,13.000 / 13.000 / 12.000,473,Images/TR/02_Part_Views/TR-085.jpg
+TR-086,13,6,left,05  |  Roll wrist and block vacuum head,Floating cup stems / 3,1,Steel,12.50338,1.59279,13.000 / 13.000 / 12.000,474,Images/TR/02_Part_Views/TR-086.jpg
+TR-087,13,6,right,05  |  Roll wrist and block vacuum head,Floating cup stems / 4,1,Steel,12.50338,1.59279,13.000 / 13.000 / 12.000,475,Images/TR/02_Part_Views/TR-087.jpg
+TR-088,13,7,left,05  |  Roll wrist and block vacuum head,Compliant block cups | non-marking lip / 1,1,Steel,40.69148,5.18363,38.000 / 38.000 / 10.000,476,Images/TR/02_Part_Views/TR-088.jpg
+TR-089,13,7,right,05  |  Roll wrist and block vacuum head,Compliant block cups | non-marking lip / 2,1,Steel,40.69148,5.18363,38.000 / 38.000 / 10.000,477,Images/TR/02_Part_Views/TR-089.jpg
+TR-090,13,8,left,05  |  Roll wrist and block vacuum head,Compliant block cups | non-marking lip / 3,1,Steel,40.69148,5.18363,38.000 / 38.000 / 10.000,478,Images/TR/02_Part_Views/TR-090.jpg
+TR-091,13,8,right,05  |  Roll wrist and block vacuum head,Compliant block cups | non-marking lip / 4,1,Steel,40.69148,5.18363,38.000 / 38.000 / 10.000,479,Images/TR/02_Part_Views/TR-091.jpg
+TR-092,13,9,left,05  |  Roll wrist and block vacuum head,Dedicated ball cup guide housing,1,Steel,117.60762,14.98186,46.000 / 46.000 / 18.000,480,Images/TR/02_Part_Views/TR-092.jpg
+TR-093,13,9,right,05  |  Roll wrist and block vacuum head,Cup crowns | seal to floating stem / 1,1,Steel,18.25568,2.32556,34.000 / 34.000 / 3.000,481,Images/TR/02_Part_Views/TR-093.jpg
+TR-094,13,10,left,05  |  Roll wrist and block vacuum head,Cup crowns | seal to floating stem / 2,1,Steel,18.25568,2.32556,34.000 / 34.000 / 3.000,482,Images/TR/02_Part_Views/TR-094.jpg
+TR-095,13,10,right,05  |  Roll wrist and block vacuum head,Cup crowns | seal to floating stem / 3,1,Steel,18.25568,2.32556,34.000 / 34.000 / 3.000,483,Images/TR/02_Part_Views/TR-095.jpg
+TR-096,13,11,left,05  |  Roll wrist and block vacuum head,Cup crowns | seal to floating stem / 4,1,Steel,18.25568,2.32556,34.000 / 34.000 / 3.000,484,Images/TR/02_Part_Views/TR-096.jpg
+TR-097,13,11,right,05  |  Roll wrist and block vacuum head,Ball quill guide sleeve | nominal running fit,1,Steel,2.86764,0.3653,32.500 / 32.500 / 18.000,485,Images/TR/02_Part_Views/TR-097.jpg
+TR-098,13,12,left,05  |  Roll wrist and block vacuum head,Four floating stem collars seated on manifold / 1,1,Steel,4.98267,0.63474,21.000 / 21.000 / 3.000,486,Images/TR/02_Part_Views/TR-098.jpg
+TR-099,13,12,right,05  |  Roll wrist and block vacuum head,Four floating stem collars seated on manifold / 2,1,Steel,4.98267,0.63474,21.000 / 21.000 / 3.000,487,Images/TR/02_Part_Views/TR-099.jpg
+TR-100,13,13,left,05  |  Roll wrist and block vacuum head,Four floating stem collars seated on manifold / 3,1,Steel,4.98267,0.63474,21.000 / 21.000 / 3.000,488,Images/TR/02_Part_Views/TR-100.jpg
+TR-101,13,13,right,05  |  Roll wrist and block vacuum head,Four floating stem collars seated on manifold / 4,1,Steel,4.98267,0.63474,21.000 / 21.000 / 3.000,489,Images/TR/02_Part_Views/TR-101.jpg
+TR-102,13,14,left,06  |  Mustika-only deployable cup,Hollow ball cup quill,1,Steel,362.52408,46.18141,32.000 / 32.000 / 80.000,490,Images/TR/02_Part_Views/TR-102.jpg
+TR-103,13,14,right,06  |  Mustika-only deployable cup,Dedicated Mustika bellows | outer lip,1,Steel,110.48353,14.07434,78.000 / 78.000 / 8.000,491,Images/TR/02_Part_Views/TR-103.jpg
+TR-104,13,15,left,06  |  Mustika-only deployable cup,Bellows crown with vacuum port,1,Steel,113.71419,14.48588,70.000 / 70.000 / 4.000,492,Images/TR/02_Part_Views/TR-104.jpg
+TR-105,13,15,right,06  |  Mustika-only deployable cup,Quill top mechanical stop,1,Steel,72.75143,9.2677,42.000 / 42.000 / 8.000,493,Images/TR/02_Part_Views/TR-105.jpg
+TR-106,13,16,left,07  |  Mecanum wheel A | shared diagonal,Wheel cheek plates and 6-bolt pattern | outer,2,Steel,321.80178,40.99386,5.000 / 108.000 / 108.000,494,Images/TR/02_Part_Views/TR-106.jpg
+TR-107,13,16,right,07  |  Mecanum wheel A | shared diagonal,Inner cheek plate,2,Steel,321.80178,40.99386,5.000 / 108.000 / 108.000,495,Images/TR/02_Part_Views/TR-107.jpg
+TR-108,13,17,left,07  |  Mecanum wheel A | shared diagonal,Lightweight hub barrel and axle bore,2,Steel,1517.82915,193.35403,54.000 / 72.000 / 72.000,496,Images/TR/02_Part_Views/TR-108.jpg
+TR-109,13,17,right,07  |  Mecanum wheel A | shared diagonal,Hub lock rings,2,Steel,41.40666,5.27473,4.000 / 48.000 / 48.000,497,Images/TR/02_Part_Views/TR-109.jpg
+TR-110,13,18,left,07  |  Mecanum wheel A | shared diagonal,Hub lock ring | opposite cheek,2,Steel,41.40666,5.27473,4.000 / 48.000 / 48.000,498,Images/TR/02_Part_Views/TR-110.jpg
+TR-111,13,18,right,Roller | shared crowned profile,Crowned urethane roller,20,Steel,257.07472,32.74837,35.000 / 35.000 / 58.000,499,Images/TR/02_Part_Views/TR-111.jpg
+TR-112,13,19,left,Roller | shared crowned profile,Roller axle and bearing journals,20,Steel,26.83171,3.41805,8.000 / 8.000 / 68.000,500,Images/TR/02_Part_Views/TR-112.jpg
+TR-113,13,19,right,Mecanum A | double-ended axle saddle,Inner journal lug and cheek attachment,20,Steel,12.96079,1.65106,31.000 / 21.000 / 4.800,501,Images/TR/02_Part_Views/TR-113.jpg
+TR-114,13,20,left,Mecanum A | double-ended axle saddle,Outer journal lug and cheek attachment,20,Steel,12.96079,1.65106,31.000 / 21.000 / 4.800,502,Images/TR/02_Part_Views/TR-114.jpg
+TR-115,13,20,right,07  |  Mecanum wheel B | shared diagonal,Wheel cheek plates and 6-bolt pattern | outer,2,Steel,321.80178,40.99386,5.000 / 108.000 / 108.000,503,Images/TR/02_Part_Views/TR-115.jpg
+TR-116,13,21,left,07  |  Mecanum wheel B | shared diagonal,Inner cheek plate,2,Steel,321.80178,40.99386,5.000 / 108.000 / 108.000,504,Images/TR/02_Part_Views/TR-116.jpg
+TR-117,13,21,right,07  |  Mecanum wheel B | shared diagonal,Lightweight hub barrel and axle bore,2,Steel,1517.82915,193.35403,54.000 / 72.000 / 72.000,505,Images/TR/02_Part_Views/TR-117.jpg
+TR-118,13,22,left,07  |  Mecanum wheel B | shared diagonal,Hub lock rings,2,Steel,41.40666,5.27473,4.000 / 48.000 / 48.000,506,Images/TR/02_Part_Views/TR-118.jpg
+TR-119,13,22,right,07  |  Mecanum wheel B | shared diagonal,Hub lock ring | opposite cheek,2,Steel,41.40666,5.27473,4.000 / 48.000 / 48.000,507,Images/TR/02_Part_Views/TR-119.jpg
+TR-120,13,23,left,Roller | shared crowned profile (1),Crowned urethane roller,20,Steel,257.07472,32.74837,35.000 / 35.000 / 58.000,508,Images/TR/02_Part_Views/TR-120.jpg
+TR-121,13,23,right,Roller | shared crowned profile (1),Roller axle and bearing journals,20,Steel,26.83171,3.41805,8.000 / 8.000 / 68.000,509,Images/TR/02_Part_Views/TR-121.jpg
+TR-122,13,24,left,Mecanum B | double-ended axle saddle,Inner journal lug and cheek attachment,20,Steel,12.96079,1.65106,31.000 / 21.000 / 4.800,510,Images/TR/02_Part_Views/TR-122.jpg
+TR-123,13,24,right,Mecanum B | double-ended axle saddle,Outer journal lug and cheek attachment,20,Steel,12.96079,1.65106,31.000 / 21.000 / 4.800,511,Images/TR/02_Part_Views/TR-123.jpg

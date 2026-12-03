@@ -1,0 +1,6 @@
+robot_id: "br"
+namespace: "/br/autonomy"
+wheel_axis_mode: "shaft_bore_candidate"
+allow_lateral_motion: true
+provisional_status: "PROVISIONAL (U02 wheel-axis discrepancy unresolved)"
+source: "CP4 br27_geometry.yaml"

@@ -1,0 +1,41 @@
+robot_id: "br"
+namespace: "/br"
+sensors:
+  - sensor_id: "br_imu"
+    type: "imu"
+    parent_frame: "br_chassis_link"
+    mounting_frame: "br_imu_link"
+    xyz_m: [-0.150, 0.190, 0.495]
+    rpy_rad: [0.0, 0.0, 0.0]
+    update_hz: 100.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional mounting near BR sensor packaging (U06 unresolved)"
+  - sensor_id: "br_front_rgb"
+    type: "rgb_camera"
+    parent_frame: "br_chassis_link"
+    mounting_frame: "br_camera_link"
+    optical_frame: "br_camera_optical_frame"
+    xyz_m: [0.220, 0.0, 0.480]
+    rpy_rad: [0.0, 0.15, 0.0]
+    update_hz: 15.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional front camera mount (U06 unresolved)"
+  - sensor_id: "br_front_depth"
+    type: "depth_camera"
+    parent_frame: "br_chassis_link"
+    mounting_frame: "br_depth_camera_link"
+    optical_frame: "br_depth_optical_frame"
+    xyz_m: [0.220, 0.040, 0.480]
+    rpy_rad: [0.0, 0.15, 0.0]
+    update_hz: 15.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional depth camera mount (U06 unresolved)"
+  - sensor_id: "br_lidar"
+    type: "lidar_2d"
+    parent_frame: "br_chassis_link"
+    mounting_frame: "br_lidar_link"
+    xyz_m: [-0.152, 0.189, 0.550]
+    rpy_rad: [0.0, 0.0, 0.0]
+    update_hz: 10.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional LiDAR mount near Livox packaging (U06 unresolved)"

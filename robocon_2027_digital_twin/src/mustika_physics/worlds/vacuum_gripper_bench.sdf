@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<!-- Bench 6: TR-27 Vacuum Gripper Synthetic Fixture (TIER 1 SYNTHETIC FIXTURE) -->
+<sdf version="1.9">
+  <world name="vacuum_gripper_bench">
+    <physics name="default_physics" type="dart"><max_step_size>0.001</max_step_size><real_time_factor>1.0</real_time_factor></physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <gravity>0 0 -9.80665</gravity>
+    <light type="directional" name="sun"><pose>0 0 8 0 0 0</pose><direction>-0.4 0.2 -0.9</direction><diffuse>0.9 0.9 0.9 1</diffuse></light>
+    <model name="table"><static>true</static><link name="l"><collision name="c"><pose>0 0 -0.025 0 0 0</pose><geometry><box><size>2 2 0.05</size></box></geometry></collision><visual name="v"><pose>0 0 -0.025 0 0 0</pose><geometry><box><size>2 2 0.05</size></box></geometry></visual></link></model>
+    <model name="vacuum_head_fixture">
+      <pose>0 0 0.215 0 0 0</pose>
+      <link name="plate">
+        <inertial><mass>1.0</mass><inertia><ixx>0.005</ixx><iyy>0.005</iyy><izz>0.005</izz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.10 0.12 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.10 0.12 0.02</size></box></geometry></visual>
+        <sensor name="cup_contact" type="contact"><contact><collision>c</collision></contact><update_rate>100</update_rate></sensor>
+      </link>
+      <joint name="w_fix" type="fixed"><parent>world</parent><child>plate</child></joint>
+      <plugin filename="gz-sim-detachable-joint-system" name="gz::sim::systems::DetachableJoint">
+        <parent_link>plate</parent_link><child_model>sky_target</child_model><child_link>link</child_link>
+      </plugin>
+    </model>
+    <model name="sky_target">
+      <pose>0 0 0.100 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.220</mass><inertia><ixx>0.001467</ixx><iyy>0.001467</iyy><izz>0.001467</izz></inertia></inertial>
+        <collision name="col"><geometry><box><size>0.200 0.200 0.200</size></box></geometry></collision>
+        <visual name="vis"><geometry><box><size>0.200 0.200 0.200</size></box></geometry></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

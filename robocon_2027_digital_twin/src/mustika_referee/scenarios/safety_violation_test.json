@@ -1,0 +1,13 @@
+{
+  "scenario_id": "safety_violation_test",
+  "mode": "PROVISIONAL_TEST",
+  "ruleset_id": "provisional_test_v1",
+  "provenance": "PROVISIONAL",
+  "match_config": {"duration_s": 120.0, "robots": ["tr27"]},
+  "initial_objects": [],
+  "events": [
+    {"event_id": "ev_estop", "timestamp_s": 4.0, "robot_id": "tr27", "event_type": "SAFETY_VIOLATION", "source": "REFEREE_SYSTEM", "evidence_level": 3, "evidence_refs": ["cp7_estop"]}
+  ],
+  "expected_decisions": ["PROVISIONAL"],
+  "expected_final_state": "ABORTED"
+}

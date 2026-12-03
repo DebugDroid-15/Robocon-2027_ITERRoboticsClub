@@ -1,0 +1,15 @@
+# ResetScenario.srv — Simulation-only reset endpoint (never exposed to competition autonomy).
+
+string scenario_id
+string mode_id                  # fixture, visual_demo, physics_provisional, calibrated_candidate, competition_rule_profile
+string profile_id
+uint64 seed
+uint64 requested_epoch
+bool record_bag
+---
+bool accepted
+uint64 new_epoch
+string run_id
+uint8 outcome_code              # 0=OK, 1=INVALID_SCENARIO, 2=BLOCKED_PROFILE, 3=RESET_FAILED
+string artifact_reference
+string message

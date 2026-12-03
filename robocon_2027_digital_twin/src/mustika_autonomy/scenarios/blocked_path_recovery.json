@@ -1,0 +1,8 @@
+{
+  "scenario": "blocked_path_recovery",
+  "robot": "br27",
+  "start_pose_xyyaw": [0.0, 0.0, 0.0],
+  "goal_xy_m": [2.0, 0.0],
+  "blocked_wall_x": 1.0,
+  "expected_outcome": "FAILED"
+}

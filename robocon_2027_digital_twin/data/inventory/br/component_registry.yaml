@@ -1,0 +1,66 @@
+robot_id: "br"
+source_reference: "IMPL_BRIEF Section A"
+components:
+  - id: "BR_CHASSIS"
+    name: "6061-T6 pocketed chassis | CNC plate"
+    bbox_mm: [510, 546, 33]
+    card_mass_kg_diagnostic: 4.6251
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "provisional"
+  - id: "BR_BATTERY_CTRL"
+    name: "Battery and controls | mechanical reservations"
+    bbox_mm: [244, 242, 104]
+    card_mass_kg_diagnostic: 16.6502
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "BR_PNEUMATICS"
+    name: "Pneumatics | reserved packaging only"
+    bbox_mm: [206, 109.5, 95.5]
+    card_mass_kg_diagnostic: 11.9156
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "BR_ELEVATOR_GANTRY"
+    name: "Belt elevator | fixed gantry"
+    bbox_mm: [380, 153, 586]
+    card_mass_kg_diagnostic: 10.2327
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "provisional"
+  - id: "BR_MAST_CASCADE"
+    name: "02 | Moving cascade mast and MGN12 rails"
+    bbox_mm: [349, 71, 600]
+    card_mass_kg_diagnostic: 10.3390
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "provisional"
+  - id: "BR_GRIPPER_WRIST"
+    name: "04 | Rotating dual-range gripper and guided jaws"
+    bbox_mm: [426, 66, 118]
+    card_mass_kg_diagnostic: 3.1689
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "unresolved"
+  - id: "BR_FRONT_CLIMB"
+    name: "Front climb | bolted feet, carriages, landing rollers"
+    bbox_mm: [574, 181, 471]
+    card_mass_kg_diagnostic: 9.7863
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "BR_REAR_SUPPORT"
+    name: "Two-stage serial rear support"
+    bbox_mm: [342, 44, 356]
+    card_mass_kg_diagnostic: 4.2108
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "BR_OMNI_WHEELS"
+    name: "4x 3-inch diagonal omni wheel modules"
+    bbox_mm: [77.92, 77.92, 76.2]
+    card_mass_kg_diagnostic: 1.0865
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "unresolved"

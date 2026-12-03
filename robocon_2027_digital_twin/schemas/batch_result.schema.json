@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iter-robotics.local/schemas/batch_result.schema.json",
+  "title": "ROBOCON 2027 Simulation Run & Batch Result Schema",
+  "type": "object",
+  "required": [
+    "run_id",
+    "scenario_id",
+    "start_timestamp",
+    "end_timestamp",
+    "simulation_mode",
+    "robot_configuration",
+    "metrics",
+    "events",
+    "test_results",
+    "faults",
+    "data_completeness",
+    "provenance"
+  ],
+  "properties": {
+    "run_id": { "type": "string", "minLength": 1 },
+    "scenario_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "start_timestamp": { "$ref": "common.schema.json#/$defs/iso_timestamp" },
+    "end_timestamp": { "$ref": "common.schema.json#/$defs/iso_timestamp" },
+    "simulation_mode": { "$ref": "common.schema.json#/$defs/simulation_mode" },
+    "robot_configuration": { "type": "object" },
+    "metrics": { "type": "object" },
+    "events": { "type": "array", "items": { "type": "object" } },
+    "test_results": {
+      "type": "object",
+      "required": ["overall_status"],
+      "properties": {
+        "overall_status": { "type": "string", "enum": ["PASS", "FAIL", "BLOCKED"] },
+        "checks": { "type": "array", "items": { "type": "object" } }
+      },
+      "additionalProperties": true
+    },
+    "faults": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["error_code", "message"],
+        "properties": {
+          "error_code": { "$ref": "common.schema.json#/$defs/error_code" },
+          "message": { "type": "string" }
+        }
+      }
+    },
+    "data_completeness": {
+      "type": "object",
+      "required": ["complete", "unresolved_parameters"],
+      "properties": {
+        "complete": { "type": "boolean" },
+        "unresolved_parameters": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source_hashes", "seed"],
+      "properties": {
+        "source_hashes": { "type": "object" },
+        "seed": { "type": "integer", "minimum": 0 },
+        "dependency_lock": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

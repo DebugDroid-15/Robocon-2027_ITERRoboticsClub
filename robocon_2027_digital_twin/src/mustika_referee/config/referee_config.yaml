@@ -1,0 +1,6 @@
+referee_config:
+  independent_from_autonomy: true
+  allow_robot_self_scoring: false
+  require_manual_review_operator_id: true
+  max_event_staleness_s: 2.0
+  ledger_format: "jsonl"

@@ -1,0 +1,6 @@
+{
+  "scenario": "object_placement",
+  "robot": "tr27",
+  "target_xy_m": [1.2, 0.8],
+  "expected_placement_state": "PLACEMENT_COMPLETE"
+}

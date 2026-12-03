@@ -1,0 +1,15 @@
+{
+  "scenario_id": "duplicate_event_test",
+  "mode": "PROVISIONAL_TEST",
+  "ruleset_id": "provisional_test_v1",
+  "provenance": "PROVISIONAL",
+  "match_config": {"duration_s": 120.0, "robots": ["tr27"]},
+  "initial_objects": [{"object_id": "sky_1", "object_type": "sky_block"}],
+  "events": [
+    {"event_id": "ev1", "timestamp_s": 5.0, "robot_id": "tr27", "event_type": "PICKUP_VERIFIED", "object_id": "sky_1", "source": "OBJECT_TRACKER", "evidence_level": 3, "evidence_refs": ["obs_1"]},
+    {"event_id": "ev1", "timestamp_s": 5.0, "robot_id": "tr27", "event_type": "PICKUP_VERIFIED", "object_id": "sky_1", "source": "OBJECT_TRACKER", "evidence_level": 3, "evidence_refs": ["obs_1"]}
+  ],
+  "expected_decisions": ["ACCEPTED", "REJECTED"],
+  "expected_score": 10,
+  "expected_final_state": "MATCH_COMPLETED"
+}

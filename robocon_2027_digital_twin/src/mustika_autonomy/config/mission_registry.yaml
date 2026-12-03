@@ -1,0 +1,39 @@
+mission_registry:
+  default_timeout_s: 120.0
+  supported_robots:
+    - br27
+    - tr27
+  missions:
+    waypoint_navigation:
+      description: "Navigate to target (x, y, yaw) within arena boundaries"
+      requires_manipulation: false
+    obstacle_avoidance:
+      description: "Navigate around sensor-detected obstacles using costmap + A* + DWA"
+      requires_manipulation: false
+    earth_block_pickup:
+      description: "Detect, approach, and grasp Earth Block using BR-27 or TR-27"
+      requires_manipulation: true
+    sky_block_pickup:
+      description: "Detect, approach, and grasp Sky Block"
+      requires_manipulation: true
+    mustika_ball_approach:
+      description: "Detect and align to Mustika Ball standoff pose"
+      requires_manipulation: false
+    object_transport:
+      description: "Navigate with grasped payload while respecting payload safety limits"
+      requires_manipulation: true
+    object_placement:
+      description: "Align to placement zone and release payload"
+      requires_manipulation: true
+    multi_object_mission:
+      description: "Sequential multi-object pickup and placement mission"
+      requires_manipulation: true
+    sensor_dropout_recovery:
+      description: "Detect stale/lost sensor feed, halt safely, and abort or recover"
+      requires_manipulation: false
+    blocked_path_recovery:
+      description: "Detect blocked path, trigger bounded recovery/replan, or abort safely"
+      requires_manipulation: false
+    emergency_stop_during_autonomy:
+      description: "Trigger E-stop during active navigation and verify latched halt"
+      requires_manipulation: false

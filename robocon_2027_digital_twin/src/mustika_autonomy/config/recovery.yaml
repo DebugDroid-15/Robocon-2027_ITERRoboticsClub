@@ -1,0 +1,4 @@
+max_retries: 3
+replan_on_blocked: true
+safe_stop_on_exhaustion: true
+source: "Checkpoint 9 bounded recovery policy"

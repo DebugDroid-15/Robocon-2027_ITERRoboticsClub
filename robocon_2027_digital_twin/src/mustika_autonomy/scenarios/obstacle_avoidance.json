@@ -1,0 +1,8 @@
+{
+  "scenario": "obstacle_avoidance",
+  "robot": "br27",
+  "start_pose_xyyaw": [-1.5, 0.0, 0.0],
+  "goal_xy_m": [1.5, 0.0],
+  "obstacles_xy_m": [[0.0, 0.0], [0.0, 0.2], [0.0, -0.2]],
+  "expected_outcome": "COMPLETE"
+}

@@ -1,0 +1,9 @@
+# BR-27 Effort & Velocity Limits (Unresolved until motor/belt/pneumatic specs supplied)
+limits:
+  effort_n_or_nm: null
+  velocity_m_s_or_rad_s: null
+  status: "UNRESOLVED"
+  interlocks:
+    high_lift_climb_interlock: true
+    forbidden_combined_height_m: 1.49069
+  note: "URDF limit effort/velocity attributes are 0.0 schema placeholders for visual/kinematic inspection; NOT physics limits."

@@ -1,0 +1,4 @@
+robot_id: "br"
+climb_requires_explicit_auth: true
+max_mast_during_climb_m: 0.15
+source: "CP4 br27_joints.yaml + CP7 safety_interlocks"

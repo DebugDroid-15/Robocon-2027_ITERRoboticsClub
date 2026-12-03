@@ -1,0 +1,7 @@
+bench_id: "bench_6_vacuum_gripper"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+cup_count: 4
+nominal_cup_diameter_m: 0.038
+bellows_diameter_m: 0.078
+attachment_model: "gz-sim-detachable-joint-system (synthetic fixture)"
+source: "IMPL_BRIEF Section 8.4 + synthetic fixture"

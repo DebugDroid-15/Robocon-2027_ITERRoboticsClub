@@ -1,0 +1,11 @@
+competition:
+  name: "MUSTIKA ROBOCON 2027 Digital Twin"
+  official_ruleset_id: "robocon_2027_v1_1_official"
+  official_ruleset_status: "UNAVAILABLE"
+  official_scoring_banner: "OFFICIAL SCORING UNAVAILABLE"
+  provisional_ruleset_id: "provisional_test_v1"
+  missing_sources:
+    - "Official Rulebook V1.1 PDF"
+    - "Official Field Appendix V1.1 PDF"
+    - "TEAM-BR PDF"
+    - "TEAM-RATIONALE PDF"

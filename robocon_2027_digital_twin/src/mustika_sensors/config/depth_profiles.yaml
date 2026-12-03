@@ -1,0 +1,9 @@
+depth_profile:
+  width: 320
+  height: 240
+  min_range_m: 0.15
+  max_range_m: 6.0
+  update_hz: 15.0
+  unit: "m"
+  source: "Provisional depth profile (RealSense extrinsics/specs U06 unresolved)"
+  fidelity_tier: "TIER_2_PHYSICS_SIMULATED"

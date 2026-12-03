@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bench_3_ramp_traction_1795881197",
+  "bench_id": "bench_3_ramp_traction",
+  "robot_id": "shared",
+  "physics_engine": "dart",
+  "gazebo_version": "8.11.0",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "iterations": 500,
+  "sim_time_s": 0.5,
+  "wall_elapsed_s": 3.2994,
+  "real_time_factor": 0.1515,
+  "start_time": "2026-11-28T15:53:14.281771+00:00",
+  "end_time": "2026-11-28T15:53:17.581170+00:00",
+  "returncode": 0,
+  "status": "PASS",
+  "known_limitations": [
+    "Provisional 3.5m ramp (9.73 deg) and synthetic mu=0.60 / slip=0.12."
+  ]
+}

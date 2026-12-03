@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_3_ramp_traction",
+  "robot_id": "shared",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["Provisional 3.5m ramp (9.73 deg) and synthetic mu=0.60 / slip=0.12."]
+}

@@ -1,0 +1,6 @@
+bench_id: "bench_4_elevator"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+joint_a_limits_m: [0.0, 0.340]
+joint_b_limits_m: [-0.018, 0.445]
+synthetic_payload_mass_kg: 1.5
+source: "IMPL_BRIEF Section 7.3 (CAD limits) + synthetic fixture actuation"

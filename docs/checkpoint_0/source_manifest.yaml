@@ -1,0 +1,93 @@
+manifest_version: "0.1"
+generated_at: "2026-11-28T16:03:00+05:30"
+input_root: "c:/3D Projects/AutoRobo/Robocon"
+immutable_originals: true
+
+sources:
+  - id: "IMPL_BRIEF"
+    path: "Robocon/MUSTIKA_ROBOCON_2027_Antigravity_Digital_Twin_Implementation_Prompt.md"
+    sha256: "D6ECE858084BB8A5D77A54E7306019966F23C3ACAE144BC020C6F4C0CFCECC32"
+    authority: "controlling_specification"
+    revision: "Review draft, 28 November 2026"
+    notes: "Primary engineering brief covering Sections A-I."
+
+  - id: "R00_DOSSIER"
+    path: "Robocon/MUSTIKA_BR27_TR27_Engineering_Validation_Dossier_R00.pdf"
+    sha256: "297CF927544618289926710B8FAEE506F3B802EE293CB51E531E8CD5C17EA6F0"
+    authority: "historical_v2_review_baseline"
+    revision: "R00 (514 pages)"
+    notes: "Describes v2-based working state; not a released BOM, material cert, physical test, or solved FEA."
+
+  - id: "RAW_BR_CAD"
+    path: "Robocon/engineering_review_ljzrq7ou/BR_cad.json"
+    sha256: "18D795484D6A6574C0112EB3DD5C15469C24D7EF406DD2FA24CD5E1D757E2BAF"
+    authority: "historical_v2_machine_readable"
+    revision: "version=2, timeline=820"
+    notes: "Occurrence tree, bodies, local/installed bboxes, card masses (mostly generic Steel). Refresh export for v3."
+
+  - id: "RAW_TR_CAD"
+    path: "Robocon/engineering_review_ljzrq7ou/TR_cad.json"
+    sha256: "1DB49024D0F169BD11948EC6BEBD1C8040091FF02471DFC8861B1CD826A9B6C0"
+    authority: "historical_v2_machine_readable"
+    revision: "version=2, timeline=295"
+    notes: "All TR cards Steel; two pattern reference failures noted in v3 live readout."
+
+  - id: "BR_CHECKS"
+    path: "Robocon/engineering_review_ljzrq7ou/BR_checks.json"
+    sha256: "06E35EEE44F2E5D99E1EABFA133662CA2D89B1D592008505F8404D6E328C4C9E"
+    authority: "diagnostic_checks"
+    notes: "6 check entries."
+
+  - id: "TR_CHECKS"
+    path: "Robocon/engineering_review_ljzrq7ou/TR_checks.json"
+    sha256: "B706F04FF3FA49C355520A6FFDD1F563FB567AC89801CF70DD33FFCB5BE6A3A1"
+    authority: "diagnostic_checks"
+    notes: "5 check entries."
+
+  - id: "BR_PART_KEYS"
+    path: "Robocon/engineering_review_ljzrq7ou/BR_part_keys.json"
+    sha256: "8687878EA8BCC3F0640664111670A5FF662EA652CA0F549564BD5F4315A77530"
+    authority: "id_mapping"
+    notes: "Preserves R00 part IDs; 340 BR part images (BR-001..BR-340.jpg) also present."
+
+  - id: "TR_PART_KEYS"
+    path: "Robocon/engineering_review_ljzrq7ou/TR_part_keys.json"
+    sha256: "A10C806E7144FE573835CD06188A43560BE0A68E46A77CCE089C26D4EE8A8BAC"
+    authority: "id_mapping"
+    notes: "Preserves R00 part IDs; 123 TR part images (TR-001..TR-123.jpg) also present."
+
+  - id: "MFG_REVIEW"
+    path: "Robocon/TR-BR_Manufacturing_Release_Review.xlsx"
+    sha256: "20B2BA43B0484093C36F4B6245D14D1238DF6A5C344092D86C58B7F74022CEA0"
+    authority: "review_notes"
+    notes: "Stationary handoffs and fit risks; optional regression fixture after coordinate/revision reconciliation."
+
+  - id: "BR_MECH_GUIDE"
+    path: "Robocon/MUSTIKA_BR-27_Illustrated_Mechanism_Guide.pdf"
+    sha256: "3A89C5B389234DCD0AF990C8F21BE4E46BDBE6BDA54FC51ECDB97A86CE11F376"
+    authority: "visual_reference"
+
+  - id: "TR_MECH_GUIDE"
+    path: "Robocon/MUSTIKA_TR-27_Illustrated_Mechanism_Guide.pdf"
+    sha256: "B800F3A0448277121C5F1F9EB8BC53FBD01972E38CEE1349B78370973836020A"
+    authority: "visual_reference"
+
+  - id: "DEMO_VIDEOS"
+    paths:
+      - "Robocon/MUSTIKA_Robocon_120s_All_Ramp_Deliveries_Victory_Spins.mp4"
+      - "Robocon/MUSTIKA_Robocon_120s_Match_Sequence.mp4"
+      - "Robocon/MUSTIKA_Robocon_120s_TR_Ramp_BR_Stairs.mp4"
+      - "Robocon/MUSTIKA_TR-27_BR-27_Joint_Demonstration.mp4"
+    sha256:
+      - "1D991B780693B6D7409B27BC4B186D539FB215374F3054BC0731A3861226E272"
+      - "97F21F9E66F2E9A2D2DF5236D339F86EE1BC3AF440C39FF69913A29449A910E8"
+      - "EB82BB5A9598BE35F9EB0B8FA5393148E4A398246DC4C3D2626A263A40D8AFF2"
+      - "E89C7C41A1CFD0483E8443D6BF2227F6B5C83C55CEB43528F10B98FD548FE15C"
+    authority: "visual_storyboard_only"
+    notes: "Not contact/force evidence, not geometry source measurements, not referee adjudication."
+
+missing_or_external_assets:
+  - "Per-link STEP/STL/OBJ/DAE meshes for BR-27 (v3) and TR-27 (v3)"
+  - "Official ABU Robocon 2027 Rulebook V1.1 PDF & Field Appendix V1.1 PDF (referenced by URL in brief, not present locally in Robocon/)"
+  - "TEAM-BR / TEAM-RATIONALE PDFs (referenced at external AppData path in brief, not present in Robocon/)"
+  - "Vendor motor/driver/gearbox/pneumatic/vacuum/battery datasheets"

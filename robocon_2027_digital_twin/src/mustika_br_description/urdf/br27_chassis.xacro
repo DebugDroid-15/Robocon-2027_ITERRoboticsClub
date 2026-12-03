@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="br27_chassis" params="prefix">
+    <link name="${prefix}base_link"/>
+
+    <joint name="${prefix}base_to_chassis" type="fixed">
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}chassis_link"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </joint>
+
+    <!-- 6061-T6 pocketed chassis CNC plate (546 x 510 x 7 mm; Fusion CoM Z ~71 mm) -->
+    <link name="${prefix}chassis_link">
+      <visual>
+        <origin xyz="0.017 0.0 0.071" rpy="0 0 0"/>
+        <geometry><box size="0.546 0.510 0.033"/></geometry>
+        <material name="br_alu_silver"/>
+      </visual>
+      <collision>
+        <origin xyz="0.017 0.0 0.071" rpy="0 0 0"/>
+        <geometry><box size="0.546 0.510 0.033"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

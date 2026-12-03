@@ -1,0 +1,17 @@
+difficulty_levels:
+  BEGINNER:
+    guidance_hints: true
+    step_confirmation: true
+    multiplier: 1.0
+  INTERMEDIATE:
+    guidance_hints: true
+    step_confirmation: false
+    multiplier: 1.0
+  ADVANCED:
+    guidance_hints: false
+    step_confirmation: false
+    multiplier: 1.0
+  EXPERT:
+    guidance_hints: false
+    step_confirmation: false
+    multiplier: 1.0

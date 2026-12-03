@@ -1,0 +1,9 @@
+{
+  "scenario": "emergency_stop_during_autonomy",
+  "robot": "tr27",
+  "start_pose_xyyaw": [0.0, 0.0, 0.0],
+  "goal_xy_m": [2.0, 0.0],
+  "estop_at_step": 4,
+  "expected_outcome": "SAFETY_ABORTED",
+  "expected_safety_state": "ESTOP_ACTIVE"
+}

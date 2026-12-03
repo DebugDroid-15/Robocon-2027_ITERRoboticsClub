@@ -1,0 +1,52 @@
+robot_id: "tr"
+source_reference: "IMPL_BRIEF Section A"
+components:
+  - id: "TR_CHASSIS_SUBTREE"
+    name: "U-shaped rail chassis, rear deck, and side rails"
+    bbox_mm: [652, 536, 609]
+    card_mass_kg_diagnostic: 53.4331
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "provisional"
+  - id: "TR_FIXED_MAST"
+    name: "Fixed open mast and lift drive/idler"
+    bbox_mm: [462, 190, 531]
+    card_mass_kg_diagnostic: 10.9621
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "TR_BATTERY_CTRL"
+    name: "Battery and controls reservation"
+    bbox_mm: [326, 141, 93]
+    card_mass_kg_diagnostic: 15.0891
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "TR_MOVING_MAST_BOOM"
+    name: "Moving mast, carriage, and inner telescoping boom"
+    bbox_mm: [442, 84, 525]
+    card_mass_kg_diagnostic: 10.7098
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "provisional"
+  - id: "TR_VACUUM_WRIST"
+    name: "Roll wrist, 4x 38mm vacuum head, 78mm bellows"
+    bbox_mm: [160, 152, 96]
+    card_mass_kg_diagnostic: 2.1036
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "TR_BALL_QUILL"
+    name: "Deployable cup / ball-handling quill"
+    bbox_mm: [78, 78, 100]
+    card_mass_kg_diagnostic: 0.6595
+    physical_mass_kg: null
+    evidence: "UNRESOLVED"
+    status: "unresolved"
+  - id: "TR_MECANUM_WHEELS"
+    name: "4x 152mm A/B diagonal mecanum wheel modules"
+    bbox_mm: [72, 147.8, 152]
+    card_mass_kg_diagnostic: 5.3425
+    physical_mass_kg: null
+    evidence: "CAD_DERIVED"
+    status: "unresolved"

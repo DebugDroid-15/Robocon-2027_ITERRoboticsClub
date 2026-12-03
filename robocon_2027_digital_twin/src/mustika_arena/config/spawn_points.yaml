@@ -1,0 +1,12 @@
+# Robot & Object Spawn Points (arena_world frame, SI metres & radians)
+robots:
+  br:
+    entity_name: "mustika_br27"
+    namespace: "/br"
+    pose_xyz_rpy: [-4.500, -2.000, 0.010, 0.0, 0.0, 0.0]
+    status: "PROVISIONAL"
+  tr:
+    entity_name: "mustika_tr27"
+    namespace: "/tr"
+    pose_xyz_rpy: [-4.500, 2.000, 0.010, 0.0, 0.0, 0.0]
+    status: "PROVISIONAL"

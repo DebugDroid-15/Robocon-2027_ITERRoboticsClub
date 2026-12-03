@@ -1,0 +1,9 @@
+rule_provenance:
+  allowed_classifications:
+    - "OFFICIAL_VERIFIED"
+    - "SOURCE_DERIVED"
+    - "PROVISIONAL"
+    - "UNRESOLVED"
+    - "DISABLED"
+  provisional_cannot_promote_to_official: true
+  require_source_for_official: true

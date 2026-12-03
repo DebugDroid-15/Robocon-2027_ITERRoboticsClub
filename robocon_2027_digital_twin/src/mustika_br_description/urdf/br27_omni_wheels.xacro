@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="br27_omni_wheel" params="prefix name parent xyz_m visual_rpy shaft_axis wheel_axis_mode">
+    <joint name="${prefix}${name}_wheel_joint" type="continuous">
+      <parent link="${parent}"/>
+      <child link="${prefix}${name}_wheel_link"/>
+      <origin xyz="${xyz_m}" rpy="0 0 0"/>
+      <xacro:if value="${wheel_axis_mode == 'cad_reported_z'}">
+        <axis xyz="0 0 1"/>
+      </xacro:if>
+      <xacro:unless value="${wheel_axis_mode == 'cad_reported_z'}">
+        <axis xyz="${shaft_axis}"/>
+      </xacro:unless>
+    </joint>
+
+    <!-- 76.2mm Swedish 90-deg omni proxy (radius 0.0381 m) -->
+    <link name="${prefix}${name}_wheel_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="${visual_rpy}"/>
+        <geometry><cylinder radius="0.0381" length="0.038"/></geometry>
+        <material name="br_wheel_black"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="${visual_rpy}"/>
+        <geometry><cylinder radius="0.0381" length="0.038"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+
+  <xacro:macro name="br27_omni_wheels" params="prefix parent wheel_axis_mode">
+    <xacro:br27_omni_wheel prefix="${prefix}" name="front_left"  parent="${parent}" xyz_m=" 0.198  0.198 0.0381" visual_rpy="1.5707963 0 -0.7853982" shaft_axis=" 0.7071068 -0.7071068 0" wheel_axis_mode="${wheel_axis_mode}"/>
+    <xacro:br27_omni_wheel prefix="${prefix}" name="front_right" parent="${parent}" xyz_m=" 0.198 -0.198 0.0381" visual_rpy="1.5707963 0  0.7853982" shaft_axis=" 0.7071068  0.7071068 0" wheel_axis_mode="${wheel_axis_mode}"/>
+    <xacro:br27_omni_wheel prefix="${prefix}" name="rear_left"   parent="${parent}" xyz_m="-0.198  0.198 0.0381" visual_rpy="1.5707963 0  0.7853982" shaft_axis="-0.7071068 -0.7071068 0" wheel_axis_mode="${wheel_axis_mode}"/>
+    <xacro:br27_omni_wheel prefix="${prefix}" name="rear_right"  parent="${parent}" xyz_m="-0.198 -0.198 0.0381" visual_rpy="1.5707963 0 -0.7853982" shaft_axis="-0.7071068  0.7071068 0" wheel_axis_mode="${wheel_axis_mode}"/>
+  </xacro:macro>
+</robot>

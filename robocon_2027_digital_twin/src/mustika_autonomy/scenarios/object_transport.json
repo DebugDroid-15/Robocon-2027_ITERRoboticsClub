@@ -1,0 +1,8 @@
+{
+  "scenario": "object_transport",
+  "robot": "br27",
+  "start_pose_xyyaw": [-1.0, -0.5, 0.0],
+  "goal_xy_m": [1.0, 0.5],
+  "payload_attached": true,
+  "expected_outcome": "COMPLETE"
+}

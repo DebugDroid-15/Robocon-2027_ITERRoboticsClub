@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bench_4_elevator_1795881575",
+  "bench_id": "bench_4_elevator",
+  "robot_id": "br",
+  "physics_engine": "dart",
+  "gazebo_version": "8.11.0",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "iterations": 500,
+  "sim_time_s": 0.5,
+  "wall_elapsed_s": 3.6358,
+  "real_time_factor": 0.1375,
+  "start_time": "2026-11-28T15:59:32.118456+00:00",
+  "end_time": "2026-11-28T15:59:35.753965+00:00",
+  "returncode": 0,
+  "status": "PASS",
+  "known_limitations": [
+    "Belt routing, 5:1 reducer torque, and brake holding unresolved (U04); synthetic JointPositionController."
+  ]
+}

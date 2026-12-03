@@ -1,0 +1,9 @@
+algorithm: "dwa"
+max_vx_m_s: 1.0
+max_vy_m_s: 0.6
+max_wz_rad_s: 1.5
+max_accel_m_s2: 1.5
+sim_horizon_s: 0.8
+dt_s: 0.1
+min_obstacle_clearance_m: 0.40
+source: "Checkpoint 9 local DWA planner (provisional limits)"

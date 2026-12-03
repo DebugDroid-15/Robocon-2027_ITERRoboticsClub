@@ -1,0 +1,28 @@
+MUSTIKA BR-27 & TR-27 | ORIGINAL ROBOTS ONLY | ENGINEERING LIBRARY
+Faculty review. Not a fabrication release, weighed robot BOM or a physical validation certificate.
+
+15 PDF volumes; 24 pages maximum per volume. 491 images and 4 videos.
+Start with PDF 01 (system map and illustrated guides). PDFs 02–10 cover the Builder, 11–13 cover the Transporter, 14 covers calculations, and 15 covers hardware, electronics, failure modes and release decisions.
+The 12 detail catalogues use A3 landscape spreads with two full-scale A4 source sheets per spread after the cover. Zoom in or print A3 at actual size. The searchable part finder lists each body, parent, quantity, CAD mass, local bounding box, volume and PDF page. Source-dossier folios printed on the sheets are deliberately retained and differ from the new PDF page numbers.
+Image provenance: Original Fusion view plates for BR-001 through BR-340 and TR-001 through TR-123 (isometric, front, top and side). Assembly views include front/rear/left/right/top/bottom/isometric plus displaced subassembly views. Added native shaded camera views are named by direction. A previous support annotation is historical, not an R00 drawing. No claim of all continuously possible angles.
+Wireframes: no confirmed native wireframe images in this delivery. Native viewport scripting was blocked; UI input required the Fusion window in front. Do not label line-like shading or bounding boxes as CAD wireframes.
+Stress: Analytical_Not_FEA contains analytical station plots for an idealized Builder landing axle and Transporter boom, plus the available load diagrams, CG and sizing graphs. The 1 kN Builder screen is a normalization load, not an actual reaction. The CAD audit contained no solved FEA or measured stress-test dataset. No physical strain video, fake contour or solver screenshot is supplied.
+Videos: Four original-model kinematic MP4s are included. All_Ramp_Deliveries_Victory_Spins is the latest match presentation; TR_Ramp_BR_Stairs and Match_Sequence are prior route revisions. Joint_Demonstration is the short subsystem demonstration. These are not autonomous navigation, contact dynamics, or loaded-climb tests.
+Index_and_Data includes the R00 CAD and pose observations and the weight/procurement and mechanical calculation workbooks. R00 uses almost entirely generic-steel material cards; a static view/pose cannot establish installed mass, safety or motion capability. Where an actual datum, fit, actuator, supplier rating, load or geometry is unresolved, consult the release gates in Volumes 14–15.
+
+VOLUMES
+01 | 15 pages | System architecture, field tasks and visual guide
+02 | 20 pages | BR-27 | Fixed platform and instrument bays
+03 | 24 pages | BR-27 | Front climbing frames and guides
+04 | 16 pages | BR-27 | Port guide fastener catalogue
+05 | 16 pages | BR-27 | Starboard guide fastener catalogue
+06 | 19 pages | BR-27 | Rear support mounts and four drive cartridges
+07 | 21 pages | BR-27 | Eight front outrigger bolt stacks
+08 | 23 pages | BR-27 | Cascade mast, carriage and roll wrist
+09 | 20 pages | BR-27 | Jaw slides, rear legs, drive wheels and reach tube
+10 | 21 pages | BR-27 | Front landing carriages and rollers
+11 | 24 pages | TR-27 | Open chassis, mast foundation and drive mounts
+12 | 17 pages | TR-27 | Lift transmission, carriage and telescoping reach
+13 | 24 pages | TR-27 | Vacuum tool, Mustika quill and mecanum assemblies
+14 | 18 pages | Mechanical calculations, loading and analytical evidence
+15 | 20 pages | Hardware, electronics, manufacturing and validation gates

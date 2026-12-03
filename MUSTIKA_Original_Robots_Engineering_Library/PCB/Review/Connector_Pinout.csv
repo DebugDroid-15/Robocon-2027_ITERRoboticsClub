@@ -1,0 +1,84 @@
+﻿Connector,Function,Physical pin,Schematic net,MCU pin where directly connected
+J1,"Raspberry Pi socket, underside",1,NC,
+J1,"Raspberry Pi socket, underside",2,+5V,
+J1,"Raspberry Pi socket, underside",3,NC,
+J1,"Raspberry Pi socket, underside",4,+5V,
+J1,"Raspberry Pi socket, underside",5,NC,
+J1,"Raspberry Pi socket, underside",6,GND,
+J1,"Raspberry Pi socket, underside",7,NC,
+J1,"Raspberry Pi socket, underside",8,PI_TX,56
+J1,"Raspberry Pi socket, underside",9,GND,
+J1,"Raspberry Pi socket, underside",10,PI_RX,55
+J1,"Raspberry Pi socket, underside",11,NC,
+J1,"Raspberry Pi socket, underside",12,NC,
+J1,"Raspberry Pi socket, underside",13,NC,
+J1,"Raspberry Pi socket, underside",14,GND,
+J1,"Raspberry Pi socket, underside",15,NC,
+J1,"Raspberry Pi socket, underside",16,NC,
+J1,"Raspberry Pi socket, underside",17,NC,
+J1,"Raspberry Pi socket, underside",18,NC,
+J1,"Raspberry Pi socket, underside",19,NC,
+J1,"Raspberry Pi socket, underside",20,GND,
+J1,"Raspberry Pi socket, underside",21,NC,
+J1,"Raspberry Pi socket, underside",22,NC,
+J1,"Raspberry Pi socket, underside",23,NC,
+J1,"Raspberry Pi socket, underside",24,NC,
+J1,"Raspberry Pi socket, underside",25,GND,
+J1,"Raspberry Pi socket, underside",26,NC,
+J1,"Raspberry Pi socket, underside",27,NC,
+J1,"Raspberry Pi socket, underside",28,NC,
+J1,"Raspberry Pi socket, underside",29,NC,
+J1,"Raspberry Pi socket, underside",30,GND,
+J1,"Raspberry Pi socket, underside",31,NC,
+J1,"Raspberry Pi socket, underside",32,NC,
+J1,"Raspberry Pi socket, underside",33,NC,
+J1,"Raspberry Pi socket, underside",34,GND,
+J1,"Raspberry Pi socket, underside",35,NC,
+J1,"Raspberry Pi socket, underside",36,NC,
+J1,"Raspberry Pi socket, underside",37,NC,
+J1,"Raspberry Pi socket, underside",38,NC,
+J1,"Raspberry Pi socket, underside",39,GND,
+J1,"Raspberry Pi socket, underside",40,NC,
+J2,"CAN, this robot only",1,CANH,
+J2,"CAN, this robot only",2,CANL,
+J2,"CAN, this robot only",3,GND,
+J3,Drive front left,1,FL_PWM,39
+J3,Drive front left,2,FL_DIR,1
+J3,Drive front left,3,GND,
+J4,Drive front right,1,FR_PWM,41
+J4,Drive front right,2,FR_DIR,2
+J4,Drive front right,3,GND,
+J5,Drive rear left,1,RL_PWM,43
+J5,Drive rear left,2,RL_DIR,3
+J5,Drive rear left,3,GND,
+J6,Drive rear right,1,RR_PWM,44
+J6,Drive rear right,2,RR_DIR,4
+J6,Drive rear right,3,GND,
+J7,"External lift, wrist and tool drivers",1,LIFT_STEP,59
+J7,"External lift, wrist and tool drivers",2,LIFT_DIR,84
+J7,"External lift, wrist and tool drivers",3,WRIST_STEP,60
+J7,"External lift, wrist and tool drivers",4,WRIST_DIR,85
+J7,"External lift, wrist and tool drivers",5,TOOL_REQ,87
+J7,"External lift, wrist and tool drivers",6,GND,
+J8,Dry-contact or conditioned 3.3 V status inputs,1,STOP_OK,7
+J8,Dry-contact or conditioned 3.3 V status inputs,2,HOME_A,15
+J8,Dry-contact or conditioned 3.3 V status inputs,3,HOME_B,16
+J8,Dry-contact or conditioned 3.3 V status inputs,4,START_REQ,32
+J8,Dry-contact or conditioned 3.3 V status inputs,5,FREEZE_REQ,33
+J8,Dry-contact or conditioned 3.3 V status inputs,6,GND,
+J9,SWD programming,1,+3V3,
+J9,SWD programming,2,SWDIO,72
+J9,SWD programming,3,GND,
+J9,SWD programming,4,SWCLK,76
+J9,SWD programming,5,NRST,14
+J10,"Four quadrature channels, 3.3 V inputs only",1,FL_A,22
+J10,"Four quadrature channels, 3.3 V inputs only",2,FL_B,23
+J10,"Four quadrature channels, 3.3 V inputs only",3,FR_A,30
+J10,"Four quadrature channels, 3.3 V inputs only",4,FR_B,31
+J10,"Four quadrature channels, 3.3 V inputs only",5,RL_A,92
+J10,"Four quadrature channels, 3.3 V inputs only",6,RL_B,93
+J10,"Four quadrature channels, 3.3 V inputs only",7,RR_A,63
+J10,"Four quadrature channels, 3.3 V inputs only",8,RR_B,64
+J10,"Four quadrature channels, 3.3 V inputs only",9,GND,
+JP1,Optional CAN termination jumper,1,TERM_LINK,
+JP1,Optional CAN termination jumper,2,CANL,

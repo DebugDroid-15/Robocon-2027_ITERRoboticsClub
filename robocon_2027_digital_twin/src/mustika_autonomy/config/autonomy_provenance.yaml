@@ -1,0 +1,6 @@
+provenance:
+  autonomy_tier: "PROVISIONAL_SOFTWARE_STACK"
+  competition_ready: false
+  ground_truth_in_autonomy: false
+  unresolved_refs: ["U01", "U02", "U03", "U04", "U05", "U06", "U07"]
+source: "Checkpoint 9 autonomy provenance"

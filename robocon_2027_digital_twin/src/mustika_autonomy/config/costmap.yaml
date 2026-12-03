@@ -1,0 +1,4 @@
+inflation_radius_m: 0.45
+robot_radius_m: 0.38
+unknown_space_traversable: false
+source: "CP3/CP4 stowed footprints + provisional safety margin"

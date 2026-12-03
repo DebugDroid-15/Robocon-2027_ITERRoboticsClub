@@ -1,0 +1,58 @@
+# ROBOCON 2027 Field Zones (SI units, arena_world frame)
+# Dimensions from IMPL_BRIEF Section E3; exact X/Y placements marked PROVISIONAL until Appendix V1.1 PDF cross-check.
+zones:
+  - zone_id: "start_red_br"
+    name: "Red BR Start Zone"
+    category: "starting_zone"
+    team: "red"
+    size_xy_m: [0.700, 0.700]
+    center_xyz_m: [-4.500, -2.000, 0.001]
+    status: "PROVISIONAL"
+
+  - zone_id: "start_red_tr"
+    name: "Red TR Start Zone"
+    category: "starting_zone"
+    team: "red"
+    size_xy_m: [0.700, 0.700]
+    center_xyz_m: [-4.500, 2.000, 0.001]
+    status: "PROVISIONAL"
+
+  - zone_id: "retry_red"
+    name: "Red Retry Zone"
+    category: "starting_zone"
+    team: "red"
+    size_xy_m: [0.700, 0.700]
+    center_xyz_m: [-4.500, 0.000, 0.001]
+    status: "PROVISIONAL"
+
+  - zone_id: "storage_red"
+    name: "Red Storage Area"
+    category: "object_placement_zone"
+    team: "red"
+    size_xy_m: [1.000, 2.000]
+    center_xyz_m: [-3.600, 3.800, 0.001]
+    status: "PROVISIONAL"
+
+  - zone_id: "transfer_area_red"
+    name: "Red Transfer Area"
+    category: "operating_zone"
+    team: "red"
+    size_xy_m: [1.000, 1.000]
+    center_xyz_m: [-2.200, 0.000, 0.601]
+    status: "PROVISIONAL"
+
+  - zone_id: "ground_shared_area"
+    name: "Ground Shared Area"
+    category: "scoring_zone"
+    team: "shared"
+    size_xy_m: [1.200, 1.200]
+    center_xyz_m: [0.000, -4.200, 0.001]
+    status: "PROVISIONAL"
+
+  - zone_id: "building_spot_l1_red"
+    name: "L1 Building Spot (Red)"
+    category: "scoring_zone"
+    team: "red"
+    size_xy_m: [0.500, 0.500]
+    center_xyz_m: [-2.000, -1.500, 0.601]
+    status: "PROVISIONAL"

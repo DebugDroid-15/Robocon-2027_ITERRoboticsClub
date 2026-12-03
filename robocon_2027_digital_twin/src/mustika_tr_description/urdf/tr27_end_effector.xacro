@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_vacuum_cup" params="prefix name parent xyz_m radius_m length_m">
+    <joint name="${prefix}${name}_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}${name}_link"/>
+      <origin xyz="${xyz_m}" rpy="0 0 0"/>
+    </joint>
+    <link name="${prefix}${name}_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><cylinder radius="${radius_m}" length="${length_m}"/></geometry>
+        <material name="tr_vacuum_blue"/>
+      </visual>
+    </link>
+  </xacro:macro>
+
+  <xacro:macro name="tr27_end_effector" params="prefix parent">
+    <!-- Native Joint E: -0.044 to 0.0 m along +Z -->
+    <joint name="${prefix}vacuum_deploy_joint" type="prismatic">
+      <parent link="${parent}"/>
+      <child link="${prefix}vacuum_plate_link"/>
+      <origin xyz="0.045 0.0 0.015" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-0.044" upper="0.0" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}vacuum_plate_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.100 0.120 0.012"/></geometry>
+        <material name="tr_alu_grey"/>
+      </visual>
+    </link>
+
+    <!-- 4x nominal 38mm cups (radius 0.019 m) + 1x separate 78mm bellows (radius 0.039 m) -->
+    <xacro:tr27_vacuum_cup prefix="${prefix}" name="vacuum_cup_1" parent="${prefix}vacuum_plate_link" xyz_m=" 0.035  0.040 -0.020" radius_m="0.019" length_m="0.025"/>
+    <xacro:tr27_vacuum_cup prefix="${prefix}" name="vacuum_cup_2" parent="${prefix}vacuum_plate_link" xyz_m=" 0.035 -0.040 -0.020" radius_m="0.019" length_m="0.025"/>
+    <xacro:tr27_vacuum_cup prefix="${prefix}" name="vacuum_cup_3" parent="${prefix}vacuum_plate_link" xyz_m="-0.035  0.040 -0.020" radius_m="0.019" length_m="0.025"/>
+    <xacro:tr27_vacuum_cup prefix="${prefix}" name="vacuum_cup_4" parent="${prefix}vacuum_plate_link" xyz_m="-0.035 -0.040 -0.020" radius_m="0.019" length_m="0.025"/>
+    <xacro:tr27_vacuum_cup prefix="${prefix}" name="bellows_cup"  parent="${prefix}vacuum_plate_link" xyz_m=" 0.000  0.000 -0.025" radius_m="0.039" length_m="0.035"/>
+
+    <!-- Independent ball-handling quill (separate from vacuum cups) -->
+    <joint name="${prefix}ball_quill_joint" type="prismatic">
+      <parent link="${parent}"/>
+      <child link="${prefix}ball_quill_link"/>
+      <origin xyz="0.020 0.0 -0.050" rpy="0 0 0"/>
+      <axis xyz="0 0 -1"/>
+      <limit lower="0.0" upper="0.080" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}ball_quill_link">
+      <visual>
+        <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+        <geometry><cylinder radius="0.015" length="0.050"/></geometry>
+        <material name="tr_accent_orange"/>
+      </visual>
+    </link>
+  </xacro:macro>
+</robot>

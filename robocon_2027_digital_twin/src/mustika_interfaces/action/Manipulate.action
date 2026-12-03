@@ -1,0 +1,39 @@
+# Manipulate.action — Public tool action for BR (jaw/wrist) and TR (vacuum/quill/roll).
+# Endpoint: /<r>/manipulate
+
+# Goal
+uint8 OP_STOW = 0
+uint8 OP_BR_JAW_OPEN = 1
+uint8 OP_BR_JAW_CLOSE = 2
+uint8 OP_BR_WRIST_ROTATE = 3
+uint8 OP_TR_VACUUM_DEPLOY = 4
+uint8 OP_TR_VACUUM_ENGAGE = 5
+uint8 OP_TR_VACUUM_RELEASE = 6
+uint8 OP_TR_QUILL_DEPLOY = 7
+uint8 OP_TR_QUILL_RETRACT = 8
+
+uint8 operation
+string local_observation_id
+string named_posture
+float64 target_position         # [m] or [rad] in permitted local frame
+bool has_target_position
+builtin_interfaces/Duration max_duration
+uint32 required_conditions_mask
+---
+# Result
+uint8 OUTCOME_SUCCEEDED = 0
+uint8 OUTCOME_ABORTED = 1
+uint8 OUTCOME_TIMEOUT = 2
+uint8 OUTCOME_BLOCKED_INTERLOCK = 3
+uint8 OUTCOME_GRIP_OR_SEAL_FAILED = 4
+
+uint8 outcome
+builtin_interfaces/Time finished_time
+bool object_retained
+string diagnostics
+---
+# Feedback
+uint8 phase
+float64 measured_tool_state     # [m], [rad], or [Pa] depending on operation
+float64 progress_fraction       # [0.0, 1.0]
+string local_contact_evidence

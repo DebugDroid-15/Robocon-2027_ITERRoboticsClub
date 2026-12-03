@@ -1,0 +1,41 @@
+robot_id: "tr"
+namespace: "/tr"
+sensors:
+  - sensor_id: "tr_imu"
+    type: "imu"
+    parent_frame: "tr_chassis_link"
+    mounting_frame: "tr_imu_link"
+    xyz_m: [0.0, 0.0, 0.140]
+    rpy_rad: [0.0, 0.0, 0.0]
+    update_hz: 100.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional TR chassis IMU mount (U06 unresolved)"
+  - sensor_id: "tr_front_rgb"
+    type: "rgb_camera"
+    parent_frame: "tr_chassis_link"
+    mounting_frame: "tr_camera_link"
+    optical_frame: "tr_camera_optical_frame"
+    xyz_m: [0.240, 0.0, 0.320]
+    rpy_rad: [0.0, 0.15, 0.0]
+    update_hz: 15.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional TR front camera mount (U06 unresolved)"
+  - sensor_id: "tr_front_depth"
+    type: "depth_camera"
+    parent_frame: "tr_chassis_link"
+    mounting_frame: "tr_depth_camera_link"
+    optical_frame: "tr_depth_optical_frame"
+    xyz_m: [0.240, 0.040, 0.320]
+    rpy_rad: [0.0, 0.15, 0.0]
+    update_hz: 15.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional TR depth camera mount (U06 unresolved)"
+  - sensor_id: "tr_lidar"
+    type: "lidar_2d"
+    parent_frame: "tr_chassis_link"
+    mounting_frame: "tr_lidar_link"
+    xyz_m: [0.220, 0.0, 0.220]
+    rpy_rad: [0.0, 0.0, 0.0]
+    update_hz: 10.0
+    fidelity_tier: "TIER_2_PHYSICS_SIMULATED"
+    source: "Provisional TR LiDAR mount (U06 unresolved)"

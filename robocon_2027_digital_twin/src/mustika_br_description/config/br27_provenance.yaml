@@ -1,0 +1,25 @@
+# BR-27 Component Provenance (Checkpoint 4)
+robot_id: "BR-27"
+model_mode: "visual_only_kinematic_demo"
+inertial_status: "UNRESOLVED"
+components:
+  - component_id: "BR_CHASSIS"
+    geometry: { type: "visual_proxy", source: "BR_cad.json (510x546x7mm plate) / IMPL_BRIEF Section A", status: "PROVISIONAL_PROXY" }
+    collision: { available: true, type: "simplified_box_proxy", status: "PROVISIONAL_PROXY" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "BR_OMNI_WHEELS"
+    geometry: { type: "cylinder_proxy_76_2mm", source: "IMPL_BRIEF Section B", status: "PROVISIONAL_PROXY" }
+    wheel_axis: { status: "CONFLICTING_EVIDENCE", note: "CAD joint (0,0,1) vs shaft bores (+/-0.70711, +/-0.70711, 0)" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "BR_ELEVATOR_CASCADE"
+    geometry: { type: "visual_proxy", source: "IMPL_BRIEF Section A/B", status: "PROVISIONAL_PROXY" }
+    transmission: { belt_ratio: null, status: "UNRESOLVED" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "BR_WRIST_AND_JAWS"
+    geometry: { type: "visual_proxy", source: "IMPL_BRIEF Section A/B", status: "PROVISIONAL_PROXY" }
+    jaw_linkage_ratio: { value: null, status: "UNRESOLVED" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }
+  - component_id: "BR_FRONT_CLIMB_AND_REAR_SUPPORT"
+    geometry: { type: "visual_proxy", source: "IMPL_BRIEF Section A/B", status: "PROVISIONAL_PROXY" }
+    actuator_forces: { value: null, status: "UNRESOLVED" }
+    inertial: { mass_kg: null, status: "UNRESOLVED" }

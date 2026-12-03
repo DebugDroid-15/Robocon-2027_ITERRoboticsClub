@@ -1,0 +1,20 @@
+{
+  "scenario_id": "dual_robot_spawn",
+  "scenario_name": "Dual-Robot Arena Spawn (BR-27 & TR-27)",
+  "robot_selection": ["br", "tr"],
+  "initial_conditions": {
+    "world_sdf": "src/mustika_arena/worlds/robocon_2027_provisional.sdf",
+    "poses": {
+      "br": [-4.5, -2.0, 0.01, 0.0, 0.0, 0.0],
+      "tr": [-4.5,  2.0, 0.01, 0.0, 0.0, 0.0]
+    },
+    "objects": []
+  },
+  "physics_profile": "visual_demo",
+  "parameter_profile": "visual_demo",
+  "random_seed": 42,
+  "simulation_settings": {"step_size_s": 0.001, "time_budget_s": 10.0, "gui": false, "record_bag": false},
+  "success_criteria": ["Both robots spawn in distinct namespaces /br and /tr without TF conflict"],
+  "failure_criteria": ["TF collision or spawn overlap"],
+  "expected_events": []
+}

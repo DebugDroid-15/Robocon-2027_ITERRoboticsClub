@@ -1,0 +1,28 @@
+# RunScenario.action — Simulation orchestration action (never exposed to competition autonomy).
+# Endpoint: /scenario/run
+
+# Goal
+string scenario_id
+string mode_id
+string profile_id
+uint64 seed
+uint64 requested_epoch
+bool record_bag
+---
+# Result
+uint8 OUTCOME_PASSED = 0
+uint8 OUTCOME_FAILED = 1
+uint8 OUTCOME_BLOCKED = 2
+uint8 OUTCOME_CANCELLED = 3
+
+uint8 outcome
+uint64 new_epoch
+string run_id
+string artifact_reference
+string message
+---
+# Feedback
+uint8 phase
+builtin_interfaces/Duration elapsed_time
+string current_step
+float64 real_time_factor

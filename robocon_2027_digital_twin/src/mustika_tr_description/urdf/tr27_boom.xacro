@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_boom" params="prefix parent">
+    <!-- Native Joint C: -0.200 to 0.0 m along +Y_c (-X_r) -->
+    <joint name="${prefix}boom_joint" type="prismatic">
+      <parent link="${parent}"/>
+      <child link="${prefix}boom_link"/>
+      <origin xyz="0.133 0.0 0.0" rpy="0 0 0"/>
+      <axis xyz="-1 0 0"/>
+      <limit lower="-0.200" upper="0.0" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}boom_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.319 0.074 0.074"/></geometry>
+        <material name="tr_alu_grey"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.319 0.074 0.074"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

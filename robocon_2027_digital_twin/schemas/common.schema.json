@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iter-robotics.local/schemas/common.schema.json",
+  "title": "ROBOCON 2027 Common Schema Definitions",
+  "description": "Reusable SI units, robot identifiers, evidence classifications, validation states, and provenance definitions.",
+  "$defs": {
+    "si_unit": {
+      "type": "string",
+      "enum": [
+        "m", "mm", "kg", "s", "rad", "deg",
+        "m/s", "rad/s", "m/s^2", "rad/s^2",
+        "N", "N*m", "Pa", "kPa", "V", "A", "W", "J",
+        "K", "kg/s", "kg*m^2", "ratio", "dimensionless"
+      ]
+    },
+    "robot_id": {
+      "type": "string",
+      "enum": ["br", "tr", "shared", "arena"]
+    },
+    "evidence_status": {
+      "type": "string",
+      "enum": [
+        "CAD_DERIVED",
+        "SOURCE_DOCUMENT",
+        "MEASURED",
+        "VENDOR_SPECIFICATION",
+        "ANALYTICAL",
+        "SIMULATED",
+        "PROVISIONAL",
+        "UNRESOLVED"
+      ]
+    },
+    "validation_status": {
+      "type": "string",
+      "enum": ["verified", "provisional", "blocked", "unresolved", "failed", "not_applicable"]
+    },
+    "simulation_mode": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "visual_demo",
+        "physics_provisional",
+        "calibrated_candidate",
+        "competition_rule_profile"
+      ]
+    },
+    "source_reference": {
+      "type": "object",
+      "required": ["source_id", "locator"],
+      "properties": {
+        "source_id": { "type": "string", "minLength": 1 },
+        "locator": { "type": "string", "minLength": 1 },
+        "sha256": { "type": ["string", "null"], "pattern": "^[A-Fa-f0-9]{64}$" }
+      },
+      "additionalProperties": false
+    },
+    "iso_timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "error_code": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "MISSING_SPECIFICATION",
+        "INTERLOCK_VIOLATION",
+        "STABILITY_MARGIN_EXCEEDED",
+        "ACTUATOR_SATURATION",
+        "VACUUM_SEAL_LOST",
+        "GRIP_SLIP",
+        "WATCHDOG_TIMEOUT",
+        "RULE_VIOLATION",
+        "UNRESOLVED_ROUTE_POLICY"
+      ]
+    }
+  }
+}

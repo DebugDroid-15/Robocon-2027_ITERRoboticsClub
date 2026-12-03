@@ -1,0 +1,6 @@
+training_provenance:
+  classification: "ENGINEERING_TRAINING"
+  official_competition_claims: false
+  physical_certification_claims: false
+  synthetic_manipulation_note: "Grasping and vacuum remain synthetic/provisional in simulation."
+  gpu_acceleration_claimed: false

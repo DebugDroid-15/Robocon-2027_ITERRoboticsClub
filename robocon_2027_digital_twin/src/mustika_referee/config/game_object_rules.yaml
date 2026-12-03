@@ -1,0 +1,15 @@
+game_object_rules:
+  source_package: "mustika_arena"
+  object_types:
+    earth_block:
+      provenance: "SOURCE_DERIVED"
+      allowed_robots: ["br27", "tr27"]
+      valid_target_zones: ["storage_red", "transfer_area_red", "ground_shared_area", "building_spot_l1_red"]
+    sky_block:
+      provenance: "SOURCE_DERIVED"
+      allowed_robots: ["br27", "tr27"]
+      valid_target_zones: ["storage_red", "transfer_area_red", "ground_shared_area", "building_spot_l1_red"]
+    mustika_ball:
+      provenance: "SOURCE_DERIVED"
+      allowed_robots: ["br27", "tr27"]
+      valid_target_zones: ["ground_shared_area", "building_spot_l1_red"]

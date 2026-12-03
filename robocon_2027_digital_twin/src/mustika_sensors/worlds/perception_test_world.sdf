@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<!-- Perception Test World: Earth, Sky, and Mustika objects in front of camera -->
+<sdf version="1.9">
+  <world name="perception_test_world">
+    <physics name="default_physics" type="dart"><max_step_size>0.001</max_step_size><real_time_factor>1.0</real_time_factor></physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <gravity>0 0 -9.80665</gravity>
+    <light type="directional" name="sun"><pose>0 0 8 0 0 0</pose><direction>-0.4 0.2 -0.9</direction><diffuse>0.9 0.9 0.9 1</diffuse></light>
+    <model name="floor"><static>true</static><link name="l"><collision name="c"><pose>0 0 -0.025 0 0 0</pose><geometry><box><size>6 6 0.05</size></box></geometry></collision><visual name="v"><pose>0 0 -0.025 0 0 0</pose><geometry><box><size>6 6 0.05</size></box></geometry></visual></link></model>
+  </world>
+</sdf>

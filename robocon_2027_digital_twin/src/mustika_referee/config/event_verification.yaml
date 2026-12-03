@@ -1,0 +1,9 @@
+event_verification:
+  levels:
+    0: "COMMAND_REPORTED"
+    1: "SENSOR_DETECTED"
+    2: "SIMULATION_PHYSICS_VERIFIED"
+    3: "INDEPENDENTLY_VERIFIED"
+  official_scoring_min_level: 3
+  provisional_scoring_min_level: 3
+  reject_ground_truth_for_operational_perception: true

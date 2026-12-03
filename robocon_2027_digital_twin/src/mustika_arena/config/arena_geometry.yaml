@@ -1,0 +1,61 @@
+# ROBOCON 2027 Arena Geometry Configuration (SI units, arena_world frame)
+arena_id: "robocon_2027_provisional"
+coordinate_frame: "arena_world"
+origin_convention: "Center of 11m x 11m board at floor top surface z=0.0; +X Red->Blue/forward, +Y left, +Z up"
+
+board:
+  length_m: 11.0
+  width_m: 11.0
+  floor_thickness_m: 0.050
+  wall_height_m: 0.200
+  wall_thickness_m: 0.050
+  source: "IMPL_BRIEF Section E3 (Rulebook V1.1)"
+  status: "SOURCE_VERIFIED"
+
+platforms:
+  l1:
+    length_m: 6.0
+    width_m: 6.0
+    elevation_m: 0.600
+    center_xy_m: [0.0, 0.0]
+    source: "IMPL_BRIEF Section E3"
+    status: "SOURCE_VERIFIED"
+  l2:
+    length_m: 3.0
+    width_m: 3.0
+    elevation_m: 0.900
+    center_xy_m: [0.0, 0.0]
+    source: "IMPL_BRIEF Section E3"
+    status: "SOURCE_VERIFIED"
+
+transitions:
+  stairs:
+    tread_m: 0.300
+    riser_m: 0.150
+    width_m: 1.000
+    step_count: 4
+    source: "IMPL_BRIEF Section E3"
+    status: "SOURCE_VERIFIED"
+  ramp:
+    nominal_length_m: 3.500
+    width_m: 1.000
+    height_m: 0.600
+    length_interpretation: "provisional_plan_projection"
+    source: "IMPL_BRIEF Section E3 (plan vs sloped unresolved)"
+    status: "PROVISIONAL"
+
+pillars:
+  ground_mustika_pillar:
+    top_elevation_m: 0.500
+    body_diameter_m: 0.270
+    receptacle_diameter_m: 0.180
+    receptacle_depth_m: 0.100
+    source: "IMPL_BRIEF Section E3"
+    status: "SOURCE_VERIFIED"
+  central_mustika_pillar:
+    top_elevation_m: 1.700
+    body_diameter_m: 0.270
+    receptacle_diameter_m: 0.180
+    receptacle_depth_m: 0.100
+    source: "IMPL_BRIEF Section E3"
+    status: "SOURCE_VERIFIED"

@@ -1,0 +1,4 @@
+algorithm: "astar"
+allow_diagonal: true
+simplify_path: true
+source: "Checkpoint 9 global planner configuration"

@@ -1,0 +1,13 @@
+{
+  "scenario_id": "br27_match",
+  "mode": "PROVISIONAL_TEST",
+  "ruleset_id": "provisional_test_v1",
+  "provenance": "PROVISIONAL",
+  "match_config": {"duration_s": 120.0, "robots": ["br27"]},
+  "initial_objects": [{"object_id": "earth_1", "object_type": "earth_block"}],
+  "events": [
+    {"event_id": "ev1", "timestamp_s": 10.0, "robot_id": "br27", "event_type": "PLACEMENT_VERIFIED", "object_id": "earth_1", "zone_id": "storage_red", "source": "OBJECT_TRACKER", "evidence_level": 3, "evidence_refs": ["zone_cam"]}
+  ],
+  "expected_decisions": ["ACCEPTED"],
+  "expected_final_state": "MATCH_COMPLETED"
+}

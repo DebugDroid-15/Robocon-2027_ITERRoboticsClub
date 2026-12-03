@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iter-robotics.local/schemas/scenario.schema.json",
+  "title": "ROBOCON 2027 Scenario Definition Schema",
+  "type": "object",
+  "required": [
+    "scenario_id",
+    "scenario_name",
+    "robot_selection",
+    "initial_conditions",
+    "physics_profile",
+    "parameter_profile",
+    "random_seed",
+    "simulation_settings",
+    "success_criteria",
+    "failure_criteria",
+    "expected_events"
+  ],
+  "properties": {
+    "scenario_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scenario_name": { "type": "string", "minLength": 1 },
+    "robot_selection": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["br", "tr"] },
+      "uniqueItems": true
+    },
+    "initial_conditions": {
+      "type": "object",
+      "required": ["world_sdf", "poses"],
+      "properties": {
+        "world_sdf": { "type": "string", "minLength": 1 },
+        "poses": { "type": "object" },
+        "objects": { "type": "array", "items": { "type": "object" } }
+      },
+      "additionalProperties": true
+    },
+    "physics_profile": { "type": "string", "minLength": 1 },
+    "parameter_profile": { "$ref": "common.schema.json#/$defs/simulation_mode" },
+    "random_seed": { "type": "integer", "minimum": 0 },
+    "simulation_settings": {
+      "type": "object",
+      "required": ["step_size_s", "time_budget_s", "gui"],
+      "properties": {
+        "step_size_s": { "type": "number", "exclusiveMinimum": 0 },
+        "time_budget_s": { "type": "number", "exclusiveMinimum": 0 },
+        "gui": { "type": "boolean" },
+        "record_bag": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "success_criteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "failure_criteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "expected_events": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

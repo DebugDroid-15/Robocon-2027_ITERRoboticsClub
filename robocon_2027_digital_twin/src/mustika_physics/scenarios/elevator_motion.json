@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_4_elevator",
+  "robot_id": "br",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["Belt routing, 5:1 reducer torque, and brake holding unresolved (U04); synthetic JointPositionController."]
+}

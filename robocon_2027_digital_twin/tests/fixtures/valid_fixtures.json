@@ -1,0 +1,65 @@
+{
+  "valid_parameter": {
+    "parameter_id": "BR_WHEEL_NOMINAL_DIAMETER_M",
+    "parameter_name": "BR-27 Nominal Omni-Wheel Diameter",
+    "description": "Nominal rolling diameter of 3-inch diagonal Swedish 90-degree omni wheels.",
+    "value": 0.0762,
+    "unit": "m",
+    "source": "IMPL_BRIEF Section B",
+    "source_revision": "2026-11-28",
+    "confidence": "CAD_DERIVED",
+    "validation_status": "provisional",
+    "timestamp": "2026-11-28T16:00:00+05:30",
+    "robot_association": "br",
+    "parameter_category": "geometry"
+  },
+  "valid_unresolved_parameter": {
+    "parameter_id": "BR_PHYSICAL_MASS_KG",
+    "parameter_name": "BR-27 Verified Physical Mass",
+    "description": "Measured physical mass of complete MUSTIKA BR-27 robot.",
+    "value": null,
+    "unit": "kg",
+    "source": "Checkpoint 0 U01",
+    "source_revision": "2026-11-28",
+    "confidence": "UNRESOLVED",
+    "validation_status": "unresolved",
+    "timestamp": "2026-11-28T16:00:00+05:30",
+    "robot_association": "br",
+    "parameter_category": "mass_inertial"
+  },
+  "valid_scenario": {
+    "scenario_id": "checkpoint_1_clock_probe",
+    "scenario_name": "Checkpoint 1 Minimal Gazebo /clock Probe",
+    "robot_selection": ["br"],
+    "initial_conditions": {
+      "world_sdf": "worlds/checkpoint_1_probe.sdf",
+      "poses": {}
+    },
+    "physics_profile": "fixture_minimal",
+    "parameter_profile": "fixture",
+    "random_seed": 42,
+    "simulation_settings": {
+      "step_size_s": 0.001,
+      "time_budget_s": 5.0,
+      "gui": false,
+      "record_bag": false
+    },
+    "success_criteria": ["ROS 2 /clock topic publishes advancing simulation time"],
+    "failure_criteria": ["Gazebo fails to start or /clock remains frozen"],
+    "expected_events": []
+  },
+  "valid_batch_result": {
+    "run_id": "run_cp1_probe_001",
+    "scenario_id": "checkpoint_1_clock_probe",
+    "start_timestamp": "2026-11-28T16:10:00+05:30",
+    "end_timestamp": "2026-11-28T16:10:05+05:30",
+    "simulation_mode": "fixture",
+    "robot_configuration": {},
+    "metrics": {"rtf": 1.0},
+    "events": [],
+    "test_results": {"overall_status": "PASS", "checks": []},
+    "faults": [],
+    "data_completeness": {"complete": false, "unresolved_parameters": ["BR_PHYSICAL_MASS_KG"]},
+    "provenance": {"source_hashes": {}, "seed": 42}
+  }
+}

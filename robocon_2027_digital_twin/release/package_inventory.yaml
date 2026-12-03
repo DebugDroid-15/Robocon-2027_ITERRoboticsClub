@@ -1,0 +1,14 @@
+packages:
+  - {name: "mustika_interfaces", version: "0.1.0", checkpoint: "CP1"}
+  - {name: "mustika_engineering", version: "0.1.0", checkpoint: "CP2"}
+  - {name: "mustika_tr_description", version: "0.1.0", checkpoint: "CP3"}
+  - {name: "mustika_br_description", version: "0.1.0", checkpoint: "CP4"}
+  - {name: "mustika_arena", version: "0.1.0", checkpoint: "CP5"}
+  - {name: "mustika_physics", version: "0.1.0", checkpoint: "CP6"}
+  - {name: "mustika_control", version: "0.1.0", checkpoint: "CP7"}
+  - {name: "mustika_sensors", version: "0.1.0", checkpoint: "CP8"}
+  - {name: "mustika_autonomy", version: "0.1.0", checkpoint: "CP9"}
+  - {name: "mustika_referee", version: "0.1.0", checkpoint: "CP10"}
+  - {name: "mustika_training", version: "0.1.0", checkpoint: "CP11"}
+  - {name: "mustika_bringup", version: "0.1.0", checkpoint: "CP1/CP12"}
+  - {name: "mustika_scenarios", version: "0.1.0", checkpoint: "CP1"}

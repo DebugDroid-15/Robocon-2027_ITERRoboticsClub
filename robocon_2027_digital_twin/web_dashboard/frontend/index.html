@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MUSTIKA ROBOCON 2027 — Digital Twin &amp; Training Status</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; background: #0f172a; color: #e2e8f0; }
+    h1 { color: #38bdf8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 1rem; }
+    .badge { display: inline-block; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; }
+    .ok { background: #065f46; color: #6ee7b7; }
+    .warn { background: #78350f; color: #fcd34d; }
+    .blk { background: #7f1d1d; color: #fca5a5; }
+  </style>
+</head>
+<body>
+  <h1>MUSTIKA ROBOCON 2027 — System &amp; Training Dashboard</h1>
+  <p>Read-only telemetry &amp; training status (CP7 safety remains authoritative; no E-stop reset or direct motion bypass).</p>
+  <div id="status-grid" class="grid">Loading /api/status...</div>
+  <script>
+    async function load() {
+      const res = await fetch('/api/status');
+      const d = await res.json();
+      const grid = document.getElementById('status-grid');
+      grid.innerHTML = `
+        <div class="card"><h3>System</h3><span class="badge ok">${d.system_health}</span><p>Release: ${d.release_version}</p></div>
+        <div class="card"><h3>Safety &amp; Control (CP7)</h3><span class="badge ok">${d.safety_authority}</span><p>Default State: DISARMED</p></div>
+        <div class="card"><h3>Official Scoring (CP10)</h3><span class="badge warn">${d.official_scoring_status}</span><p>Provisional ruleset only</p></div>
+        <div class="card"><h3>Training (CP11)</h3><span class="badge ok">${d.modules_count} Modules / ${d.exercises_count} Exercises</span><p>Sessions recorded: ${d.sessions_count}</p></div>
+        <div class="card"><h3>Physical Validation (Level C)</h3><span class="badge blk">${d.level_c_status}</span><p>colcon: ${d.colcon_status}</p></div>
+      `;
+    }
+    load();
+  </script>
+</body>
+</html>

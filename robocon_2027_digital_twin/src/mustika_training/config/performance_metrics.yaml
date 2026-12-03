@@ -1,0 +1,23 @@
+performance_metrics:
+  navigation:
+    - {id: "planned_path_length_m", unit: "m", source: "cp9_global_planner", evidence_level: "LEVEL_A"}
+    - {id: "actual_travelled_distance_m", unit: "m", source: "cp9_autonomy_metrics", evidence_level: "LEVEL_A"}
+    - {id: "navigation_duration_s", unit: "s", source: "cp9_autonomy_metrics", evidence_level: "LEVEL_A"}
+    - {id: "final_position_error_m", unit: "m", source: "cp9_trajectory_follower", evidence_level: "LEVEL_A"}
+    - {id: "min_clearance_m", unit: "m", source: "cp9_autonomy_metrics", evidence_level: "LEVEL_A"}
+    - {id: "replanning_count", unit: "count", source: "cp9_recovery_manager", evidence_level: "LEVEL_A"}
+  manipulation:
+    - {id: "manipulation_duration_s", unit: "s", source: "cp9_manipulator", evidence_level: "LEVEL_A"}
+    - {id: "verified_success", unit: "bool", source: "cp9_pickup_placement", evidence_level: "LEVEL_A_SYNTHETIC"}
+  control:
+    - {id: "command_rejection_count", unit: "count", source: "cp7_control_adapter", evidence_level: "LEVEL_A"}
+    - {id: "estop_activations", unit: "count", source: "cp7_safety_supervisor", evidence_level: "LEVEL_A"}
+    - {id: "recovery_count", unit: "count", source: "cp9_recovery_manager", evidence_level: "LEVEL_A"}
+  sensor:
+    - {id: "sensor_availability", unit: "bool", source: "cp8_sensor_health", evidence_level: "LEVEL_A"}
+    - {id: "detection_confidence", unit: "ratio", source: "cp8_perception", evidence_level: "LEVEL_A"}
+  competition_practice:
+    - {id: "match_duration_s", unit: "s", source: "cp10_match_clock", evidence_level: "LEVEL_A"}
+    - {id: "provisional_score", unit: "points_provisional", source: "cp10_scoring_engine", evidence_level: "LEVEL_A_PROVISIONAL"}
+    - {id: "accepted_events", unit: "count", source: "cp10_referee_engine", evidence_level: "LEVEL_A"}
+    - {id: "rejected_events", unit: "count", source: "cp10_referee_engine", evidence_level: "LEVEL_A"}

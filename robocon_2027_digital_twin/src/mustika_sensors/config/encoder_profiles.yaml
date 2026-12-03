@@ -1,0 +1,7 @@
+encoder_profile:
+  counts_per_rev: 4096
+  sampling_hz: 50.0
+  noise_stddev_rad: 0.0005
+  status: "PROVISIONAL"
+  source: "Provisional simulated encoder model (actual shaft PPR U06 unresolved)"
+  fidelity_tier: "TIER_1_SYNTHETIC_SENSOR"

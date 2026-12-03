@@ -1,0 +1,24 @@
+# Climb.action — MUSTIKA BR-27 stair/platform climbing action.
+# Endpoint: /br/climb (no corresponding TR action)
+
+# Goal
+string transition_id            # e.g., "br_stair_l1", "br_l1_to_l2"
+string local_approach_frame
+builtin_interfaces/Duration max_duration
+---
+# Result
+uint8 OUTCOME_SUCCEEDED = 0
+uint8 OUTCOME_BLOCKED_INSUFFICIENT_SPEC = 1
+uint8 OUTCOME_BLOCKED_INTERLOCK = 2
+uint8 OUTCOME_ABORTED_STABILITY = 3
+uint8 OUTCOME_TIMEOUT = 4
+
+uint8 outcome
+string final_support_state
+string reason
+---
+# Feedback
+uint8 phase
+uint8 usable_support_contacts
+float64 static_stability_margin_m
+uint32 interlock_mask

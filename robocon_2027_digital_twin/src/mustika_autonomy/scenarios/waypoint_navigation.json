@@ -1,0 +1,8 @@
+{
+  "scenario": "waypoint_navigation",
+  "robot": "tr27",
+  "start_pose_xyyaw": [0.0, 0.0, 0.0],
+  "goal_xy_m": [1.8, 1.2],
+  "obstacles_xy_m": [],
+  "expected_outcome": "COMPLETE"
+}

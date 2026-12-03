@@ -1,0 +1,4 @@
+limits:
+  max_linear_vel_m_s: { value: 1.5, unit: "m/s", source: "Provisional software ceiling", fidelity: "PROVISIONAL", confidence: "low" }
+  max_angular_vel_rad_s: { value: 2.5, unit: "rad/s", source: "Provisional software ceiling", fidelity: "PROVISIONAL", confidence: "low" }
+  max_joint_vel_m_s: { value: 0.5, unit: "m/s", source: "Provisional software ceiling", fidelity: "PROVISIONAL", confidence: "low" }

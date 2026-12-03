@@ -1,0 +1,1 @@
+"""Competition scenarios, versioned rules, and auditable referee system."""

@@ -1,0 +1,11 @@
+{
+  "scenario_id": "match_timeout_test",
+  "mode": "PROVISIONAL_TEST",
+  "ruleset_id": "provisional_test_v1",
+  "provenance": "PROVISIONAL",
+  "match_config": {"duration_s": 10.0, "robots": ["tr27"]},
+  "initial_objects": [],
+  "events": [],
+  "expected_decisions": [],
+  "expected_final_state": "MATCH_COMPLETED"
+}

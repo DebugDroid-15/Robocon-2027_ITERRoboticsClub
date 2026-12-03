@@ -1,0 +1,31 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Dashboard
+web_dashboard/frontend/node_modules/
+web_dashboard/frontend/dist/
+
+# Generated simulation artifacts
+artifacts/runs/*
+artifacts/reports/*
+artifacts/figures/*
+artifacts/recordings/*
+!artifacts/runs/.gitkeep
+!artifacts/reports/.gitkeep
+!artifacts/figures/.gitkeep
+!artifacts/recordings/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp

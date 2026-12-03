@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="robocon_2027_arena">
+    <static>true</static>
+    <link name="arena_link">
+      <!-- Main 11m x 11m board (top surface at z = 0.0) -->
+      <collision name="floor_collision">
+        <pose>0 0 -0.025 0 0 0</pose>
+        <geometry><box><size>11.0 11.0 0.050</size></box></geometry>
+      </collision>
+      <visual name="floor_visual">
+        <pose>0 0 -0.025 0 0 0</pose>
+        <geometry><box><size>11.0 11.0 0.050</size></box></geometry>
+        <material><ambient>0.28 0.30 0.33 1</ambient><diffuse>0.32 0.34 0.38 1</diffuse></material>
+      </visual>
+
+      <!-- Boundary walls (0.200 m high, 0.050 m thick) -->
+      <collision name="wall_north_col"><pose>5.525 0 0.100 0 0 0</pose><geometry><box><size>0.050 11.100 0.200</size></box></geometry></collision>
+      <visual name="wall_north_vis"><pose>5.525 0 0.100 0 0 0</pose><geometry><box><size>0.050 11.100 0.200</size></box></geometry><material><ambient>0.18 0.18 0.20 1</ambient><diffuse>0.22 0.22 0.25 1</diffuse></material></visual>
+
+      <collision name="wall_south_col"><pose>-5.525 0 0.100 0 0 0</pose><geometry><box><size>0.050 11.100 0.200</size></box></geometry></collision>
+      <visual name="wall_south_vis"><pose>-5.525 0 0.100 0 0 0</pose><geometry><box><size>0.050 11.100 0.200</size></box></geometry><material><ambient>0.18 0.18 0.20 1</ambient><diffuse>0.22 0.22 0.25 1</diffuse></material></visual>
+
+      <collision name="wall_east_col"><pose>0 5.525 0.100 0 0 0</pose><geometry><box><size>11.000 0.050 0.200</size></box></geometry></collision>
+      <visual name="wall_east_vis"><pose>0 5.525 0.100 0 0 0</pose><geometry><box><size>11.000 0.050 0.200</size></box></geometry><material><ambient>0.18 0.18 0.20 1</ambient><diffuse>0.22 0.22 0.25 1</diffuse></material></visual>
+
+      <collision name="wall_west_col"><pose>0 -5.525 0.100 0 0 0</pose><geometry><box><size>11.000 0.050 0.200</size></box></geometry></collision>
+      <visual name="wall_west_vis"><pose>0 -5.525 0.100 0 0 0</pose><geometry><box><size>11.000 0.050 0.200</size></box></geometry><material><ambient>0.18 0.18 0.20 1</ambient><diffuse>0.22 0.22 0.25 1</diffuse></material></visual>
+
+      <!-- L1 Platform: 6.0m x 6.0m at 0.600m -->
+      <collision name="l1_col"><pose>0 0 0.300 0 0 0</pose><geometry><box><size>6.0 6.0 0.600</size></box></geometry></collision>
+      <visual name="l1_vis"><pose>0 0 0.300 0 0 0</pose><geometry><box><size>6.0 6.0 0.600</size></box></geometry><material><ambient>0.42 0.45 0.48 1</ambient><diffuse>0.48 0.50 0.54 1</diffuse></material></visual>
+
+      <!-- L2 Platform: 3.0m x 3.0m at 0.900m (0.300m above L1) -->
+      <collision name="l2_col"><pose>0 0 0.750 0 0 0</pose><geometry><box><size>3.0 3.0 0.300</size></box></geometry></collision>
+      <visual name="l2_vis"><pose>0 0 0.750 0 0 0</pose><geometry><box><size>3.0 3.0 0.300</size></box></geometry><material><ambient>0.55 0.52 0.45 1</ambient><diffuse>0.62 0.58 0.50 1</diffuse></material></visual>
+
+      <!-- Stairs (Red side): 4 steps, 0.300m tread, 0.150m riser, 1.000m width -->
+      <collision name="stair_1_col"><pose>-4.05 -2.0 0.075 0 0 0</pose><geometry><box><size>0.300 1.000 0.150</size></box></geometry></collision>
+      <visual name="stair_1_vis"><pose>-4.05 -2.0 0.075 0 0 0</pose><geometry><box><size>0.300 1.000 0.150</size></box></geometry><material><ambient>0.75 0.30 0.25 1</ambient><diffuse>0.80 0.35 0.30 1</diffuse></material></visual>
+
+      <collision name="stair_2_col"><pose>-3.75 -2.0 0.150 0 0 0</pose><geometry><box><size>0.300 1.000 0.300</size></box></geometry></collision>
+      <visual name="stair_2_vis"><pose>-3.75 -2.0 0.150 0 0 0</pose><geometry><box><size>0.300 1.000 0.300</size></box></geometry><material><ambient>0.75 0.30 0.25 1</ambient><diffuse>0.80 0.35 0.30 1</diffuse></material></visual>
+
+      <collision name="stair_3_col"><pose>-3.45 -2.0 0.225 0 0 0</pose><geometry><box><size>0.300 1.000 0.450</size></box></geometry></collision>
+      <visual name="stair_3_vis"><pose>-3.45 -2.0 0.225 0 0 0</pose><geometry><box><size>0.300 1.000 0.450</size></box></geometry><material><ambient>0.75 0.30 0.25 1</ambient><diffuse>0.80 0.35 0.30 1</diffuse></material></visual>
+
+      <collision name="stair_4_col"><pose>-3.15 -2.0 0.300 0 0 0</pose><geometry><box><size>0.300 1.000 0.600</size></box></geometry></collision>
+      <visual name="stair_4_vis"><pose>-3.15 -2.0 0.300 0 0 0</pose><geometry><box><size>0.300 1.000 0.600</size></box></geometry><material><ambient>0.75 0.30 0.25 1</ambient><diffuse>0.80 0.35 0.30 1</diffuse></material></visual>
+
+      <!-- Provisional Ramp (3.5m plan projection, 1.0m width, 0.600m rise, pitch -0.169778 rad) -->
+      <collision name="ramp_red_col"><pose>-4.75 2.0 0.275 0 -0.169778 0</pose><geometry><box><size>3.551 1.000 0.050</size></box></geometry></collision>
+      <visual name="ramp_red_vis"><pose>-4.75 2.0 0.275 0 -0.169778 0</pose><geometry><box><size>3.551 1.000 0.050</size></box></geometry><material><ambient>0.25 0.45 0.70 1</ambient><diffuse>0.30 0.50 0.78 1</diffuse></material></visual>
+
+      <!-- Central Mustika Pillar (top 1.700 m, dia 0.270 m; open receptacle top not capped) -->
+      <collision name="central_pillar_col"><pose>0 0 0.800 0 0 0</pose><geometry><cylinder><radius>0.135</radius><length>1.600</length></cylinder></geometry></collision>
+      <visual name="central_pillar_vis"><pose>0 0 0.850 0 0 0</pose><geometry><cylinder><radius>0.135</radius><length>1.700</length></cylinder></geometry><material><ambient>0.85 0.70 0.15 1</ambient><diffuse>0.92 0.75 0.20 1</diffuse></material></visual>
+
+      <!-- Ground Mustika Pillar (top 0.500 m, dia 0.270 m) -->
+      <collision name="ground_pillar_col"><pose>0 -4.2 0.200 0 0 0</pose><geometry><cylinder><radius>0.135</radius><length>0.400</length></cylinder></geometry></collision>
+      <visual name="ground_pillar_vis"><pose>0 -4.2 0.250 0 0 0</pose><geometry><cylinder><radius>0.135</radius><length>0.500</length></cylinder></geometry><material><ambient>0.85 0.70 0.15 1</ambient><diffuse>0.92 0.75 0.20 1</diffuse></material></visual>
+
+      <!-- Visual Zone Markings (Red & Blue symmetric ABU Robocon 2027 layout) -->
+      <visual name="start_red_br_vis"><pose>-4.5 -2.0 0.002 0 0 0</pose><geometry><box><size>0.7 0.7 0.002</size></box></geometry><material><ambient>0.8 0.15 0.15 1</ambient><diffuse>0.85 0.2 0.2 1</diffuse></material></visual>
+      <visual name="start_red_tr_vis"><pose>-4.5 2.0 0.002 0 0 0</pose><geometry><box><size>0.7 0.7 0.002</size></box></geometry><material><ambient>0.8 0.15 0.15 1</ambient><diffuse>0.85 0.2 0.2 1</diffuse></material></visual>
+      <visual name="storage_red_vis"><pose>-3.6 3.8 0.002 0 0 0</pose><geometry><box><size>1.0 2.0 0.002</size></box></geometry><material><ambient>0.65 0.18 0.18 1</ambient><diffuse>0.75 0.22 0.22 1</diffuse></material></visual>
+      <visual name="transfer_red_vis"><pose>-2.2 0.0 0.602 0 0 0</pose><geometry><box><size>1.0 1.0 0.002</size></box></geometry><material><ambient>0.9 0.55 0.1 1</ambient><diffuse>0.95 0.6 0.15 1</diffuse></material></visual>
+      <visual name="building_l1_red_vis"><pose>-2.0 -1.5 0.602 0 0 0</pose><geometry><box><size>0.5 0.5 0.002</size></box></geometry><material><ambient>0.85 0.25 0.25 1</ambient><diffuse>0.9 0.3 0.3 1</diffuse></material></visual>
+
+      <!-- Blue side symmetric zones & stairs/ramp -->
+      <visual name="start_blue_br_vis"><pose>4.5 -2.0 0.002 0 0 0</pose><geometry><box><size>0.7 0.7 0.002</size></box></geometry><material><ambient>0.15 0.35 0.85 1</ambient><diffuse>0.2 0.4 0.9 1</diffuse></material></visual>
+      <visual name="start_blue_tr_vis"><pose>4.5 2.0 0.002 0 0 0</pose><geometry><box><size>0.7 0.7 0.002</size></box></geometry><material><ambient>0.15 0.35 0.85 1</ambient><diffuse>0.2 0.4 0.9 1</diffuse></material></visual>
+      <visual name="storage_blue_vis"><pose>3.6 3.8 0.002 0 0 0</pose><geometry><box><size>1.0 2.0 0.002</size></box></geometry><material><ambient>0.18 0.32 0.72 1</ambient><diffuse>0.22 0.38 0.82 1</diffuse></material></visual>
+      <visual name="transfer_blue_vis"><pose>2.2 0.0 0.602 0 0 0</pose><geometry><box><size>1.0 1.0 0.002</size></box></geometry><material><ambient>0.2 0.6 0.9 1</ambient><diffuse>0.25 0.65 0.95 1</diffuse></material></visual>
+      <visual name="building_l1_blue_vis"><pose>2.0 -1.5 0.602 0 0 0</pose><geometry><box><size>0.5 0.5 0.002</size></box></geometry><material><ambient>0.2 0.4 0.85 1</ambient><diffuse>0.25 0.45 0.9 1</diffuse></material></visual>
+
+      <!-- Ground Shared Area (1.2m x 1.2m) -->
+      <visual name="ground_shared_vis"><pose>0.0 -4.2 0.002 0 0 0</pose><geometry><box><size>1.2 1.2 0.002</size></box></geometry><material><ambient>0.2 0.65 0.35 1</ambient><diffuse>0.25 0.75 0.4 1</diffuse></material></visual>
+    </link>
+  </model>
+</sdf>

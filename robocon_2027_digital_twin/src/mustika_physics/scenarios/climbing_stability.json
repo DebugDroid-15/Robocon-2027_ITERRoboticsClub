@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_7_climbing_stability",
+  "robot_id": "br",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["Climb actuator forces, holding, and mass distribution unresolved (U01/U04)."]
+}

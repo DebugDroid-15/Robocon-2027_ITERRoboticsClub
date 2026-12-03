@@ -1,0 +1,22 @@
+contact_sets:
+  synthetic_rubber_on_plywood:
+    fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+    mu: 0.60
+    mu2: 0.60
+    restitution: 0.05
+    source: "Synthetic test fixture (physical floor/wheel friction U03/U08 unresolved)"
+    confidence: "PROVISIONAL"
+  synthetic_cardboard_on_jaw:
+    fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+    mu: 0.45
+    mu2: 0.45
+    restitution: 0.02
+    source: "Synthetic test fixture (jaw pad/cardboard friction U04/U08 unresolved)"
+    confidence: "PROVISIONAL"
+  synthetic_low_friction_slip:
+    fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+    mu: 0.12
+    mu2: 0.12
+    restitution: 0.0
+    source: "Synthetic slip-loss test fixture"
+    confidence: "PROVISIONAL"

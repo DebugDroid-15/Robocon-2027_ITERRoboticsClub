@@ -1,0 +1,6 @@
+localization:
+  estimator: "2D_EKF_SE2"
+  state: "[x_m, y_m, yaw_rad, vx_m_s, vy_m_s, wz_rad_s]"
+  inputs: ["wheel_odometry", "imu_yaw_rate"]
+  ground_truth_isolation: true
+  source: "Checkpoint 8 custom EKF (uses numpy/scipy)"

@@ -1,0 +1,4 @@
+robot_id: "tr"
+vacuum_cup_count: 4
+vacuum_gripping_fidelity: "SYNTHETIC_FIXTURE"
+source: "CP3 tr27_joints.yaml + CP6 vacuum_test.yaml"

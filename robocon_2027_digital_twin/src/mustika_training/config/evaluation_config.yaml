@@ -1,0 +1,9 @@
+evaluation_config:
+  result_categories:
+    - "PASSED"
+    - "PASSED_WITH_LIMITATIONS"
+    - "FAILED"
+    - "BLOCKED"
+    - "NOT_EVALUATED"
+  thresholds_provenance: "PROVISIONAL"
+  require_real_telemetry_for_pass: true

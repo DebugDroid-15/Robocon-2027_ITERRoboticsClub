@@ -1,0 +1,16 @@
+match_phases:
+  provenance: "PROVISIONAL"
+  phases:
+    - "CREATED"
+    - "READY"
+    - "PRE_MATCH_CHECK"
+    - "ARMED"
+    - "MATCH_RUNNING"
+    - "MATCH_PAUSED"
+    - "MATCH_RESUMED"
+    - "MATCH_COMPLETED"
+  terminal_exceptional:
+    - "ABORTED"
+    - "DISQUALIFIED"
+    - "FAULTED"
+    - "INVALID"

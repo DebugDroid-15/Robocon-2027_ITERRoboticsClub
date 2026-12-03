@@ -1,0 +1,35 @@
+robot_id: "br"
+name: "MUSTIKA BR-27"
+role: "Autonomous Builder Robot"
+cad_source:
+  document: "MUSTIKA BR-27 | Autonomous Builder"
+  live_revision: "cloud v3 (timeline 820/820)"
+  historical_export: "Robocon/engineering_review_ljzrq7ou/BR_cad.json (version=2, timeline=820)"
+  unique_solids: 340
+  installed_instances: 352
+dimensions_stowed_mm:
+  length: 690
+  width: 636
+  height: 678
+  cad_aabb_min_mm: [-318, -397, 0]
+  cad_aabb_max_mm: [318, 293, 678]
+mass_properties:
+  physical_mass_kg: null
+  physical_mass_status: "UNRESOLVED"
+  cad_card_mass_kg_diagnostic_only: 106.2083
+  cad_card_com_mm_diagnostic_only: [-5.1507, 19.9169, 257.3256]
+  cad_card_note: "Nonphysical; almost all BR cards assigned Steel except BR-001 Aluminum 6061."
+drive_architecture:
+  type: "4-wheel diagonal Swedish 90-degree omni"
+  nominal_wheel_diameter_mm: 76.2
+  nominal_rolling_radius_mm: 38.1
+  layout_radius_mm: 280.0
+  cad_wheel_centers_mm: ["(+/-198, +/-198, 38.1)"]
+  wheel_axis_discrepancy: "Live CAD joints report (0, 0, 1); shaft bores are horizontal diagonals (+/-0.70711, +/-0.70711, 0)."
+native_joints:
+  A: { motion: "vertical_translation", axis_cad: "+Z", range_mm: [0, 340] }
+  B: { motion: "vertical_translation", axis_cad: "-Z", range_mm: [-18, 445] }
+  C: { motion: "reach_translation", axis_cad: "+Y", range_mm: [-185, 0] }
+  D: { motion: "wrist_rotation", axis_cad: "+Y", range_deg: [0, 180] }
+  E: { motion: "left_jaw_translation", axis_cad: "+X", range_mm: [0, 110] }
+  F: { motion: "right_jaw_translation", axis_cad: "+X", range_mm: [-110, 0] }

@@ -1,0 +1,2 @@
+bench_id,sim_time_s,wall_elapsed_s,real_time_factor,status
+bench_4_elevator,0.5,3.6358,0.1375,PASS

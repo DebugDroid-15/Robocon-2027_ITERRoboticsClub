@@ -1,0 +1,5 @@
+perception:
+  detector_type: "classical_computer_vision"
+  method: "HSV_colour_and_contour_segmentation"
+  target_classes: ["earth_block", "sky_block", "mustika_ball"]
+  source: "CP5 game_object_registry + SDF material colours"

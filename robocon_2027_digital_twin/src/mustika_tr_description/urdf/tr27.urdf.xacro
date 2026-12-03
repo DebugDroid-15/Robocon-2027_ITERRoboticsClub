@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="mustika_tr27">
+  <!--
+    MUSTIKA TR-27 Visual & Kinematic Digital Twin (Checkpoint 3)
+    Coordinate Convention: ROS REP-103 (X forward, Y left, Z up).
+    Status: Visual-only / Kinematic Demonstration. Physical inertials & powertrains UNRESOLVED.
+  -->
+  <xacro:arg name="prefix" default="tr_"/>
+  <xacro:arg name="pkg_dir" default="$(find mustika_tr_description)"/>
+
+  <material name="tr_alu_grey">
+    <color rgba="0.68 0.72 0.76 1.0"/>
+  </material>
+  <material name="tr_dark_steel">
+    <color rgba="0.22 0.25 0.29 1.0"/>
+  </material>
+  <material name="tr_wheel_rubber">
+    <color rgba="0.12 0.12 0.14 1.0"/>
+  </material>
+  <material name="tr_accent_orange">
+    <color rgba="0.90 0.42 0.10 1.0"/>
+  </material>
+  <material name="tr_vacuum_blue">
+    <color rgba="0.15 0.55 0.85 1.0"/>
+  </material>
+
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_chassis.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_mecanum.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_mast.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_carriage.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_boom.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_wrist.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_end_effector.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/tr27_sensors.xacro"/>
+
+  <xacro:tr27_chassis prefix="$(arg prefix)"/>
+  <xacro:tr27_mecanum_wheels prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+  <xacro:tr27_mast prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+  <xacro:tr27_carriage prefix="$(arg prefix)" parent="$(arg prefix)mast_link"/>
+  <xacro:tr27_boom prefix="$(arg prefix)" parent="$(arg prefix)carriage_link"/>
+  <xacro:tr27_wrist prefix="$(arg prefix)" parent="$(arg prefix)boom_link"/>
+  <xacro:tr27_end_effector prefix="$(arg prefix)" parent="$(arg prefix)wrist_link"/>
+  <xacro:tr27_sensors prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+</robot>

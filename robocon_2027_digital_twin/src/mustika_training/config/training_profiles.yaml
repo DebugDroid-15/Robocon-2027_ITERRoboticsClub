@@ -1,0 +1,4 @@
+training_profiles:
+  default_learner_id: "local_trainee_01"
+  store_pii: false
+  allow_profile_reset: true

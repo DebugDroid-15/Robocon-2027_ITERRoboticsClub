@@ -1,0 +1,7 @@
+imu_profile:
+  update_hz: 100.0
+  noise_type: "synthetic_test_noise"
+  accel_noise_stddev_m_s2: 0.02
+  gyro_noise_stddev_rad_s: 0.002
+  source: "Provisional synthetic IMU noise (physical IMU datasheet U06 unresolved)"
+  fidelity_tier: "TIER_2_PHYSICS_SIMULATED"

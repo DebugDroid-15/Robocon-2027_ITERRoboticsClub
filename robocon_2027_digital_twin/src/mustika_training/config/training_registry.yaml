@@ -1,0 +1,7 @@
+training_registry:
+  platform_name: "MUSTIKA ROBOCON 2027 Virtual Training Laboratory"
+  supported_robots: ["br27", "tr27"]
+  default_guidance_level: "BEGINNER"
+  storage_backend: "sqlite3"
+  headless_supported: true
+  cannot_bypass_cp7_safety: true

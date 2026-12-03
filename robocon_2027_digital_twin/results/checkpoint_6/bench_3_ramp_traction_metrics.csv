@@ -1,0 +1,2 @@
+bench_id,sim_time_s,wall_elapsed_s,real_time_factor,status
+bench_3_ramp_traction,0.5,3.2994,0.1515,PASS

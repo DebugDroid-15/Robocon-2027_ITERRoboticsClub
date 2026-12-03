@@ -1,0 +1,57 @@
+penalty_rules:
+  rules:
+    - rule_id: "OFFICIAL_PENALTY_SCHEDULE"
+      rule_version: "1.1"
+      category: "penalty"
+      description: "Official RoboCon 2027 penalty schedule (disabled until Rulebook V1.1 is available)."
+      provenance:
+        classification: "UNRESOLVED"
+        source: "Official Rulebook V1.1 PDF (MISSING)"
+      enabled: false
+      severity: "NONE"
+      score_delta: null
+
+    - rule_id: "PROV_BOUNDARY_VIOLATION"
+      rule_version: "1.0-test"
+      category: "penalty"
+      description: "Provisional software-test penalty for arena boundary violation."
+      provenance:
+        classification: "PROVISIONAL"
+        source: "synthetic_software_test"
+      enabled: true
+      trigger: "BOUNDARY_VIOLATION"
+      required_evidence: ["localization_or_zone_check"]
+      severity: "WARNING"
+      score_delta: -5
+      match_state_effect: "NONE"
+      robot_state_effect: "LOG_VIOLATION"
+
+    - rule_id: "PROV_RESTRICTED_ZONE_ENTRY"
+      rule_version: "1.0-test"
+      category: "penalty"
+      description: "Provisional software-test penalty for restricted-zone entry."
+      provenance:
+        classification: "PROVISIONAL"
+        source: "synthetic_software_test"
+      enabled: true
+      trigger: "RESTRICTED_ZONE_ENTRY"
+      required_evidence: ["zone_occupancy_check"]
+      severity: "MINOR"
+      score_delta: -10
+      match_state_effect: "NONE"
+      robot_state_effect: "LOG_VIOLATION"
+
+    - rule_id: "PROV_SAFETY_ESTOP_VIOLATION"
+      rule_version: "1.0-test"
+      category: "penalty"
+      description: "Provisional safety event logging for E-stop / CP7 safety violation."
+      provenance:
+        classification: "PROVISIONAL"
+        source: "CP7 Safety Architecture"
+      enabled: true
+      trigger: "SAFETY_VIOLATION"
+      required_evidence: ["cp7_safety_supervisor"]
+      severity: "MAJOR"
+      score_delta: 0
+      match_state_effect: "RECORD_SAFETY_EVENT"
+      robot_state_effect: "ESTOP_HOLD"

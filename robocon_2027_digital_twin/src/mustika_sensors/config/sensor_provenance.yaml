@@ -1,0 +1,5 @@
+provenance:
+  hardware_specs_verified: false
+  unresolved_refs: ["U06 (sensor BOM, extrinsics, encoder PPR, IMU/LiDAR/camera datasheets)"]
+  ground_truth_used_in_estimator: false
+source: "Checkpoint 8 sensor provenance register"

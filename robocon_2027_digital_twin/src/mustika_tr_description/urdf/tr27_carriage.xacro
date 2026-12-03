@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_carriage" params="prefix parent">
+    <!-- Native Joint B: -0.352 to +0.040 m along +Z -->
+    <joint name="${prefix}carriage_joint" type="prismatic">
+      <parent link="${parent}"/>
+      <child link="${prefix}carriage_link"/>
+      <origin xyz="0.132 0.0 0.106" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-0.352" upper="0.040" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}carriage_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.295 0.448 0.140"/></geometry>
+        <material name="tr_accent_orange"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.295 0.448 0.140"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

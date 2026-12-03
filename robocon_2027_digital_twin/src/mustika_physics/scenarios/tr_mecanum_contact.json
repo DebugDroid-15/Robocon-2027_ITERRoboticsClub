@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_2_tr_mecanum",
+  "robot_id": "tr",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["Overlapping CAD roller meshes excluded; cylinder proxies + gz-sim-mecanum-drive-system fixture."]
+}

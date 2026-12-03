@@ -1,0 +1,10 @@
+lidar_profile:
+  samples: 360
+  min_angle_rad: -3.14159265
+  max_angle_rad: 3.14159265
+  min_range_m: 0.12
+  max_range_m: 12.0
+  range_noise_stddev_m: 0.01
+  update_hz: 10.0
+  source: "Provisional 2D planar LiDAR profile (Livox Mid-360 specs U06 unresolved)"
+  fidelity_tier: "TIER_2_PHYSICS_SIMULATED"

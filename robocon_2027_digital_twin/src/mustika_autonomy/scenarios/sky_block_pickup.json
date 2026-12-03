@@ -1,0 +1,7 @@
+{
+  "scenario": "sky_block_pickup",
+  "robot": "tr27",
+  "object_class": "sky_block",
+  "position_cam_m": [-0.04, 0.02, 0.9],
+  "expected_pickup_state": "PICKUP_COMPLETE"
+}

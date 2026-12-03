@@ -1,0 +1,8 @@
+# Arena Contact & Collision Configuration
+physics_engine: "dart"
+step_size_s: 0.001
+gravity_m_s2: [0.0, 0.0, -9.80665]
+friction_coefficients:
+  status: "PROVISIONAL"
+  note: "Representative friction values (mu=0.6) used as simulation placeholders until physical floor/object bench tests (U03/U08) are conducted."
+  default_mu: 0.6

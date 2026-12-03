@@ -1,0 +1,17 @@
+{
+  "scenario_id": "dual_robot_match",
+  "mode": "PROVISIONAL_TEST",
+  "ruleset_id": "provisional_test_v1",
+  "provenance": "PROVISIONAL",
+  "match_config": {"duration_s": 120.0, "robots": ["br27", "tr27"]},
+  "initial_objects": [
+    {"object_id": "earth_1", "object_type": "earth_block"},
+    {"object_id": "sky_1", "object_type": "sky_block"}
+  ],
+  "events": [
+    {"event_id": "ev1", "timestamp_s": 5.0, "robot_id": "br27", "event_type": "PICKUP_VERIFIED", "object_id": "earth_1", "source": "OBJECT_TRACKER", "evidence_level": 3, "evidence_refs": ["cam_1"]},
+    {"event_id": "ev2", "timestamp_s": 6.0, "robot_id": "tr27", "event_type": "PICKUP_VERIFIED", "object_id": "sky_1", "source": "OBJECT_TRACKER", "evidence_level": 3, "evidence_refs": ["cam_2"]}
+  ],
+  "expected_decisions": ["ACCEPTED", "ACCEPTED"],
+  "expected_final_state": "MATCH_COMPLETED"
+}

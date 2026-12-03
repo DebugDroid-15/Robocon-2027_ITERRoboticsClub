@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<!-- Bench 8: Robot, Arena & Game-Object Collisions (TIER 1 SYNTHETIC FIXTURE) -->
+<sdf version="1.9">
+  <world name="collision_bench">
+    <physics name="default_physics" type="dart"><max_step_size>0.001</max_step_size><real_time_factor>1.0</real_time_factor></physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <gravity>0 0 -9.80665</gravity>
+    <light type="directional" name="sun"><pose>0 0 8 0 0 0</pose><direction>-0.4 0.2 -0.9</direction><diffuse>0.9 0.9 0.9 1</diffuse></light>
+    <model name="floor_and_wall">
+      <static>true</static>
+      <link name="l">
+        <collision name="floor"><pose>0 0 -0.025 0 0 0</pose><geometry><box><size>4 4 0.05</size></box></geometry></collision>
+        <visual name="floor_v"><pose>0 0 -0.025 0 0 0</pose><geometry><box><size>4 4 0.05</size></box></geometry></visual>
+        <collision name="wall"><pose>1.0 0 0.10 0 0 0</pose><geometry><box><size>0.05 2.0 0.20</size></box></geometry></collision>
+        <visual name="wall_v"><pose>1.0 0 0.10 0 0 0</pose><geometry><box><size>0.05 2.0 0.20</size></box></geometry></visual>
+      </link>
+    </model>
+    <model name="earth_test">
+      <pose>0 0 0.20 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.600</mass><inertia><ixx>0.01225</ixx><iyy>0.01225</iyy><izz>0.01225</izz></inertia></inertial>
+        <collision name="col"><geometry><box><size>0.350 0.350 0.350</size></box></geometry></collision>
+        <visual name="vis"><geometry><box><size>0.350 0.350 0.350</size></box></geometry></visual>
+        <sensor name="earth_contact" type="contact"><contact><collision>col</collision></contact><update_rate>100</update_rate></sensor>
+      </link>
+    </model>
+    <model name="mustika_test">
+      <pose>0 0.5 0.15 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.270</mass><inertia><ixx>0.001191</ixx><iyy>0.001191</iyy><izz>0.001191</izz></inertia></inertial>
+        <collision name="col"><geometry><sphere><radius>0.105</radius></sphere></geometry></collision>
+        <visual name="vis"><geometry><sphere><radius>0.105</radius></sphere></geometry></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

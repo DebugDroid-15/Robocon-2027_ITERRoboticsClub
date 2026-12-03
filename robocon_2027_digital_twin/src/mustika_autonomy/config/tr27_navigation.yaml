@@ -1,0 +1,4 @@
+robot_id: "tr"
+namespace: "/tr/autonomy"
+provisional_status: "PROVISIONAL (DART anisotropic roller friction unresolved)"
+source: "CP3 tr27_geometry.yaml"

@@ -1,0 +1,17 @@
+{
+  "scenario_id": "br27_arena_spawn",
+  "scenario_name": "BR-27 Arena Spawn",
+  "robot_selection": ["br"],
+  "initial_conditions": {
+    "world_sdf": "src/mustika_arena/worlds/robocon_2027_provisional.sdf",
+    "poses": {"br": [-4.5, -2.0, 0.01, 0.0, 0.0, 0.0]},
+    "objects": []
+  },
+  "physics_profile": "visual_demo",
+  "parameter_profile": "visual_demo",
+  "random_seed": 42,
+  "simulation_settings": {"step_size_s": 0.001, "time_budget_s": 10.0, "gui": false, "record_bag": false},
+  "success_criteria": ["BR-27 robot_description spawns under /br namespace"],
+  "failure_criteria": ["Namespace or TF conflict"],
+  "expected_events": []
+}

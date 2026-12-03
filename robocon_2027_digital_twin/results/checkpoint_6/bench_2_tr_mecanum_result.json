@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bench_2_tr_mecanum_1795881193",
+  "bench_id": "bench_2_tr_mecanum",
+  "robot_id": "tr",
+  "physics_engine": "dart",
+  "gazebo_version": "8.11.0",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "iterations": 500,
+  "sim_time_s": 0.5,
+  "wall_elapsed_s": 4.4638,
+  "real_time_factor": 0.112,
+  "start_time": "2026-11-28T15:53:09.577506+00:00",
+  "end_time": "2026-11-28T15:53:13.083719+00:00",
+  "returncode": 0,
+  "status": "PASS",
+  "known_limitations": [
+    "Overlapping CAD roller meshes excluded; cylinder proxies + gz-sim-mecanum-drive-system fixture."
+  ]
+}

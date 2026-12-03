@@ -1,0 +1,18 @@
+\contentsline {table}{\numberline {1}{Comparison at the audited live model baseline}}{21}{table.1}%
+\contentsline {table}{\numberline {2}{Modeled mass by top-level assembly; summed from installed solids}}{22}{table.2}%
+\contentsline {table}{\numberline {3}{BR provisional FMEA}}{22}{table.3}%
+\contentsline {table}{\numberline {4}{TR provisional FMEA}}{23}{table.4}%
+\contentsline {table}{\numberline {5}{Design alternatives and recommended review decisions}}{23}{table.5}%
+\contentsline {table}{\numberline {6}{Service troubleshooting and stop conditions}}{24}{table.6}%
+\contentsline {table}{\numberline {7}{Fusion physical-material data, as assigned}}{29}{table.7}%
+\contentsline {table}{\numberline {8}{BR installed occurrence tree (depth-first; depth zero is the robot)}}{30}{table.8}%
+\contentsline {table}{\numberline {9}{BR classification (solid representations, not procurement quantities)}}{31}{table.9}%
+\contentsline {table}{\numberline {10}{TR installed occurrence tree (depth-first; depth zero is the robot)}}{31}{table.10}%
+\contentsline {table}{\numberline {11}{TR classification (solid representations, not procurement quantities)}}{33}{table.11}%
+\contentsline {table}{\numberline {12}{Known hardware interfaces and outstanding release specifications}}{33}{table.12}%
+\contentsline {table}{\numberline {13}{BR searchable BOM (X/Y/Z mm; masses are assigned-density CAD values)}}{35}{table.13}%
+\contentsline {table}{\numberline {14}{TR searchable BOM (X/Y/Z mm; masses are assigned-density CAD values)}}{44}{table.14}%
+\contentsline {table}{\numberline {15}{Native Fusion joint inventory and limits}}{511}{table.15}%
+\contentsline {table}{\numberline {16}{Sampled native interference and envelope check; Z centroid assumes CAD density}}{511}{table.16}%
+\contentsline {table}{\numberline {17}{Proposed native Fusion load cases; not set up and not solved}}{512}{table.17}%
+\contentsline {table}{\numberline {18}{Open engineering inputs and release conditions}}{513}{table.18}%

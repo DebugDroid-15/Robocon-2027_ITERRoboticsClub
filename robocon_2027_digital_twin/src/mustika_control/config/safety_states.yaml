@@ -1,0 +1,8 @@
+states:
+  - "DISARMED"
+  - "ARMED"
+  - "STOPPING"
+  - "ESTOP_ACTIVE"
+  - "FAULT_LATCHED"
+  - "RECOVERY_REQUIRED"
+default_startup_state: "DISARMED"

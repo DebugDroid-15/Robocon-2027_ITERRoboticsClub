@@ -1,0 +1,13 @@
+robot_constraints:
+  br27:
+    namespace: "/br"
+    autonomy_namespace: "/br/autonomy"
+    match_events_topic: "/br/match_events"
+    referee_status_topic: "/br/referee_status"
+    safety_authority: "mustika_control"
+  tr27:
+    namespace: "/tr"
+    autonomy_namespace: "/tr/autonomy"
+    match_events_topic: "/tr/match_events"
+    referee_status_topic: "/tr/referee_status"
+    safety_authority: "mustika_control"

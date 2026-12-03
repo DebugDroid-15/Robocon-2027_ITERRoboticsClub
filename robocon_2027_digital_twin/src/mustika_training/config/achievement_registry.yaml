@@ -1,0 +1,43 @@
+achievements:
+  - id: "FIRST_SIMULATION"
+    title: "First Simulation"
+    description: "Complete any orientation exercise in simulation."
+    required_module: "ORIENTATION"
+    min_passed_exercises: 1
+    simulation_only: true
+  - id: "ARENA_EXPLORER"
+    title: "Arena Explorer"
+    description: "Complete 3 orientation exercises."
+    required_module: "ORIENTATION"
+    min_passed_exercises: 3
+    simulation_only: true
+  - id: "MATHEMATICS_FOUNDATIONS"
+    title: "Mathematics Foundations"
+    description: "Complete 4 engineering mathematics exercises."
+    required_module: "ENGINEERING_MATH"
+    min_passed_exercises: 4
+    simulation_only: true
+  - id: "NAVIGATION_TRAINEE"
+    title: "Navigation Trainee"
+    description: "Complete 3 mobile robotics exercises."
+    required_module: "MOBILE_ROBOTICS"
+    min_passed_exercises: 3
+    simulation_only: true
+  - id: "SAFETY_CERTIFIED_SIMULATION"
+    title: "Safety Certified — Simulation Only"
+    description: "Complete 3 CP7 safety and fault-handling exercises in simulation."
+    required_module: "SAFETY_FAULT_HANDLING"
+    min_passed_exercises: 3
+    simulation_only: true
+  - id: "REFEREE_TRAINING_COMPLETED"
+    title: "Referee Training Completed"
+    description: "Complete 3 competition and referee exercises."
+    required_module: "COMPETITION_REFEREE"
+    min_passed_exercises: 3
+    simulation_only: true
+  - id: "PRACTICE_MATCH_COMPLETED"
+    title: "Practice Match Completed"
+    description: "Complete an integrated competition practice exercise."
+    required_module: "INTEGRATED_PRACTICE"
+    min_passed_exercises: 1
+    simulation_only: true

@@ -1,0 +1,61 @@
+modules:
+  - module_id: "ORIENTATION"
+    title: "Module 1 — Robotics Environment Orientation"
+    order: 1
+    prerequisites: []
+    default_difficulty: "BEGINNER"
+    learning_objectives: ["Arena navigation", "Robot selection", "Safety states", "Simulation controls"]
+  - module_id: "ENGINEERING_MATH"
+    title: "Module 2 — Engineering Mathematics"
+    order: 2
+    prerequisites: ["ORIENTATION"]
+    default_difficulty: "BEGINNER"
+    learning_objectives: ["Coordinate transforms", "Omni/mecanum kinematics", "Stability and CoM"]
+  - module_id: "ROBOT_ARCHITECTURE"
+    title: "Module 3 — Robot Architecture"
+    order: 3
+    prerequisites: ["ORIENTATION"]
+    default_difficulty: "BEGINNER"
+    learning_objectives: ["BR-27 & TR-27 joints", "Link frames", "Joint limits"]
+  - module_id: "MOBILE_ROBOTICS"
+    title: "Module 4 — Mobile Robotics"
+    order: 4
+    prerequisites: ["ORIENTATION", "ENGINEERING_MATH"]
+    default_difficulty: "INTERMEDIATE"
+    learning_objectives: ["Omni/mecanum motion", "Waypoints", "Obstacle avoidance"]
+  - module_id: "SENSORS_PERCEPTION"
+    title: "Module 5 — Sensors and Perception"
+    order: 5
+    prerequisites: ["ORIENTATION"]
+    default_difficulty: "INTERMEDIATE"
+    learning_objectives: ["RGB-D detection", "Sensor health", "Sensor fusion"]
+  - module_id: "MANIPULATION_MECHANISMS"
+    title: "Module 6 — Manipulation and Mechanisms"
+    order: 6
+    prerequisites: ["ROBOT_ARCHITECTURE", "SENSORS_PERCEPTION"]
+    default_difficulty: "INTERMEDIATE"
+    learning_objectives: ["Joint-space planning", "Object approach", "Synthetic pickup/placement"]
+  - module_id: "SAFETY_FAULT_HANDLING"
+    title: "Module 7 — Safety and Fault Handling"
+    order: 7
+    prerequisites: ["ORIENTATION"]
+    default_difficulty: "BEGINNER"
+    learning_objectives: ["E-stop", "Arbitration", "Watchdog", "Fault recovery"]
+  - module_id: "COMPETITION_REFEREE"
+    title: "Module 8 — Competition and Referee Training"
+    order: 8
+    prerequisites: ["ORIENTATION", "SAFETY_FAULT_HANDLING"]
+    default_difficulty: "INTERMEDIATE"
+    learning_objectives: ["Match lifecycle", "Evidence verification", "Provisional scoring", "Replay"]
+  - module_id: "AUTONOMOUS_MISSIONS"
+    title: "Module 9 — Autonomous Mission Training"
+    order: 9
+    prerequisites: ["MOBILE_ROBOTICS", "MANIPULATION_MECHANISMS", "SAFETY_FAULT_HANDLING"]
+    default_difficulty: "ADVANCED"
+    learning_objectives: ["Mission sequencing", "Recovery", "Dual-robot isolation"]
+  - module_id: "INTEGRATED_PRACTICE"
+    title: "Module 10 — Integrated Competition Practice"
+    order: 10
+    prerequisites: ["AUTONOMOUS_MISSIONS", "COMPETITION_REFEREE"]
+    default_difficulty: "EXPERT"
+    learning_objectives: ["Full practice match", "Referee review", "Replay audit"]

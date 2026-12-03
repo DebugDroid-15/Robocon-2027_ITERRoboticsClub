@@ -1,0 +1,20 @@
+release_version: "0.12.0-rc1"
+project_name: "MUSTIKA ROBOCON 2027 Virtual Robotics Engineering & Training Environment"
+release_date: "2026-11-28"
+ros_distribution: "ROS 2 Jazzy"
+gazebo_version: "Gazebo Harmonic"
+python_version: "3.12"
+packages_count: 13
+required_dependencies:
+  - "python3 (>= 3.12)"
+  - "pytest"
+  - "pyyaml"
+  - "numpy"
+  - "jsonschema"
+optional_dependencies:
+  - {name: "ros2_jazzy", status: "INSTALLED"}
+  - {name: "gz_sim_harmonic", status: "INSTALLED"}
+  - {name: "colcon", status: "MISSING_BLOCKED"}
+  - {name: "ros-jazzy-gz-ros2-control", status: "MISSING_BLOCKED"}
+validation_status: "PASS_WITH_LIMITATIONS"
+physical_competition_readiness: false

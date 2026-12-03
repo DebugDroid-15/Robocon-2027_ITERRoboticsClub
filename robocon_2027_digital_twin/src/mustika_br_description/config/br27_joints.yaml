@@ -1,0 +1,87 @@
+# BR-27 Joint Configuration (SI units: m, rad)
+joints:
+  br_mast_joint:
+    native_id: "A"
+    type: "prismatic"
+    axis_rep103: [0, 0, 1]
+    lower_m: 0.0
+    upper_m: 0.340
+    source: "IMPL_BRIEF Section B / 7.3"
+    status: "CAD_DERIVED"
+
+  br_carriage_joint:
+    native_id: "B"
+    type: "prismatic"
+    axis_rep103: [0, 0, -1]
+    lower_m: -0.018
+    upper_m: 0.445
+    source: "IMPL_BRIEF Section B / 7.3 (native -Z)"
+    status: "CAD_DERIVED"
+
+  br_reach_joint:
+    native_id: "C"
+    type: "prismatic"
+    axis_rep103: [-1, 0, 0]
+    lower_m: -0.185
+    upper_m: 0.0
+    source: "IMPL_BRIEF Section B / 7.3 (+Y_c -> -X_r)"
+    status: "CAD_DERIVED"
+
+  br_wrist_joint:
+    native_id: "D"
+    type: "revolute"
+    axis_rep103: [-1, 0, 0]
+    lower_rad: 0.0
+    upper_rad: 3.141592653589793
+    source: "IMPL_BRIEF Section B / 7.3"
+    status: "CAD_DERIVED"
+
+  br_left_jaw_joint:
+    native_id: "E"
+    type: "prismatic"
+    axis_rep103: [0, 1, 0]
+    lower_m: 0.0
+    upper_m: 0.110
+    source: "IMPL_BRIEF Section B / 7.3 (+X_c -> +Y_r)"
+    status: "CAD_DERIVED"
+
+  br_right_jaw_joint:
+    native_id: "F"
+    type: "prismatic"
+    axis_rep103: [0, 1, 0]
+    lower_m: -0.110
+    upper_m: 0.0
+    source: "IMPL_BRIEF Section B / 7.3 (+X_c -> +Y_r)"
+    status: "CAD_DERIVED"
+
+  br_front_left_climb_joint:
+    type: "prismatic"
+    axis_rep103: [0, 0, -1]
+    lower_m: 0.0
+    upper_m: 0.332
+    source: "IMPL_BRIEF Section B (332mm front carriage travel)"
+    status: "PROVISIONAL_PROXY"
+
+  br_front_right_climb_joint:
+    type: "prismatic"
+    axis_rep103: [0, 0, -1]
+    lower_m: 0.0
+    upper_m: 0.332
+    source: "IMPL_BRIEF Section B (332mm front carriage travel)"
+    status: "PROVISIONAL_PROXY"
+
+  br_rear_mid_support_joint:
+    type: "prismatic"
+    axis_rep103: [0, 0, -1]
+    lower_m: 0.0
+    upper_m: 0.175
+    source: "IMPL_BRIEF Section B (two-stage serial rear support, 175mm each)"
+    status: "PROVISIONAL_PROXY"
+
+  br_rear_lower_support_joint:
+    type: "prismatic"
+    axis_rep103: [0, 0, -1]
+    lower_m: 0.0
+    upper_m: 0.175
+    source: "IMPL_BRIEF Section B (two-stage serial rear support, 175mm each)"
+    status: "PROVISIONAL_PROXY"

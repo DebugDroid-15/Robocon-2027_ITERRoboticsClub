@@ -1,0 +1,6 @@
+scenarios:
+  cp6_physics_benches: 8
+  cp9_autonomy_scenarios: 11
+  cp10_referee_scenarios: 11
+  cp11_training_modules: 10
+  cp11_training_exercises: 85

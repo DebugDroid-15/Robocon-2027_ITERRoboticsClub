@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_8_collision",
+  "robot_id": "shared",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["Synthetic contact/settling bench with Earth and Mustika objects against boundary wall."]
+}

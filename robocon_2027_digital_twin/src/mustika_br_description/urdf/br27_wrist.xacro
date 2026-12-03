@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="br27_wrist" params="prefix parent">
+    <!-- Native Joint C: -0.185 to 0.0 m along +Y_c (-X_r) -->
+    <joint name="${prefix}reach_joint" type="prismatic">
+      <parent link="${parent}"/>
+      <child link="${prefix}reach_link"/>
+      <origin xyz="0.039 0.0 0.0" rpy="0 0 0"/>
+      <axis xyz="-1 0 0"/>
+      <limit lower="-0.185" upper="0.0" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}reach_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.290 0.062 0.062"/></geometry>
+        <material name="br_alu_silver"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.290 0.062 0.062"/></geometry>
+      </collision>
+    </link>
+
+    <!-- Native Joint D: 0 to pi rad rotation about +Y_c (-X_r) -->
+    <joint name="${prefix}wrist_joint" type="revolute">
+      <parent link="${prefix}reach_link"/>
+      <child link="${prefix}wrist_link"/>
+      <origin xyz="0.152 0.0 0.011" rpy="0 0 0"/>
+      <axis xyz="-1 0 0"/>
+      <limit lower="0.0" upper="3.141592653589793" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}wrist_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.066 0.426 0.118"/></geometry>
+        <material name="br_dark_frame"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.066 0.426 0.118"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

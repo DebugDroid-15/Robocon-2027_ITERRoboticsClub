@@ -1,0 +1,6 @@
+bench_id: "bench_3_ramp_traction"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+ramp_angle_deg: 9.73  # atan2(0.6, 3.5) provisional
+friction_mu_nominal: 0.60
+friction_mu_slip: 0.12
+source: "IMPL_BRIEF Section E3 (provisional 3.5m ramp) + synthetic friction"

@@ -1,0 +1,12 @@
+robot_id: "tr"
+namespace: "/tr"
+startup_state: "DISARMED"
+joints:
+  - "tr_mast_joint"
+  - "tr_carriage_joint"
+  - "tr_boom_joint"
+  - "tr_wrist_joint"
+  - "tr_vacuum_deploy_joint"
+  - "tr_ball_quill_joint"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+source: "Checkpoint 3 TR-27 URDF + provisional control configuration"

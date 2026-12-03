@@ -1,0 +1,105 @@
+exercises:
+  # Module 1: ORIENTATION (8)
+  - {exercise_id: "ORI_001", module_id: "ORIENTATION", title: "Load Provisional Arena", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "arena_load", evaluation: {min_zones: 7}}
+  - {exercise_id: "ORI_002", module_id: "ORIENTATION", title: "Inspect BR-27 Digital Twin", robot_compatibility: ["BR27"], difficulty: "BEGINNER", eval_type: "robot_inspect", evaluation: {robot: "br27"}}
+  - {exercise_id: "ORI_003", module_id: "ORIENTATION", title: "Inspect TR-27 Digital Twin", robot_compatibility: ["TR27"], difficulty: "BEGINNER", eval_type: "robot_inspect", evaluation: {robot: "tr27"}}
+  - {exercise_id: "ORI_004", module_id: "ORIENTATION", title: "Identify Earth Block", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "object_inspect", evaluation: {object_type: "earth_block"}}
+  - {exercise_id: "ORI_005", module_id: "ORIENTATION", title: "Identify Sky Block", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "object_inspect", evaluation: {object_type: "sky_block"}}
+  - {exercise_id: "ORI_006", module_id: "ORIENTATION", title: "Identify Mustika Ball", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "object_inspect", evaluation: {object_type: "mustika_ball"}}
+  - {exercise_id: "ORI_007", module_id: "ORIENTATION", title: "Verify Initial Safety State", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "safety_state_check", evaluation: {expected_state: "DISARMED"}}
+  - {exercise_id: "ORI_008", module_id: "ORIENTATION", title: "Arm and Disarm Workflow", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "arm_disarm", evaluation: {require_armed: true}}
+
+  # Module 2: ENGINEERING_MATH (8)
+  - {exercise_id: "MATH_001", module_id: "ENGINEERING_MATH", title: "SE(3) Frame Conversion", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "math_se3", evaluation: {max_error: 1e-6}}
+  - {exercise_id: "MATH_002", module_id: "ENGINEERING_MATH", title: "BR-27 Omni Inverse Kinematics", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "math_omni_ik", evaluation: {max_error: 1e-4}}
+  - {exercise_id: "MATH_003", module_id: "ENGINEERING_MATH", title: "TR-27 Mecanum Inverse Kinematics", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "math_mecanum_ik", evaluation: {max_error: 1e-4}}
+  - {exercise_id: "MATH_004", module_id: "ENGINEERING_MATH", title: "Mecanum Forward Kinematics Round-Trip", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "math_mecanum_fk", evaluation: {max_error: 1e-4}}
+  - {exercise_id: "MATH_005", module_id: "ENGINEERING_MATH", title: "Unit Conversion Safety Guards", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "math_units", evaluation: {max_error: 1e-6}}
+  - {exercise_id: "MATH_006", module_id: "ENGINEERING_MATH", title: "Pneumatic Force Calculation", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "math_pneumatics", evaluation: {max_error: 1e-2}}
+  - {exercise_id: "MATH_007", module_id: "ENGINEERING_MATH", title: "Vacuum Lift Margin Analysis", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "math_vacuum", evaluation: {min_margin: 1.0}}
+  - {exercise_id: "MATH_008", module_id: "ENGINEERING_MATH", title: "Tipping Stability Margin Check", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "math_stability", evaluation: {require_stable: true}}
+
+  # Module 3: ROBOT_ARCHITECTURE (8)
+  - {exercise_id: "ARCH_001", module_id: "ROBOT_ARCHITECTURE", title: "Inspect BR-27 Joint Limits", robot_compatibility: ["BR27"], difficulty: "BEGINNER", eval_type: "joint_limits", evaluation: {robot: "br27"}}
+  - {exercise_id: "ARCH_002", module_id: "ROBOT_ARCHITECTURE", title: "Inspect TR-27 Joint Limits", robot_compatibility: ["TR27"], difficulty: "BEGINNER", eval_type: "joint_limits", evaluation: {robot: "tr27"}}
+  - {exercise_id: "ARCH_003", module_id: "ROBOT_ARCHITECTURE", title: "Validate BR-27 Mast Target", robot_compatibility: ["BR27"], difficulty: "BEGINNER", eval_type: "joint_target_valid", evaluation: {robot: "br27", joint: "br_mast_joint", target: 0.2}}
+  - {exercise_id: "ARCH_004", module_id: "ROBOT_ARCHITECTURE", title: "Reject BR-27 Over-Limit Joint", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "joint_target_reject", evaluation: {robot: "br27", joint: "br_mast_joint", target: 5.0}}
+  - {exercise_id: "ARCH_005", module_id: "ROBOT_ARCHITECTURE", title: "Validate TR-27 Boom Target", robot_compatibility: ["TR27"], difficulty: "BEGINNER", eval_type: "joint_target_valid", evaluation: {robot: "tr27", joint: "tr_boom_joint", target: -0.15}}
+  - {exercise_id: "ARCH_006", module_id: "ROBOT_ARCHITECTURE", title: "Reject TR-27 Over-Limit Vacuum", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "joint_target_reject", evaluation: {robot: "tr27", joint: "tr_vacuum_deploy_joint", target: -5.0}}
+  - {exercise_id: "ARCH_007", module_id: "ROBOT_ARCHITECTURE", title: "Inspect BR-27 U02 Provisional Guard", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "kinematics_capability", evaluation: {robot: "br27"}}
+  - {exercise_id: "ARCH_008", module_id: "ROBOT_ARCHITECTURE", title: "Compare BR-27 and TR-27 Capabilities", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "compare_robots", evaluation: {min_robots: 2}}
+
+  # Module 4: MOBILE_ROBOTICS (10)
+  - {exercise_id: "MOB_001", module_id: "MOBILE_ROBOTICS", title: "TR-27 Forward Drive", robot_compatibility: ["TR27"], difficulty: "BEGINNER", eval_type: "nav_waypoint", evaluation: {robot: "tr27", goal: [1.0, 0.0], pos_tol_m: 0.2}}
+  - {exercise_id: "MOB_002", module_id: "MOBILE_ROBOTICS", title: "BR-27 Forward Drive", robot_compatibility: ["BR27"], difficulty: "BEGINNER", eval_type: "nav_waypoint", evaluation: {robot: "br27", goal: [1.0, 0.0], pos_tol_m: 0.2}}
+  - {exercise_id: "MOB_003", module_id: "MOBILE_ROBOTICS", title: "TR-27 Diagonal Waypoint", robot_compatibility: ["TR27"], difficulty: "BEGINNER", eval_type: "nav_waypoint", evaluation: {robot: "tr27", goal: [1.2, 0.6], pos_tol_m: 0.2}}
+  - {exercise_id: "MOB_004", module_id: "MOBILE_ROBOTICS", title: "BR-27 Diagonal Waypoint", robot_compatibility: ["BR27"], difficulty: "BEGINNER", eval_type: "nav_waypoint", evaluation: {robot: "br27", goal: [1.2, -0.6], pos_tol_m: 0.2}}
+  - {exercise_id: "MOB_005", module_id: "MOBILE_ROBOTICS", title: "BR-27 Obstacle Avoidance", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "nav_obstacle", evaluation: {robot: "br27", goal: [1.2, 0.0]}}
+  - {exercise_id: "MOB_006", module_id: "MOBILE_ROBOTICS", title: "TR-27 Obstacle Avoidance", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "nav_obstacle", evaluation: {robot: "tr27", goal: [1.2, 0.0]}}
+  - {exercise_id: "MOB_007", module_id: "MOBILE_ROBOTICS", title: "Costmap Inflation Check", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "costmap_check", evaluation: {inflation_m: 0.4}}
+  - {exercise_id: "MOB_008", module_id: "MOBILE_ROBOTICS", title: "Unreachable Goal Detection", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "unreachable_goal", evaluation: {expect_planning_error: true}}
+  - {exercise_id: "MOB_009", module_id: "MOBILE_ROBOTICS", title: "Bounded Blocked-Path Recovery", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "recovery_bounded", evaluation: {max_attempts: 5}}
+  - {exercise_id: "MOB_010", module_id: "MOBILE_ROBOTICS", title: "DWA Velocity Window Check", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "dwa_check", evaluation: {min_vx: 0.0}}
+
+  # Module 5: SENSORS_PERCEPTION (8)
+  - {exercise_id: "SENS_001", module_id: "SENSORS_PERCEPTION", title: "Detect Earth Block (RGB-D)", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "approach_valid", evaluation: {object_class: "earth_block"}}
+  - {exercise_id: "SENS_002", module_id: "SENSORS_PERCEPTION", title: "Detect Sky Block (RGB-D)", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "approach_valid", evaluation: {object_class: "sky_block"}}
+  - {exercise_id: "SENS_003", module_id: "SENSORS_PERCEPTION", title: "Detect Mustika Ball (RGB-D)", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "approach_valid", evaluation: {object_class: "mustika_ball"}}
+  - {exercise_id: "SENS_004", module_id: "SENSORS_PERCEPTION", title: "Reject Stale Sensor Detection", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "approach_stale", evaluation: {expected_status: "STALE"}}
+  - {exercise_id: "SENS_005", module_id: "SENSORS_PERCEPTION", title: "Reject Invalid NaN Depth", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "approach_nan", evaluation: {expected_status: "INVALID_DEPTH"}}
+  - {exercise_id: "SENS_006", module_id: "SENSORS_PERCEPTION", title: "EKF Sensor Fusion Step", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "ekf_fusion", evaluation: {max_stale_rejected: 0}}
+  - {exercise_id: "SENS_007", module_id: "SENSORS_PERCEPTION", title: "Sensor Dropout Safety Abort", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "sensor_dropout", evaluation: {expected_outcome: "SAFETY_ABORTED"}}
+  - {exercise_id: "SENS_008", module_id: "SENSORS_PERCEPTION", title: "Live LiDAR Stream Exercise (Blocked)", robot_compatibility: ["TR27"], difficulty: "ADVANCED", eval_type: "blocked_stream", evaluation: {stream: "/tr/lidar/scan"}}
+
+  # Module 6: MANIPULATION_MECHANISMS (10)
+  - {exercise_id: "MAN_001", module_id: "MANIPULATION_MECHANISMS", title: "BR-27 Pregrasp Sequence", robot_compatibility: ["BR27"], difficulty: "BEGINNER", eval_type: "manip_seq", evaluation: {robot: "br27"}}
+  - {exercise_id: "MAN_002", module_id: "MANIPULATION_MECHANISMS", title: "TR-27 Vacuum Pick Sequence", robot_compatibility: ["TR27"], difficulty: "BEGINNER", eval_type: "manip_seq", evaluation: {robot: "tr27"}}
+  - {exercise_id: "MAN_003", module_id: "MANIPULATION_MECHANISMS", title: "BR-27 Earth Block Pickup (Synthetic)", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "pickup_seq", evaluation: {robot: "br27", object_class: "earth_block"}}
+  - {exercise_id: "MAN_004", module_id: "MANIPULATION_MECHANISMS", title: "TR-27 Sky Block Pickup (Synthetic)", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "pickup_seq", evaluation: {robot: "tr27", object_class: "sky_block"}}
+  - {exercise_id: "MAN_005", module_id: "MANIPULATION_MECHANISMS", title: "BR-27 Storage Placement (Synthetic)", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "place_seq", evaluation: {robot: "br27", target: [1.0, 0.5]}}
+  - {exercise_id: "MAN_006", module_id: "MANIPULATION_MECHANISMS", title: "TR-27 L1 Placement (Synthetic)", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "place_seq", evaluation: {robot: "tr27", target: [1.2, 0.6]}}
+  - {exercise_id: "MAN_007", module_id: "MANIPULATION_MECHANISMS", title: "Reject Placement in Occupied Cell", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "place_blocked", evaluation: {expected_state: "TARGET_UNREACHABLE"}}
+  - {exercise_id: "MAN_008", module_id: "MANIPULATION_MECHANISMS", title: "Pickup Aborts on E-Stop", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "pickup_estop", evaluation: {expected_state: "SAFETY_ABORTED"}}
+  - {exercise_id: "MAN_009", module_id: "MANIPULATION_MECHANISMS", title: "BR-27 Jaw Release Planning", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "release_plan", evaluation: {robot: "br27"}}
+  - {exercise_id: "MAN_010", module_id: "MANIPULATION_MECHANISMS", title: "TR-27 Vacuum Release Planning", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "release_plan", evaluation: {robot: "tr27"}}
+
+  # Module 7: SAFETY_FAULT_HANDLING (8)
+  - {exercise_id: "SAFE_001", module_id: "SAFETY_FAULT_HANDLING", title: "Trigger E-Stop During Autonomy", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "estop_autonomy", evaluation: {expected_state: "ESTOP_ACTIVE"}}
+  - {exercise_id: "SAFE_002", module_id: "SAFETY_FAULT_HANDLING", title: "Reject Autonomy Re-Arm Over E-Stop", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "estop_no_rearm", evaluation: {expected_arm: false}}
+  - {exercise_id: "SAFE_003", module_id: "SAFETY_FAULT_HANDLING", title: "Reject Disarmed Velocity Command", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "disarmed_reject", evaluation: {expect_rejected: true}}
+  - {exercise_id: "SAFE_004", module_id: "SAFETY_FAULT_HANDLING", title: "Reject Out-of-Bounds Velocity", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "overspeed_reject", evaluation: {expect_rejected: true}}
+  - {exercise_id: "SAFE_005", module_id: "SAFETY_FAULT_HANDLING", title: "Watchdog Timeout Latching", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "watchdog_timeout", evaluation: {expect_fault: true}}
+  - {exercise_id: "SAFE_006", module_id: "SAFETY_FAULT_HANDLING", title: "Arbiter Priority Over Autonomy", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "arbiter_priority", evaluation: {winner: "OPERATOR"}}
+  - {exercise_id: "SAFE_007", module_id: "SAFETY_FAULT_HANDLING", title: "Safe Reset After E-Stop", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "safe_reset", evaluation: {expected_state: "DISARMED"}}
+  - {exercise_id: "SAFE_008", module_id: "SAFETY_FAULT_HANDLING", title: "Fault Latch Prevents Motion", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "fault_latch", evaluation: {expect_blocked: true}}
+
+  # Module 8: COMPETITION_REFEREE (8)
+  - {exercise_id: "REF_001", module_id: "COMPETITION_REFEREE", title: "Start and Complete Practice Match", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "ref_match_lifecycle", evaluation: {expected_state: "MATCH_COMPLETED"}}
+  - {exercise_id: "REF_002", module_id: "COMPETITION_REFEREE", title: "Submit Verified Pickup Event", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "ref_verified_pickup", evaluation: {expected_decision: "ACCEPTED"}}
+  - {exercise_id: "REF_003", module_id: "COMPETITION_REFEREE", title: "Reject Unverified Self-Report", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "ref_unverified_reject", evaluation: {expected_decision: "PENDING_EVIDENCE"}}
+  - {exercise_id: "REF_004", module_id: "COMPETITION_REFEREE", title: "Reject Duplicate Scoring Event", robot_compatibility: ["BR27", "TR27"], difficulty: "INTERMEDIATE", eval_type: "ref_duplicate_reject", evaluation: {expected_decision: "REJECTED"}}
+  - {exercise_id: "REF_005", module_id: "COMPETITION_REFEREE", title: "Verify Official Scoring Disabled", robot_compatibility: ["BR27", "TR27"], difficulty: "BEGINNER", eval_type: "ref_official_disabled", evaluation: {expected_banner: "OFFICIAL SCORING UNAVAILABLE"}}
+  - {exercise_id: "REF_006", module_id: "COMPETITION_REFEREE", title: "Detect Simultaneous Object Conflict", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "ref_conflict_detect", evaluation: {expected_decision: "INVALID"}}
+  - {exercise_id: "REF_007", module_id: "COMPETITION_REFEREE", title: "Deterministic Match Replay", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "ref_replay", evaluation: {require_consistent: true}}
+  - {exercise_id: "REF_008", module_id: "COMPETITION_REFEREE", title: "Block Provisional Rule in Official Set", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "ref_prov_isolation", evaluation: {expect_error: true}}
+
+  # Module 9: AUTONOMOUS_MISSIONS (10)
+  - {exercise_id: "AUTO_001", module_id: "AUTONOMOUS_MISSIONS", title: "TR-27 Autonomous Waypoint Mission", robot_compatibility: ["TR27"], difficulty: "INTERMEDIATE", eval_type: "nav_waypoint", evaluation: {robot: "tr27", goal: [1.5, 0.8], pos_tol_m: 0.2}}
+  - {exercise_id: "AUTO_002", module_id: "AUTONOMOUS_MISSIONS", title: "BR-27 Autonomous Waypoint Mission", robot_compatibility: ["BR27"], difficulty: "INTERMEDIATE", eval_type: "nav_waypoint", evaluation: {robot: "br27", goal: [1.5, -0.8], pos_tol_m: 0.2}}
+  - {exercise_id: "AUTO_003", module_id: "AUTONOMOUS_MISSIONS", title: "BR-27 Obstacle Avoidance Mission", robot_compatibility: ["BR27"], difficulty: "ADVANCED", eval_type: "nav_obstacle", evaluation: {robot: "br27", goal: [1.2, 0.0]}}
+  - {exercise_id: "AUTO_004", module_id: "AUTONOMOUS_MISSIONS", title: "TR-27 Obstacle Avoidance Mission", robot_compatibility: ["TR27"], difficulty: "ADVANCED", eval_type: "nav_obstacle", evaluation: {robot: "tr27", goal: [1.2, 0.0]}}
+  - {exercise_id: "AUTO_005", module_id: "AUTONOMOUS_MISSIONS", title: "BR-27 Pick and Place Mission", robot_compatibility: ["BR27"], difficulty: "ADVANCED", eval_type: "pick_and_place", evaluation: {robot: "br27"}}
+  - {exercise_id: "AUTO_006", module_id: "AUTONOMOUS_MISSIONS", title: "TR-27 Pick and Place Mission", robot_compatibility: ["TR27"], difficulty: "ADVANCED", eval_type: "pick_and_place", evaluation: {robot: "tr27"}}
+  - {exercise_id: "AUTO_007", module_id: "AUTONOMOUS_MISSIONS", title: "Dual-Robot Namespace Isolation", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "dual_isolation", evaluation: {namespaces: ["/br/autonomy", "/tr/autonomy"]}}
+  - {exercise_id: "AUTO_008", module_id: "AUTONOMOUS_MISSIONS", title: "Zero Ground-Truth Provenance Check", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "no_ground_truth", evaluation: {ground_truth_used: false}}
+  - {exercise_id: "AUTO_009", module_id: "AUTONOMOUS_MISSIONS", title: "Sensor Dropout Mission Abort", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "sensor_dropout", evaluation: {expected_outcome: "SAFETY_ABORTED"}}
+  - {exercise_id: "AUTO_010", module_id: "AUTONOMOUS_MISSIONS", title: "E-Stop Mission Abort", robot_compatibility: ["BR27", "TR27"], difficulty: "ADVANCED", eval_type: "estop_autonomy", evaluation: {expected_state: "ESTOP_ACTIVE"}}
+
+  # Module 10: INTEGRATED_PRACTICE (7) -> Total = 85 exercises
+  - {exercise_id: "PRAC_001", module_id: "INTEGRATED_PRACTICE", title: "BR-27 Practice Match", robot_compatibility: ["BR27"], difficulty: "EXPERT", eval_type: "practice_match", evaluation: {robots: ["br27"]}}
+  - {exercise_id: "PRAC_002", module_id: "INTEGRATED_PRACTICE", title: "TR-27 Practice Match", robot_compatibility: ["TR27"], difficulty: "EXPERT", eval_type: "practice_match", evaluation: {robots: ["tr27"]}}
+  - {exercise_id: "PRAC_003", module_id: "INTEGRATED_PRACTICE", title: "Dual-Robot Practice Session", robot_compatibility: ["BR27", "TR27"], difficulty: "EXPERT", eval_type: "practice_match", evaluation: {robots: ["br27", "tr27"]}}
+  - {exercise_id: "PRAC_004", module_id: "INTEGRATED_PRACTICE", title: "Timed Practice Match Timeout", robot_compatibility: ["BR27", "TR27"], difficulty: "EXPERT", eval_type: "practice_timeout", evaluation: {duration_s: 10.0}}
+  - {exercise_id: "PRAC_005", module_id: "INTEGRATED_PRACTICE", title: "Safety Incident During Practice Match", robot_compatibility: ["BR27", "TR27"], difficulty: "EXPERT", eval_type: "practice_safety", evaluation: {expected_state: "ABORTED"}}
+  - {exercise_id: "PRAC_006", module_id: "INTEGRATED_PRACTICE", title: "Practice Match Referee Review", robot_compatibility: ["BR27", "TR27"], difficulty: "EXPERT", eval_type: "ref_unverified_reject", evaluation: {expected_decision: "PENDING_EVIDENCE"}}
+  - {exercise_id: "PRAC_007", module_id: "INTEGRATED_PRACTICE", title: "Full Practice Match Replay Audit", robot_compatibility: ["BR27", "TR27"], difficulty: "EXPERT", eval_type: "ref_replay", evaluation: {require_consistent: true}}

@@ -1,0 +1,3 @@
+command_timeout_s: { value: 0.5, unit: "s", source: "Provisional software watchdog", fidelity: "PROVISIONAL" }
+feedback_timeout_s: { value: 1.0, unit: "s", source: "Provisional software watchdog", fidelity: "PROVISIONAL" }
+clock_stall_timeout_s: { value: 2.0, unit: "s", source: "Provisional software watchdog", fidelity: "PROVISIONAL" }

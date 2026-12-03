@@ -1,0 +1,43 @@
+scoring_rules:
+  official_rules:
+    - rule_id: "OFFICIAL_PLACEMENT_SCORE"
+      rule_version: "1.1"
+      category: "scoring"
+      description: "Official RoboCon 2027 scoring rule (disabled until Rulebook V1.1 is available)."
+      provenance:
+        classification: "UNRESOLVED"
+        source: "Official Rulebook V1.1 PDF (MISSING)"
+      enabled: false
+      required_evidence: ["object_identity", "target_zone", "placement_verified"]
+      min_verification_level: 3
+      scoring:
+        enabled: false
+        points: null
+
+  provisional_test_rules:
+    - rule_id: "PROV_TEST_VERIFIED_PICKUP"
+      rule_version: "1.0-test"
+      category: "scoring"
+      description: "Synthetic software-test rule for verified pickup pipeline testing only."
+      provenance:
+        classification: "PROVISIONAL"
+        source: "synthetic_software_test"
+      enabled: true
+      required_evidence: ["object_identity", "sensor_detection", "independent_verification"]
+      min_verification_level: 3
+      scoring:
+        enabled: true
+        points: 10
+    - rule_id: "PROV_TEST_VERIFIED_PLACEMENT"
+      rule_version: "1.0-test"
+      category: "scoring"
+      description: "Synthetic software-test rule for verified placement pipeline testing only."
+      provenance:
+        classification: "PROVISIONAL"
+        source: "synthetic_software_test"
+      enabled: true
+      required_evidence: ["object_identity", "target_zone", "independent_verification"]
+      min_verification_level: 3
+      scoring:
+        enabled: true
+        points: 20

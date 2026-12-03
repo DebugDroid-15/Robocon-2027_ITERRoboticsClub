@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_1_br_omni",
+  "robot_id": "br",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["Wheel axis discrepancy U02 unresolved; DART isotropic mu=0.6 used instead of roller anisotropic contact."]
+}

@@ -1,0 +1,13 @@
+match_config:
+  default_duration_s: 120.0
+  duration_provenance: "PROVISIONAL"
+  duration_note: "120s nominal practice duration inferred from video titles; official duration unverified without Rulebook V1.1."
+  time_source: "SIMULATION_TIME"
+  supported_robots:
+    - "br27"
+    - "tr27"
+  arena_bounds_xy_m:
+    min_x: -6.0
+    max_x: 6.0
+    min_y: -6.0
+    max_y: 6.0

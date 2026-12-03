@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_wrist" params="prefix parent">
+    <!-- Native Joint D: 0 to pi rad roll about +Y_c (-X_r) -->
+    <joint name="${prefix}wrist_joint" type="revolute">
+      <parent link="${parent}"/>
+      <child link="${prefix}wrist_link"/>
+      <origin xyz="0.104 0.0 -0.036" rpy="0 0 0"/>
+      <axis xyz="-1 0 0"/>
+      <limit lower="0.0" upper="3.141592653589793" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}wrist_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.152 0.160 0.096"/></geometry>
+        <material name="tr_dark_steel"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.152 0.160 0.096"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

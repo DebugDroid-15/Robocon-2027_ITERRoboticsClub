@@ -1,0 +1,28 @@
+# TR-27 Geometry Configuration (SI units, REP-103: X forward, Y left, Z up)
+# Fusion front is -Y_c -> +X_r; Fusion +X_c -> +Y_r; Fusion +Z_c -> +Z_r.
+robot_id: "tr"
+stowed_aabb_m:
+  length: 0.687
+  width: 0.672
+  height: 0.670
+
+wheel_geometry:
+  diameter_m: 0.152
+  radius_m: 0.076
+  width_m: 0.072
+  track_width_m: 0.600
+  wheelbase_m: 0.354
+  # REP-103 wheel centers converted from Fusion (+/-300, -175/+179, 76) mm:
+  # Fusion Y=-175 (front) -> X_r=+0.175; Fusion Y=+179 (rear) -> X_r=-0.179
+  # Fusion X=+300 (right? wait: Fusion +X is left when front=-Y? Check: (-y_c, x_c, z_c) => +x_c becomes +y_r (left))
+  centers_rep103_m:
+    front_left:  [0.175,  0.300, 0.076]
+    front_right: [0.175, -0.300, 0.076]
+    rear_left:   [-0.179,  0.300, 0.076]
+    rear_right:  [-0.179, -0.300, 0.076]
+
+end_effector:
+  vacuum_cup_count: 4
+  vacuum_cup_diameter_m: 0.038
+  bellows_cup_diameter_m: 0.078
+  ball_quill_diameter_m: 0.030  # PROVISIONAL_PROXY visual size

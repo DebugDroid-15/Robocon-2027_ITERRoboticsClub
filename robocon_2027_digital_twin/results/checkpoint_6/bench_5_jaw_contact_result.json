@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bench_5_jaw_contact_1795881206",
+  "bench_id": "bench_5_jaw_contact",
+  "robot_id": "br",
+  "physics_engine": "dart",
+  "gazebo_version": "8.11.0",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "iterations": 500,
+  "sim_time_s": 0.5,
+  "wall_elapsed_s": 3.5976,
+  "real_time_factor": 0.139,
+  "start_time": "2026-11-28T15:53:22.856986+00:00",
+  "end_time": "2026-11-28T15:53:26.454560+00:00",
+  "returncode": 0,
+  "status": "PASS",
+  "known_limitations": [
+    "16mm cylinder-to-jaw linkage ratio unresolved (U04); synthetic prismatic jaw fixture."
+  ]
+}

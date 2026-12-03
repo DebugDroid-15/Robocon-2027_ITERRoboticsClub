@@ -1,0 +1,9 @@
+camera_profile:
+  width: 320
+  height: 240
+  horizontal_fov_rad: 1.04719755
+  encoding: "rgb8"
+  update_hz: 15.0
+  calibration_status: "uncalibrated_provisional"
+  source: "Provisional low-res profile for 4GB VRAM resource management"
+  fidelity_tier: "TIER_2_PHYSICS_SIMULATED"

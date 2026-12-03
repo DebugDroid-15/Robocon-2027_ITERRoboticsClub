@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="br27_front_climber" params="prefix parent">
+    <joint name="${prefix}front_climb_frame_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}front_climb_frame_link"/>
+      <origin xyz="0.176 0.0 0.242" rpy="0 0 0"/>
+    </joint>
+
+    <link name="${prefix}front_climb_frame_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.181 0.574 0.471"/></geometry>
+        <material name="br_dark_frame"/>
+      </visual>
+    </link>
+
+    <!-- Left front climbing carriage (0 to 0.332 m along -Z) -->
+    <joint name="${prefix}front_left_climb_joint" type="prismatic">
+      <parent link="${prefix}front_climb_frame_link"/>
+      <child link="${prefix}front_left_carriage_link"/>
+      <origin xyz="0.035 0.292 0.155" rpy="0 0 0"/>
+      <axis xyz="0 0 -1"/>
+      <limit lower="0.0" upper="0.332" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}front_left_carriage_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.261 0.059 0.151"/></geometry>
+        <material name="br_climb_teal"/>
+      </visual>
+    </link>
+
+    <joint name="${prefix}front_left_roller_joint" type="continuous">
+      <parent link="${prefix}front_left_carriage_link"/>
+      <child link="${prefix}front_left_roller_link"/>
+      <origin xyz="0.135 0.008 -0.054" rpy="0 0 0"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+
+    <link name="${prefix}front_left_roller_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+        <geometry><cylinder radius="0.024" length="0.017"/></geometry>
+        <material name="br_wheel_black"/>
+      </visual>
+    </link>
+
+    <!-- Right front climbing carriage (0 to 0.332 m along -Z) -->
+    <joint name="${prefix}front_right_climb_joint" type="prismatic">
+      <parent link="${prefix}front_climb_frame_link"/>
+      <child link="${prefix}front_right_carriage_link"/>
+      <origin xyz="0.035 -0.292 0.155" rpy="0 0 0"/>
+      <axis xyz="0 0 -1"/>
+      <limit lower="0.0" upper="0.332" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}front_right_carriage_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.261 0.059 0.151"/></geometry>
+        <material name="br_climb_teal"/>
+      </visual>
+    </link>
+
+    <joint name="${prefix}front_right_roller_joint" type="continuous">
+      <parent link="${prefix}front_right_carriage_link"/>
+      <child link="${prefix}front_right_roller_link"/>
+      <origin xyz="0.135 -0.008 -0.054" rpy="0 0 0"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+
+    <link name="${prefix}front_right_roller_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+        <geometry><cylinder radius="0.024" length="0.017"/></geometry>
+        <material name="br_wheel_black"/>
+      </visual>
+    </link>
+  </xacro:macro>
+</robot>

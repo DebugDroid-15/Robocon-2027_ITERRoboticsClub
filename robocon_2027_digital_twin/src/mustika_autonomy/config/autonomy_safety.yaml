@@ -1,0 +1,4 @@
+command_source: "AUTONOMY"
+respect_estop: true
+can_auto_rearm: false
+source: "CP7 mandatory safety integration"

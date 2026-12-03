@@ -1,0 +1,24 @@
+{
+  "scenario_id": "object_placement_test",
+  "scenario_name": "Game Object Placement & Reset Test",
+  "robot_selection": ["br", "tr"],
+  "initial_conditions": {
+    "world_sdf": "src/mustika_arena/worlds/robocon_2027_provisional.sdf",
+    "poses": {
+      "br": [-4.5, -2.0, 0.01, 0.0, 0.0, 0.0],
+      "tr": [-4.5,  2.0, 0.01, 0.0, 0.0, 0.0]
+    },
+    "objects": [
+      {"entity_name": "earth_01", "model_name": "earth_block", "pose": [-3.6, 3.8, 0.175, 0, 0, 0]},
+      {"entity_name": "sky_01", "model_name": "sky_block", "pose": [-3.6, 3.2, 0.100, 0, 0, 0]},
+      {"entity_name": "mustika_01", "model_name": "mustika_ball", "pose": [0.0, -4.2, 0.605, 0, 0, 0]}
+    ]
+  },
+  "physics_profile": "fixture_minimal",
+  "parameter_profile": "fixture",
+  "random_seed": 42,
+  "simulation_settings": {"step_size_s": 0.001, "time_budget_s": 10.0, "gui": false, "record_bag": false},
+  "success_criteria": ["All 3 game objects spawn, settle, and reset cleanly"],
+  "failure_criteria": ["Invalid pose or spawn failure"],
+  "expected_events": []
+}

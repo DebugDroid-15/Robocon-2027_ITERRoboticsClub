@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_sensors" params="prefix parent">
+    <joint name="${prefix}imu_joint" type="fixed"><parent link="${parent}"/><child link="${prefix}imu_link"/><origin xyz="0.0 0.0 0.140" rpy="0 0 0"/></joint>
+    <link name="${prefix}imu_link"/>
+
+    <joint name="${prefix}camera_joint" type="fixed"><parent link="${parent}"/><child link="${prefix}camera_link"/><origin xyz="0.240 0.0 0.320" rpy="0 0.15 0"/></joint>
+    <link name="${prefix}camera_link"/>
+    <joint name="${prefix}camera_optical_joint" type="fixed"><parent link="${prefix}camera_link"/><child link="${prefix}camera_optical_frame"/><origin xyz="0 0 0" rpy="-1.5707963 0 -1.5707963"/></joint>
+    <link name="${prefix}camera_optical_frame"/>
+
+    <joint name="${prefix}depth_camera_joint" type="fixed"><parent link="${parent}"/><child link="${prefix}depth_camera_link"/><origin xyz="0.240 0.040 0.320" rpy="0 0.15 0"/></joint>
+    <link name="${prefix}depth_camera_link"/>
+    <joint name="${prefix}depth_optical_joint" type="fixed"><parent link="${prefix}depth_camera_link"/><child link="${prefix}depth_optical_frame"/><origin xyz="0 0 0" rpy="-1.5707963 0 -1.5707963"/></joint>
+    <link name="${prefix}depth_optical_frame"/>
+
+    <joint name="${prefix}lidar_joint" type="fixed"><parent link="${parent}"/><child link="${prefix}lidar_link"/><origin xyz="0.220 0.0 0.220" rpy="0 0 0"/></joint>
+    <link name="${prefix}lidar_link"/>
+  </xacro:macro>
+</robot>

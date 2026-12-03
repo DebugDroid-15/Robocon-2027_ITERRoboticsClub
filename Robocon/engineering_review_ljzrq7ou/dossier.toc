@@ -1,0 +1,44 @@
+\contentsline {section}{Document control and revision history}{1}{section*.1}%
+\contentsline {section}{\numberline {1}Executive summary}{15}{section.1}%
+\contentsline {section}{\numberline {2}Project introduction}{15}{section.2}%
+\contentsline {section}{\numberline {3}Engineering objectives and scope}{15}{section.3}%
+\contentsline {section}{\numberline {4}Design methodology}{15}{section.4}%
+\contentsline {section}{\numberline {5}CAD model inspection}{15}{section.5}%
+\contentsline {section}{\numberline {6}MUSTIKA BR-27 --- complete engineering analysis}{18}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Architecture and service interfaces}{18}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Front guide screening: compression, bending and shear}{18}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Landing axle, bearing and fastener screens}{18}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Climb drive, belt stage and jaws}{18}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Mass, stability and structural disposition}{19}{subsection.6.5}%
+\contentsline {section}{\numberline {7}TR-27 --- complete engineering analysis}{19}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Independent architecture and load paths}{19}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Frame and boom: closed-section beam screen}{19}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Wheel shafts, rollers and drivetrain}{20}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Pickup, grip and guide fits}{20}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Mass and disposition}{20}{subsection.7.5}%
+\contentsline {section}{\numberline {8}Comparative engineering evaluation}{21}{section.8}%
+\contentsline {section}{\numberline {9}Failure mode and effects analysis}{22}{section.9}%
+\contentsline {section}{\numberline {10}Design optimisation and decision register}{23}{section.10}%
+\contentsline {section}{\numberline {11}Manufacturing and assembly assessment}{24}{section.11}%
+\contentsline {subsection}{\numberline {11.1}Service and troubleshooting}{24}{subsection.11.1}%
+\contentsline {section}{\numberline {12}Engineering validation and testing requirements}{25}{section.12}%
+\contentsline {section}{\numberline {13}HOW TO RECREATE AND REDESIGN MUSTIKA BR-27 AND TR-27: A STUDENT ENGINEERING GUIDE}{25}{section.13}%
+\contentsline {section}{\numberline {14}Final conclusions}{26}{section.14}%
+\contentsline {section}{\numberline {15}References and standards}{26}{section.15}%
+\contentsline {section}{\numberline {A}Detailed calculations and reusable worksheet}{27}{appendix.A}%
+\contentsline {subsection}{\numberline {A.1}Section and axle substitutions}{27}{subsection.A.1}%
+\contentsline {subsection}{\numberline {A.2}Wheel kinematics, power and stability}{27}{subsection.A.2}%
+\contentsline {subsection}{\numberline {A.3}Bearings, gearing, belts and fastener sizing}{28}{subsection.A.3}%
+\contentsline {section}{\numberline {B}Material properties and procurement basis}{29}{appendix.B}%
+\contentsline {section}{\numberline {C}CAD dimensions, BOM and component specifications}{30}{appendix.C}%
+\contentsline {subsection}{\numberline {C.1}BR assembly hierarchy and classification}{30}{subsection.C.1}%
+\contentsline {subsection}{\numberline {C.2}TR assembly hierarchy and classification}{31}{subsection.C.2}%
+\contentsline {subsection}{\numberline {C.3}Procurement and dedicated hardware schedule}{33}{subsection.C.3}%
+\contentsline {subsection}{\numberline {C.4}Limits, fits and tolerance stack-up}{34}{subsection.C.4}%
+\contentsline {subsection}{\numberline {C.5}Complete solid index}{35}{subsection.C.5}%
+\contentsline {subsection}{\numberline {C.6}Individual body specification and evidence sheets}{47}{subsection.C.6}%
+\contentsline {section}{\numberline {D}Simulation parameters, results and evidence gaps}{511}{appendix.D}%
+\contentsline {subsection}{\numberline {D.1}Native joint and geometry evidence}{511}{subsection.D.1}%
+\contentsline {subsection}{\numberline {D.2}FEA evidence status and study plan}{512}{subsection.D.2}%
+\contentsline {section}{\numberline {E}Unresolved inputs and release limitations}{513}{appendix.E}%
+\contentsline {subsection}{\numberline {E.1}Design change control and image acquisition register}{513}{subsection.E.1}%

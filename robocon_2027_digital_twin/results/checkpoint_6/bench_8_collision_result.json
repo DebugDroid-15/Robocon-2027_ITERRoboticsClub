@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bench_8_collision_1795881229",
+  "bench_id": "bench_8_collision",
+  "robot_id": "shared",
+  "physics_engine": "dart",
+  "gazebo_version": "8.11.0",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "iterations": 250,
+  "sim_time_s": 0.25,
+  "wall_elapsed_s": 3.4243,
+  "real_time_factor": 0.073,
+  "start_time": "2026-11-28T15:53:45.624066+00:00",
+  "end_time": "2026-11-28T15:53:49.048392+00:00",
+  "returncode": 0,
+  "status": "PASS",
+  "known_limitations": [
+    "Synthetic contact/settling bench with Earth and Mustika objects against boundary wall."
+  ]
+}

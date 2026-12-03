@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_mecanum_wheel" params="prefix name parent xyz_m">
+    <joint name="${prefix}${name}_wheel_joint" type="continuous">
+      <parent link="${parent}"/>
+      <child link="${prefix}${name}_wheel_link"/>
+      <origin xyz="${xyz_m}" rpy="0 0 0"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+
+    <!-- Simplified 152mm cylindrical proxy (timeline 286/294 roller overlap excluded) -->
+    <link name="${prefix}${name}_wheel_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="1.5707963267948966 0 0"/>
+        <geometry><cylinder radius="0.076" length="0.072"/></geometry>
+        <material name="tr_wheel_rubber"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="1.5707963267948966 0 0"/>
+        <geometry><cylinder radius="0.076" length="0.072"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+
+  <xacro:macro name="tr27_mecanum_wheels" params="prefix parent">
+    <xacro:tr27_mecanum_wheel prefix="${prefix}" name="front_left"  parent="${parent}" xyz_m="0.175 0.300 0.076"/>
+    <xacro:tr27_mecanum_wheel prefix="${prefix}" name="front_right" parent="${parent}" xyz_m="0.175 -0.300 0.076"/>
+    <xacro:tr27_mecanum_wheel prefix="${prefix}" name="rear_left"   parent="${parent}" xyz_m="-0.179 0.300 0.076"/>
+    <xacro:tr27_mecanum_wheel prefix="${prefix}" name="rear_right"  parent="${parent}" xyz_m="-0.179 -0.300 0.076"/>
+  </xacro:macro>
+</robot>

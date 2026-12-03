@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="tr27_chassis" params="prefix">
+    <link name="${prefix}base_link"/>
+
+    <joint name="${prefix}base_to_chassis" type="fixed">
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}chassis_link"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </joint>
+
+    <!-- U-shaped chassis: left/right 54x48x3 mm side rails (517 mm) + rear deck (500x196x4 mm) -->
+    <link name="${prefix}chassis_link">
+      <!-- Left side rail -->
+      <visual>
+        <origin xyz="0.0 0.250 0.125" rpy="0 0 0"/>
+        <geometry><box size="0.517 0.048 0.054"/></geometry>
+        <material name="tr_alu_grey"/>
+      </visual>
+      <collision>
+        <origin xyz="0.0 0.250 0.125" rpy="0 0 0"/>
+        <geometry><box size="0.517 0.048 0.054"/></geometry>
+      </collision>
+
+      <!-- Right side rail -->
+      <visual>
+        <origin xyz="0.0 -0.250 0.125" rpy="0 0 0"/>
+        <geometry><box size="0.517 0.048 0.054"/></geometry>
+        <material name="tr_alu_grey"/>
+      </visual>
+      <collision>
+        <origin xyz="0.0 -0.250 0.125" rpy="0 0 0"/>
+        <geometry><box size="0.517 0.048 0.054"/></geometry>
+      </collision>
+
+      <!-- Rear deck (Fusion +Y=+167 mm -> REP-103 X=-0.167 m) -->
+      <visual>
+        <origin xyz="-0.167 0.0 0.125" rpy="0 0 0"/>
+        <geometry><box size="0.196 0.500 0.004"/></geometry>
+        <material name="tr_dark_steel"/>
+      </visual>
+      <collision>
+        <origin xyz="-0.167 0.0 0.125" rpy="0 0 0"/>
+        <geometry><box size="0.196 0.500 0.004"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

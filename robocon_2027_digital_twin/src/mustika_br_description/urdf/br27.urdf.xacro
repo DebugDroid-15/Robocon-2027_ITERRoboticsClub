@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="mustika_br27">
+  <!--
+    MUSTIKA BR-27 Visual & Kinematic Digital Twin (Checkpoint 4)
+    Coordinate Convention: ROS REP-103 (X forward, Y left, Z up).
+    Status: Visual-only / Kinematic Demonstration. Physical inertials, belt/jaw ratios & actuators UNRESOLVED.
+  -->
+  <xacro:arg name="prefix" default="br_"/>
+  <xacro:arg name="pkg_dir" default="$(find mustika_br_description)"/>
+  <xacro:arg name="wheel_axis_mode" default="shaft_bore_candidate"/>
+
+  <material name="br_alu_silver">
+    <color rgba="0.72 0.75 0.78 1.0"/>
+  </material>
+  <material name="br_dark_frame">
+    <color rgba="0.20 0.23 0.27 1.0"/>
+  </material>
+  <material name="br_wheel_black">
+    <color rgba="0.12 0.12 0.14 1.0"/>
+  </material>
+  <material name="br_climb_teal">
+    <color rgba="0.12 0.62 0.65 1.0"/>
+  </material>
+  <material name="br_jaw_gold">
+    <color rgba="0.85 0.65 0.15 1.0"/>
+  </material>
+
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_chassis.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_omni_wheels.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_elevator.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_wrist.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_jaws.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_front_climber.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_rear_support.xacro"/>
+  <xacro:include filename="$(arg pkg_dir)/urdf/br27_sensors.xacro"/>
+
+  <xacro:br27_chassis prefix="$(arg prefix)"/>
+  <xacro:br27_omni_wheels prefix="$(arg prefix)" parent="$(arg prefix)chassis_link" wheel_axis_mode="$(arg wheel_axis_mode)"/>
+  <xacro:br27_elevator prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+  <xacro:br27_wrist prefix="$(arg prefix)" parent="$(arg prefix)carriage_link"/>
+  <xacro:br27_jaws prefix="$(arg prefix)" parent="$(arg prefix)wrist_link"/>
+  <xacro:br27_front_climber prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+  <xacro:br27_rear_support prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+  <xacro:br27_sensors prefix="$(arg prefix)" parent="$(arg prefix)chassis_link"/>
+</robot>

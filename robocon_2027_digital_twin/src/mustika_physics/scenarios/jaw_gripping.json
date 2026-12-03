@@ -1,0 +1,6 @@
+{
+  "bench_id": "bench_5_jaw_contact",
+  "robot_id": "br",
+  "fidelity_tier": "TIER_1_SYNTHETIC_FIXTURE",
+  "known_limitations": ["16mm cylinder-to-jaw linkage ratio unresolved (U04); synthetic prismatic jaw fixture."]
+}

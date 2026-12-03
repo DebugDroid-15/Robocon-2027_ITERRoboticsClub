@@ -1,0 +1,56 @@
+# TR-27 Joint Configuration (SI units: m, rad)
+joints:
+  tr_mast_joint:
+    native_id: "A"
+    type: "prismatic"
+    axis_rep103: [0, 0, 1]
+    lower_m: 0.0
+    upper_m: 0.415
+    source: "IMPL_BRIEF Section B"
+    status: "CAD_DERIVED"
+
+  tr_carriage_joint:
+    native_id: "B"
+    type: "prismatic"
+    axis_rep103: [0, 0, 1]
+    lower_m: -0.352
+    upper_m: 0.040
+    source: "IMPL_BRIEF Section B"
+    status: "CAD_DERIVED"
+
+  tr_boom_joint:
+    native_id: "C"
+    type: "prismatic"
+    # Native C: -200 to 0 mm along +Y_c -> -0.200 to 0 m along -X_r (equivalently 0 to +0.200 m along +X_r forward)
+    axis_rep103: [-1, 0, 0]
+    lower_m: -0.200
+    upper_m: 0.0
+    source: "IMPL_BRIEF Section B"
+    status: "CAD_DERIVED"
+
+  tr_wrist_joint:
+    native_id: "D"
+    type: "revolute"
+    axis_rep103: [-1, 0, 0]
+    lower_rad: 0.0
+    upper_rad: 3.141592653589793
+    source: "IMPL_BRIEF Section B"
+    status: "CAD_DERIVED"
+
+  tr_vacuum_deploy_joint:
+    native_id: "E"
+    type: "prismatic"
+    axis_rep103: [0, 0, 1]
+    lower_m: -0.044
+    upper_m: 0.0
+    source: "IMPL_BRIEF Section B"
+    status: "CAD_DERIVED"
+
+  tr_ball_quill_joint:
+    native_id: "QUILL"
+    type: "prismatic"
+    axis_rep103: [0, 0, -1]
+    lower_m: 0.0
+    upper_m: 0.080
+    source: "Checkpoint 3 PROVISIONAL_PROXY"
+    status: "UNRESOLVED"

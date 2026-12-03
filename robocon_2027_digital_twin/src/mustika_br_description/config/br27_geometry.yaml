@@ -1,0 +1,35 @@
+# BR-27 Geometry Configuration (SI units, REP-103: X forward, Y left, Z up)
+# Fusion front is -Y_c -> +X_r; Fusion +X_c -> +Y_r; Fusion +Z_c -> +Z_r.
+robot_id: "br"
+stowed_aabb_m:
+  length: 0.690
+  width: 0.636
+  height: 0.678
+
+chassis_plate_m:
+  length: 0.546
+  width: 0.510
+  thickness: 0.007
+
+wheel_geometry:
+  type: "Swedish 90-degree omni"
+  diameter_m: 0.0762
+  radius_m: 0.0381
+  width_m: 0.038
+  layout_radius_m: 0.280
+  # CAD centers (+/-198, +/-198, 38.1) mm -> REP-103 (+/-0.198, +/-0.198, 0.0381) m
+  centers_rep103_m:
+    front_left:  [ 0.198,  0.198, 0.0381]
+    front_right: [ 0.198, -0.198, 0.0381]
+    rear_left:   [-0.198,  0.198, 0.0381]
+    rear_right:  [-0.198, -0.198, 0.0381]
+  wheel_axis_discrepancy:
+    status: "CONFLICTING_EVIDENCE"
+    cad_joint_axis: [0, 0, 1]
+    # Fusion bores: FR (0.70711, -0.70711, 0), FL (-0.70711, -0.70711, 0), RL (-0.70711, 0.70711, 0), RR (0.70711, 0.70711, 0)
+    # Converted to REP-103 via (-y_c, x_c, z_c):
+    shaft_bore_rep103:
+      front_left:  [ 0.70710678, -0.70710678, 0.0]
+      front_right: [ 0.70710678,  0.70710678, 0.0]
+      rear_left:   [-0.70710678, -0.70710678, 0.0]
+      rear_right:  [-0.70710678,  0.70710678, 0.0]

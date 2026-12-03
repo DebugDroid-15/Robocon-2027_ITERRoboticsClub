@@ -1,0 +1,48 @@
+{
+  "invalid_unknown_unit": {
+    "parameter_id": "BAD_UNIT",
+    "parameter_name": "Bad Unit",
+    "description": "Invalid unit should be rejected.",
+    "value": 10.0,
+    "unit": "inches",
+    "source": "test",
+    "source_revision": "1",
+    "confidence": "PROVISIONAL",
+    "validation_status": "provisional",
+    "timestamp": "2026-11-28T16:00:00+05:30",
+    "robot_association": "br",
+    "parameter_category": "geometry"
+  },
+  "invalid_unknown_robot": {
+    "parameter_id": "BAD_ROBOT",
+    "parameter_name": "Bad Robot",
+    "description": "Unknown robot id should be rejected.",
+    "value": 1.0,
+    "unit": "m",
+    "source": "test",
+    "source_revision": "1",
+    "confidence": "PROVISIONAL",
+    "validation_status": "provisional",
+    "timestamp": "2026-11-28T16:00:00+05:30",
+    "robot_association": "generic_bot",
+    "parameter_category": "geometry"
+  },
+  "invalid_missing_required": {
+    "parameter_id": "MISSING_FIELDS",
+    "parameter_name": "Missing"
+  },
+  "invalid_evidence_state": {
+    "parameter_id": "BAD_EVIDENCE",
+    "parameter_name": "Bad Evidence",
+    "description": "Unknown evidence status.",
+    "value": 1.0,
+    "unit": "m",
+    "source": "test",
+    "source_revision": "1",
+    "confidence": "GUESSED",
+    "validation_status": "provisional",
+    "timestamp": "2026-11-28T16:00:00+05:30",
+    "robot_association": "tr",
+    "parameter_category": "geometry"
+  }
+}

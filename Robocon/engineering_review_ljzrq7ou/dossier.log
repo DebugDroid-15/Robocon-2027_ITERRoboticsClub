@@ -1,0 +1,4973 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2026.3.7)  28 NOV 2026 14:44
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./dossier.tex
+(dossier.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo
+File: size10.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count187
+\c@section=\count188
+\c@subsection=\count189
+\c@subsubsection=\count190
+\c@paragraph=\count191
+\c@subparagraph=\count192
+\c@figure=\count193
+\c@table=\count194
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count195
+\Gm@cntv=\count196
+\c@Gm@tempcnt=\count197
+\Gm@bindingoffset=\dimen141
+\Gm@wd@mp=\dimen142
+\Gm@odd@mp=\dimen143
+\Gm@even@mp=\dimen144
+\Gm@layoutwidth=\dimen145
+\Gm@layoutheight=\dimen146
+\Gm@layouthoffset=\dimen147
+\Gm@layoutvoffset=\dimen148
+\Gm@dimlist=\toks18
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen151
+\lightrulewidth=\dimen152
+\cmidrulewidth=\dimen153
+\belowrulesep=\dimen154
+\belowbottomsep=\dimen155
+\aboverulesep=\dimen156
+\abovetopsep=\dimen157
+\cmidrulesep=\dimen158
+\cmidrulekern=\dimen159
+\defaultaddspace=\dimen160
+\@cmidla=\count198
+\@cmidlb=\count199
+\@aboverulesep=\dimen161
+\@belowrulesep=\dimen162
+\@thisruleclass=\count266
+\@lastruleclass=\count267
+\@thisrulewidth=\dimen163
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2023-11-01 v4.19 Multi-page Table package (DPC)
+\LTleft=\skip50
+\LTright=\skip51
+\LTpre=\skip52
+\LTpost=\skip53
+\LTchunksize=\count268
+\LTcapwidth=\dimen164
+\LT@head=\box51
+\LT@firsthead=\box52
+\LT@foot=\box53
+\LT@lastfoot=\box54
+\LT@gbox=\box55
+\LT@cols=\count269
+\LT@rows=\count270
+\c@LT@tables=\count271
+\c@LT@chunks=\count272
+\LT@p@ftn=\toks19
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen165
+\ar@mcellbox=\box56
+\extrarowheight=\dimen166
+\NC@list=\toks20
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box57
+)
+\TX@col@width=\dimen167
+\TX@old@table=\dimen168
+\TX@old@col=\dimen169
+\TX@target=\dimen170
+\TX@delta=\dimen171
+\TX@cols=\count273
+\TX@ftn=\toks21
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2023/05/13 v2.17o AMS math features
+\@mathmargin=\skip56
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks22
+\ex@=\dimen172
+))
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen173
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count274
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count275
+\leftroot@=\count276
+LaTeX Info: Redefining \overline on input line 399.
+LaTeX Info: Redefining \colon on input line 410.
+\classnum@=\count277
+\DOTSCASE@=\count278
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box58
+\strutbox@=\box59
+LaTeX Info: Redefining \big on input line 722.
+LaTeX Info: Redefining \Big on input line 723.
+LaTeX Info: Redefining \bigg on input line 724.
+LaTeX Info: Redefining \Bigg on input line 725.
+\big@size=\dimen174
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count279
+LaTeX Info: Redefining \bmod on input line 905.
+LaTeX Info: Redefining \pmod on input line 910.
+LaTeX Info: Redefining \smash on input line 940.
+LaTeX Info: Redefining \relbar on input line 970.
+LaTeX Info: Redefining \Relbar on input line 971.
+\c@MaxMatrixCols=\count280
+\dotsspace@=\muskip16
+\c@parentequation=\count281
+\dspbrk@lvl=\count282
+\tag@help=\toks23
+\row@=\count283
+\column@=\count284
+\maxfields@=\count285
+\andhelp@=\toks24
+\eqnshift@=\dimen175
+\alignsep@=\dimen176
+\tagshift@=\dimen177
+\tagwidth@=\dimen178
+\totwidth@=\dimen179
+\lineht@=\dimen180
+\@envbody=\toks25
+\multlinegap=\skip57
+\multlinetaggap=\skip58
+\mathdisplay@stack=\toks26
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip59
+\f@nch@offset@elh=\skip60
+\f@nch@offset@erh=\skip61
+\f@nch@offset@olh=\skip62
+\f@nch@offset@orh=\skip63
+\f@nch@offset@elf=\skip64
+\f@nch@offset@erf=\skip65
+\f@nch@offset@olf=\skip66
+\f@nch@offset@orf=\skip67
+\f@nch@height=\skip68
+\f@nch@footalignment=\skip69
+\f@nch@widthL=\skip70
+\f@nch@widthC=\skip71
+\f@nch@widthR=\skip72
+\@temptokenb=\toks27
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2023-11-26 v7.01g Hypertext links for LaTeX
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekey
+s.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.st
+y
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/letltxmacro\letltxmacro.st
+y
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+) (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitles
+tring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count286
+) (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count287
+)
+\@linkdim=\dimen181
+\Hy@linkcounter=\count288
+\Hy@pagecounter=\count289
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2023-11-26 v7.01g Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count290
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2023-11-26 v7.01g Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4181.
+Package hyperref Info: Link nesting OFF on input line 4186.
+Package hyperref Info: Hyper index ON on input line 4189.
+Package hyperref Info: Plain pages OFF on input line 4196.
+Package hyperref Info: Backreferencing OFF on input line 4201.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4448.
+\c@Hy@tempcnt=\count291
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4786.
+\XeTeXLinkMargin=\dimen182
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.st
+y
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count292
+\Field@Width=\dimen183
+\Fld@charsize=\dimen184
+Package hyperref Info: Hyper figures OFF on input line 6065.
+Package hyperref Info: Link nesting OFF on input line 6070.
+Package hyperref Info: Hyper index ON on input line 6073.
+Package hyperref Info: backreferencing OFF on input line 6080.
+Package hyperref Info: Link coloring OFF on input line 6085.
+Package hyperref Info: Link coloring with OCG OFF on input line 6090.
+Package hyperref Info: PDF/A mode OFF on input line 6095.
+ (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count293
+\c@Item=\count294
+\c@Hfootnote=\count295
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2023-11-26 v7.01g Hyperref driver for pdfTeX
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count296
+\c@bookmark@seq@number=\count297
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilech
+eck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecoun
+ter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip73
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 7.
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex
+.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count298
+\l__pdf_internal_box=\box60
+) (dossier.aux)
+\openout1 = `dossier.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(45.5244pt, 506.45908pt, 45.5244pt)
+* v-part:(T,H,B)=(56.9055pt, 734.08112pt, 54.06023pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=506.45908pt
+* \textheight=734.08112pt
+* \oddsidemargin=-26.74559pt
+* \evensidemargin=-26.74559pt
+* \topmargin=-54.36449pt
+* \headheight=14.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=57.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count299
+\scratchdimen=\dimen185
+\scratchbox=\box61
+\nofMPsegments=\count300
+\nofMParguments=\count301
+\everyMPshowfont=\toks28
+\MPscratchCnt=\count302
+\MPscratchDim=\dimen186
+\MPnumerator=\count303
+\makeMPintoPDFobject=\count304
+\everyMPtoPDFconversion=\toks29
+)
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base
+.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package hyperref Info: Link coloring ON on input line 16.
+ (dossier.out) (dossier.out)
+\@outlinefile=\write3
+\openout3 = `dossier.out'.
+
+LaTeX Font Info:    Trying to load font information for T1+cmss on input line 1
+7.
+
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\t1cmss.fd
+File: t1cmss.fd 2023/04/13 v2.5m Standard LaTeX font definitions
+)
+
+LaTeX Font Warning: Font shape `T1/cmss/m/n' in size <34> not available
+(Font)              size <35.83> substituted on input line 21.
+
+
+LaTeX Font Warning: Font shape `T1/cmss/bx/n' in size <34> not available
+(Font)              size <35.83> substituted on input line 21.
+
+<BR_iso_crop.jpg, id=87, 674.52pt x 720.6925pt>
+File: BR_iso_crop.jpg Graphic file (type jpg)
+<use BR_iso_crop.jpg>
+Package pdftex.def Info: BR_iso_crop.jpg  used on input line 24.
+(pdftex.def)             Requested size: 186.40443pt x 199.16428pt.
+<TR_iso_crop.jpg, id=88, 692.5875pt x 706.64pt>
+File: TR_iso_crop.jpg Graphic file (type jpg)
+<use TR_iso_crop.jpg>
+Package pdftex.def Info: TR_iso_crop.jpg  used on input line 25.
+(pdftex.def)             Requested size: 195.2019pt x 199.16252pt.
+LaTeX Font Info:    Trying to load font information for TS1+cmss on input line 
+28.
+(C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\ts1cmss.fd
+File: ts1cmss.fd 2023/04/13 v2.5m Standard LaTeX font definitions
+) [1
+
+{C:/Users/HP/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./BR_iso_crop.j
+pg> <./TR_iso_crop.jpg>]
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.39 \clearpage
+                [1] (dossier.toc)
+\tf@toc=\write4
+\openout4 = `dossier.toc'.
+
+ [2
+
+] (dossier.lof [3
+
+] [4] [5] [6] [7] [8]
+[9] [10] [11] [12])
+\tf@lof=\write5
+\openout5 = `dossier.lof'.
+
+ [13] (dossier.lot)
+\tf@lot=\write6
+\openout6 = `dossier.lot'.
+
+ [14
+
+] [15
+
+]
+<BR_front_crop.jpg, id=1188, 624.3325pt x 662.475pt>
+File: BR_front_crop.jpg Graphic file (type jpg)
+<use BR_front_crop.jpg>
+Package pdftex.def Info: BR_front_crop.jpg  used on input line 68.
+(pdftex.def)             Requested size: 80.44205pt x 85.35652pt.
+<BR_rear_crop.jpg, id=1189, 624.3325pt x 662.475pt>
+File: BR_rear_crop.jpg Graphic file (type jpg)
+<use BR_rear_crop.jpg>
+Package pdftex.def Info: BR_rear_crop.jpg  used on input line 69.
+(pdftex.def)             Requested size: 80.44205pt x 85.35652pt.
+<BR_left_crop.jpg, id=1190, 674.52pt x 662.475pt>
+File: BR_left_crop.jpg Graphic file (type jpg)
+<use BR_left_crop.jpg>
+Package pdftex.def Info: BR_left_crop.jpg  used on input line 70.
+(pdftex.def)             Requested size: 86.90846pt x 85.35652pt.
+<BR_right_crop.jpg, id=1191, 674.52pt x 662.475pt>
+File: BR_right_crop.jpg Graphic file (type jpg)
+<use BR_right_crop.jpg>
+Package pdftex.def Info: BR_right_crop.jpg  used on input line 72.
+(pdftex.def)             Requested size: 86.90846pt x 85.35652pt.
+<BR_top_crop.jpg, id=1192, 624.3325pt x 674.52pt>
+File: BR_top_crop.jpg Graphic file (type jpg)
+<use BR_top_crop.jpg>
+Package pdftex.def Info: BR_top_crop.jpg  used on input line 73.
+(pdftex.def)             Requested size: 79.00354pt x 85.35431pt.
+<BR_bottom_crop.jpg, id=1193, 624.3325pt x 674.52pt>
+File: BR_bottom_crop.jpg Graphic file (type jpg)
+<use BR_bottom_crop.jpg>
+Package pdftex.def Info: BR_bottom_crop.jpg  used on input line 74.
+(pdftex.def)             Requested size: 79.00354pt x 85.35431pt.
+<BR_explode_crop.jpg, id=1194, 835.12pt x 779.91376pt>
+File: BR_explode_crop.jpg Graphic file (type jpg)
+<use BR_explode_crop.jpg>
+Package pdftex.def Info: BR_explode_crop.jpg  used on input line 76.
+(pdftex.def)             Requested size: 258.96097pt x 241.84216pt.
+<TR_front_crop.jpg, id=1195, 658.46pt x 655.44875pt>
+File: TR_front_crop.jpg Graphic file (type jpg)
+<use TR_front_crop.jpg>
+Package pdftex.def Info: TR_front_crop.jpg  used on input line 78.
+(pdftex.def)             Requested size: 85.74347pt x 85.35133pt.
+<TR_rear_crop.jpg, id=1196, 658.46pt x 655.44875pt>
+File: TR_rear_crop.jpg Graphic file (type jpg)
+<use TR_rear_crop.jpg>
+Package pdftex.def Info: TR_rear_crop.jpg  used on input line 79.
+(pdftex.def)             Requested size: 85.74347pt x 85.35133pt.
+<TR_left_crop.jpg, id=1197, 670.505pt x 655.44875pt>
+File: TR_left_crop.jpg Graphic file (type jpg)
+<use TR_left_crop.jpg>
+Package pdftex.def Info: TR_left_crop.jpg  used on input line 80.
+(pdftex.def)             Requested size: 87.31194pt x 85.35133pt.
+<TR_right_crop.jpg, id=1198, 670.505pt x 655.44875pt>
+File: TR_right_crop.jpg Graphic file (type jpg)
+<use TR_right_crop.jpg>
+Package pdftex.def Info: TR_right_crop.jpg  used on input line 82.
+(pdftex.def)             Requested size: 87.31194pt x 85.35133pt.
+<TR_top_crop.jpg, id=1199, 658.46pt x 670.505pt>
+File: TR_top_crop.jpg Graphic file (type jpg)
+<use TR_top_crop.jpg>
+Package pdftex.def Info: TR_top_crop.jpg  used on input line 83.
+(pdftex.def)             Requested size: 83.82443pt x 85.3578pt.
+<TR_bottom_crop.jpg, id=1200, 658.46pt x 670.505pt>
+File: TR_bottom_crop.jpg Graphic file (type jpg)
+<use TR_bottom_crop.jpg>
+Package pdftex.def Info: TR_bottom_crop.jpg  used on input line 84.
+(pdftex.def)             Requested size: 83.82443pt x 85.3578pt.
+<TR_explode_crop.jpg, id=1201, 868.24374pt x 793.96625pt>
+File: TR_explode_crop.jpg Graphic file (type jpg)
+<use TR_explode_crop.jpg>
+Package pdftex.def Info: TR_explode_crop.jpg  used on input line 86.
+(pdftex.def)             Requested size: 264.47612pt x 241.85042pt.
+ [16 <./BR_front_crop.jpg> <./BR_rear_crop.jpg> <./BR_left_crop.jpg> <./BR_righ
+t_crop.jpg> <./BR_top_crop.jpg> <./BR_bottom_crop.jpg> <./BR_explode_crop.jpg>]
+ [17 <./TR_front_crop.jpg> <./TR_rear_crop.jpg> <./TR_left_crop.jpg> <./TR_righ
+t_crop.jpg> <./TR_top_crop.jpg> <./TR_bottom_crop.jpg> <./TR_explode_crop.jpg>]
+ [18
+
+] [19] [20]
+Underfull \hbox (badness 1509) in paragraph at lines 154--155
+[]|\T1/cmr/m/n/9 Principal mo-ments in kg m2; CAD
+ []
+
+<mass_plot.png, id=1238, 527.571pt x 227.6505pt>
+File: mass_plot.png Graphic file (type png)
+<use mass_plot.png>
+Package pdftex.def Info: mass_plot.png  used on input line 160.
+(pdftex.def)             Requested size: 476.07275pt x 205.42891pt.
+[21
+
+ <./mass_plot.png>]
+Underfull \hbox (badness 1466) in paragraph at lines 212--213
+[]|\T1/cmr/m/n/9 Resolve plate con-tact and welds;
+ []
+
+
+Underfull \hbox (badness 4954) in paragraph at lines 213--213
+[]|\T1/cmr/m/n/9 One-sided axle load / shoul-der
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 213--214
+[]|\T1/cmr/m/n/9 Select cer-ti-fied axle and bear-ing;
+ []
+
+
+Underfull \hbox (badness 1953) in paragraph at lines 216--216
+[]|\T1/cmr/m/n/9 Independent lift and climb com-
+ []
+
+[22]
+Underfull \hbox (badness 6032) in paragraph at lines 230--230
+[]|\T1/cmr/m/n/9 Pattern fail-ures and same-name
+ []
+
+
+Underfull \hbox (badness 1881) in paragraph at lines 230--231
+[]|\T1/cmr/m/n/9 Repair ref-er-ence topol-ogy; gauge
+ []
+
+
+Underfull \hbox (badness 2443) in paragraph at lines 237--237
+\T1/cmr/m/n/9 trac-tion; Mis-sion in-ter-rup-tion or
+ []
+
+
+Underfull \hbox (badness 3713) in paragraph at lines 237--238
+[]|\T1/cmr/m/n/9 Measure wheel loads and grade
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 238--238
+[]|\T1/cmr/m/n/9 Reduced vac-uum re-
+ []
+
+
+Underfull \hbox (badness 5302) in paragraph at lines 253--253
+[]|\T1/cmr/m/n/9 Eliminates the sam-pled
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 254--254
+\T1/cmr/m/n/9 ideal separating-load
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 254--255
+[]|\T1/cmr/m/n/9 Increases foot-print;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 254--255
+\T1/cmr/m/n/9 check ven-dor drive
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 255--255
+[]|\T1/cmr/m/n/9 Compare al-ter-nate
+ []
+
+
+Underfull \hbox (badness 6758) in paragraph at lines 255--255
+\T1/cmr/m/n/9 stress to (12/14)^3 =
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 255--256
+[]|\T1/cmr/m/n/9 Requires re-vised
+ []
+
+
+Underfull \hbox (badness 3078) in paragraph at lines 255--256
+\T1/cmr/m/n/9 ing and fa-tigue/seat
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 256--256
+[]|\T1/cmr/m/n/9 Pneumatic in-ter-face
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 256--257
+[]|\T1/cmr/m/n/9 Mass/weight bud-get,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\T1/cmr/m/n/9 Owner-transform fail-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\T1/cmr/m/n/9 More re-li-able as-sem-
+ []
+
+
+Underfull \hbox (badness 2644) in paragraph at lines 257--258
+[]|\T1/cmr/m/n/9 Recheck mo-tor, hub
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 258--258
+[]|\T1/cmr/m/n/9 Long constant-width
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 258--258
+[]|\T1/cmr/m/n/9 Replaceable pre-ci-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 258--258
+\T1/cmr/m/n/9 shoe; se-lec-tive sec-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 258--258
+[]|\T1/cmr/m/n/9 Addresses com-pli-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 258--258
+\T1/cmr/m/n/9 ance/jamming with-out
+ []
+
+
+Underfull \hbox (badness 5274) in paragraph at lines 258--259
+[]|\T1/cmr/m/n/9 Check preload, dirt
+ []
+
+
+Underfull \hbox (badness 4899) in paragraph at lines 259--259
+\T1/cmr/m/n/9 chi-tec-ture and matched
+ []
+
+
+Underfull \hbox (badness 2698) in paragraph at lines 259--259
+[]|\T1/cmr/m/n/9 Better re-ten-tion ob-serv-
+ []
+
+
+Underfull \hbox (badness 2119) in paragraph at lines 259--259
+\T1/cmr/m/n/9 abil-ity; pro-tects against
+ []
+
+
+Underfull \hbox (badness 2495) in paragraph at lines 260--260
+[]|\T1/cmr/m/n/9 Select prod-ucts by real
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 260--260
+\T1/cmr/m/n/9 load/availability; weigh
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 260--260
+\T1/cmr/m/n/9 al-lows product-specific
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 260--261
+[]|\T1/cmr/m/n/9 Lower mod-u-lus for
+ []
+
+
+Underfull \hbox (badness 1983) in paragraph at lines 260--261
+\T1/cmr/m/n/9 in-sol-u-ble sub-sti-tu-tion
+ []
+
+[23]
+Underfull \hbox (badness 8075) in paragraph at lines 283--283
+[]|\T1/cmr/m/n/9 Force sen-sor, rep-re-sen-ta-tive
+ []
+
+
+Underfull \hbox (badness 2653) in paragraph at lines 284--284
+[]|\T1/cmr/m/n/9 TR cup slows or loses
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 286--286
+[]|\T1/cmr/m/n/9 Log mo-tor cur-
+ []
+
+
+Underfull \hbox (badness 7925) in paragraph at lines 286--286
+\T1/cmr/m/n/9 rent/temperature and check
+ []
+
+[24] [25]
+LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 3
+13.
+ (C:\Users\HP\AppData\Local\Programs\MiKTeX\tex/latex/base\t1cmtt.fd
+File: t1cmtt.fd 2023/04/13 v2.5m Standard LaTeX font definitions
+)
+[26]
+<load_diagrams.png, id=1291, 520.344pt x 200.75pt>
+File: load_diagrams.png Graphic file (type png)
+<use load_diagrams.png>
+Package pdftex.def Info: load_diagrams.png  used on input line 325.
+(pdftex.def)             Requested size: 476.07275pt x 183.67831pt.
+ [27
+
+ <./load_diagrams.png>] [28]
+Underfull \hbox (badness 10000) in paragraph at lines 375--375
+[]|\T1/cmr/bx/n/9 Density
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 375--375
+[]|\T1/cmr/bx/n/9 Yield
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 375--375
+[]|\T1/cmr/bx/n/9 UTS
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 375--375
+[]|\T1/cmr/bx/n/9 CTE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 378--378
+[]|\T1/cmr/bx/n/9 Density
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 378--378
+[]|\T1/cmr/bx/n/9 Yield
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 378--378
+[]|\T1/cmr/bx/n/9 UTS
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 378--378
+[]|\T1/cmr/bx/n/9 CTE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 380--380
+[]|\T1/cmr/m/n/9 Aluminum 6061 /
+ []
+
+[29
+
+]
+Underfull \hbox (badness 2564) in paragraph at lines 431--431
+[]|\T1/cmr/m/n/9 P01 | Pneu-matic chas-sis climb | side-
+ []
+
+
+Underfull \hbox (badness 2564) in paragraph at lines 431--431
+[]|\T1/cmr/m/n/9 P01 | Pneu-matic chas-sis climb | side-
+ []
+
+[30
+
+] [31] [32]
+Underfull \hbox (badness 10000) in paragraph at lines 593--593
+[]|\T1/cmr/m/n/9 BR land-ing shaft BR-
+ []
+
+
+Underfull \hbox (badness 2726) in paragraph at lines 594--594
+[]|\T1/cmr/m/n/9 BR land-ing bear-ings BR-
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 598--598
+[]|\T1/cmr/m/n/9 8 nom-i-nal M5 x 50 shanks, sep-a-rate
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 600--601
+[]|\T1/cmr/m/n/9 Proposed M6 clear-ance only; bolt thread
+ []
+
+
+Underfull \hbox (badness 1454) in paragraph at lines 600--601
+\T1/cmr/m/n/9 length, prop-erty class, seat and ap-proved
+ []
+
+
+Underfull \hbox (badness 5771) in paragraph at lines 601--602
+[]|\T1/cmr/m/n/9 Individual pitch/teeth, full mod-ule/flank,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 602--602
+[]|\T1/cmr/m/n/9 Commercial elec-tron-
+ []
+
+[33] [34]
+Underfull \hbox (badness 10000) in paragraph at lines 613--613
+[]|\T1/cmr/bx/n/9 Material
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 616--616
+[]|\T1/cmr/bx/n/9 Material
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 618--618
+[]|\T1/cmr/m/n/9 Aluminum
+ []
+
+
+Underfull \hbox (badness 1616) in paragraph at lines 631--631
+[]|\T1/cmr/m/n/9 Purpose-built reser-voir reser-va-tion |
+ []
+
+
+Underfull \hbox (badness 2065) in paragraph at lines 666--666
+[]|\T1/cmr/m/n/9 Starboard in-board di-ag-o-nal plate |
+ []
+
+
+Underfull \hbox (badness 1472) in paragraph at lines 695--695
+[]|\T1/cmr/m/n/9 Port Bot-tom stop screw | nom-i-nal
+ []
+
+
+Underfull \hbox (badness 3219) in paragraph at lines 840--840
+[]|\T1/cmr/m/n/9 Head cross-mem-ber | rail re-ten-tion
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 846--846
+[]|\T1/cmr/m/n/9 Carriage back-plate with light-en-ing
+ []
+
+[35
+
+] [36] [37] [38] [39] [40] [41] [42]
+Underfull \hbox (badness 10000) in paragraph at lines 963--963
+[]|\T1/cmr/bx/n/9 Material
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 966--966
+[]|\T1/cmr/bx/n/9 Material
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1049--1049
+[]|\T1/cmr/m/n/9 Lightweight man-i-fold pro-tec-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+[]|\T1/cmr/m/n/9 Lightweight man-i-fold pro-tec-tion
+ []
+
+[43] [44] [45] [46] [47
+
+]
+<BR-001.jpg, id=2325, 1154.3125pt x 742.775pt>
+File: BR-001.jpg Graphic file (type jpg)
+<use BR-001.jpg>
+Package pdftex.def Info: BR-001.jpg  used on input line 1107.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [48
+
+ <./BR-001.jpg>]
+<BR-002.jpg, id=2333, 1154.3125pt x 742.775pt>
+File: BR-002.jpg Graphic file (type jpg)
+<use BR-002.jpg>
+Package pdftex.def Info: BR-002.jpg  used on input line 1129.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [49
+
+ <./BR-002.jpg>]
+<BR-003.jpg, id=2338, 1154.3125pt x 742.775pt>
+File: BR-003.jpg Graphic file (type jpg)
+<use BR-003.jpg>
+Package pdftex.def Info: BR-003.jpg  used on input line 1150.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [50
+
+ <./BR-003.jpg>]
+<BR-004.jpg, id=2343, 1154.3125pt x 742.775pt>
+File: BR-004.jpg Graphic file (type jpg)
+<use BR-004.jpg>
+Package pdftex.def Info: BR-004.jpg  used on input line 1171.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [51
+
+ <./BR-004.jpg>]
+<BR-005.jpg, id=2348, 1154.3125pt x 742.775pt>
+File: BR-005.jpg Graphic file (type jpg)
+<use BR-005.jpg>
+Package pdftex.def Info: BR-005.jpg  used on input line 1192.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [52
+
+ <./BR-005.jpg>]
+<BR-006.jpg, id=2353, 1154.3125pt x 742.775pt>
+File: BR-006.jpg Graphic file (type jpg)
+<use BR-006.jpg>
+Package pdftex.def Info: BR-006.jpg  used on input line 1213.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [53
+
+ <./BR-006.jpg>]
+<BR-007.jpg, id=2358, 1154.3125pt x 742.775pt>
+File: BR-007.jpg Graphic file (type jpg)
+<use BR-007.jpg>
+Package pdftex.def Info: BR-007.jpg  used on input line 1234.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [54
+
+ <./BR-007.jpg>]
+<BR-008.jpg, id=2364, 1154.3125pt x 742.775pt>
+File: BR-008.jpg Graphic file (type jpg)
+<use BR-008.jpg>
+Package pdftex.def Info: BR-008.jpg  used on input line 1255.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [55
+
+ <./BR-008.jpg>]
+<BR-009.jpg, id=2369, 1154.3125pt x 742.775pt>
+File: BR-009.jpg Graphic file (type jpg)
+<use BR-009.jpg>
+Package pdftex.def Info: BR-009.jpg  used on input line 1276.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [56
+
+ <./BR-009.jpg>]
+<BR-010.jpg, id=2374, 1154.3125pt x 742.775pt>
+File: BR-010.jpg Graphic file (type jpg)
+<use BR-010.jpg>
+Package pdftex.def Info: BR-010.jpg  used on input line 1297.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [57
+
+ <./BR-010.jpg>]
+<BR-011.jpg, id=2379, 1154.3125pt x 742.775pt>
+File: BR-011.jpg Graphic file (type jpg)
+<use BR-011.jpg>
+Package pdftex.def Info: BR-011.jpg  used on input line 1318.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [58
+
+ <./BR-011.jpg>]
+<BR-012.jpg, id=2384, 1154.3125pt x 742.775pt>
+File: BR-012.jpg Graphic file (type jpg)
+<use BR-012.jpg>
+Package pdftex.def Info: BR-012.jpg  used on input line 1339.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [59
+
+ <./BR-012.jpg>]
+<BR-013.jpg, id=2389, 1154.3125pt x 742.775pt>
+File: BR-013.jpg Graphic file (type jpg)
+<use BR-013.jpg>
+Package pdftex.def Info: BR-013.jpg  used on input line 1360.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [60
+
+ <./BR-013.jpg>]
+<BR-014.jpg, id=2395, 1154.3125pt x 742.775pt>
+File: BR-014.jpg Graphic file (type jpg)
+<use BR-014.jpg>
+Package pdftex.def Info: BR-014.jpg  used on input line 1381.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [61
+
+ <./BR-014.jpg>]
+<BR-015.jpg, id=2400, 1154.3125pt x 742.775pt>
+File: BR-015.jpg Graphic file (type jpg)
+<use BR-015.jpg>
+Package pdftex.def Info: BR-015.jpg  used on input line 1402.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [62
+
+ <./BR-015.jpg>]
+<BR-016.jpg, id=2405, 1154.3125pt x 742.775pt>
+File: BR-016.jpg Graphic file (type jpg)
+<use BR-016.jpg>
+Package pdftex.def Info: BR-016.jpg  used on input line 1423.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [63
+
+ <./BR-016.jpg>]
+<BR-017.jpg, id=2410, 1154.3125pt x 742.775pt>
+File: BR-017.jpg Graphic file (type jpg)
+<use BR-017.jpg>
+Package pdftex.def Info: BR-017.jpg  used on input line 1444.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [64
+
+ <./BR-017.jpg>]
+<BR-018.jpg, id=2415, 1154.3125pt x 742.775pt>
+File: BR-018.jpg Graphic file (type jpg)
+<use BR-018.jpg>
+Package pdftex.def Info: BR-018.jpg  used on input line 1465.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [65
+
+ <./BR-018.jpg>]
+<BR-019.jpg, id=2420, 1154.3125pt x 742.775pt>
+File: BR-019.jpg Graphic file (type jpg)
+<use BR-019.jpg>
+Package pdftex.def Info: BR-019.jpg  used on input line 1486.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [66
+
+ <./BR-019.jpg>]
+<BR-020.jpg, id=2426, 1154.3125pt x 742.775pt>
+File: BR-020.jpg Graphic file (type jpg)
+<use BR-020.jpg>
+Package pdftex.def Info: BR-020.jpg  used on input line 1507.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [67
+
+ <./BR-020.jpg>]
+<BR-021.jpg, id=2431, 1154.3125pt x 742.775pt>
+File: BR-021.jpg Graphic file (type jpg)
+<use BR-021.jpg>
+Package pdftex.def Info: BR-021.jpg  used on input line 1528.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [68
+
+ <./BR-021.jpg>]
+<BR-022.jpg, id=2436, 1154.3125pt x 742.775pt>
+File: BR-022.jpg Graphic file (type jpg)
+<use BR-022.jpg>
+Package pdftex.def Info: BR-022.jpg  used on input line 1549.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [69
+
+ <./BR-022.jpg>]
+<BR-023.jpg, id=2441, 1154.3125pt x 742.775pt>
+File: BR-023.jpg Graphic file (type jpg)
+<use BR-023.jpg>
+Package pdftex.def Info: BR-023.jpg  used on input line 1570.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [70
+
+ <./BR-023.jpg>]
+<BR-024.jpg, id=2446, 1154.3125pt x 742.775pt>
+File: BR-024.jpg Graphic file (type jpg)
+<use BR-024.jpg>
+Package pdftex.def Info: BR-024.jpg  used on input line 1591.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [71
+
+ <./BR-024.jpg>]
+<BR-025.jpg, id=2451, 1154.3125pt x 742.775pt>
+File: BR-025.jpg Graphic file (type jpg)
+<use BR-025.jpg>
+Package pdftex.def Info: BR-025.jpg  used on input line 1612.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [72
+
+ <./BR-025.jpg>]
+<BR-026.jpg, id=2457, 1154.3125pt x 742.775pt>
+File: BR-026.jpg Graphic file (type jpg)
+<use BR-026.jpg>
+Package pdftex.def Info: BR-026.jpg  used on input line 1633.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [73
+
+ <./BR-026.jpg>]
+<BR-027.jpg, id=2462, 1154.3125pt x 742.775pt>
+File: BR-027.jpg Graphic file (type jpg)
+<use BR-027.jpg>
+Package pdftex.def Info: BR-027.jpg  used on input line 1654.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [74
+
+ <./BR-027.jpg>]
+<BR-028.jpg, id=2467, 1154.3125pt x 742.775pt>
+File: BR-028.jpg Graphic file (type jpg)
+<use BR-028.jpg>
+Package pdftex.def Info: BR-028.jpg  used on input line 1675.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [75
+
+ <./BR-028.jpg>]
+<BR-029.jpg, id=2472, 1154.3125pt x 742.775pt>
+File: BR-029.jpg Graphic file (type jpg)
+<use BR-029.jpg>
+Package pdftex.def Info: BR-029.jpg  used on input line 1696.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [76
+
+ <./BR-029.jpg>]
+<BR-030.jpg, id=2477, 1154.3125pt x 742.775pt>
+File: BR-030.jpg Graphic file (type jpg)
+<use BR-030.jpg>
+Package pdftex.def Info: BR-030.jpg  used on input line 1717.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [77
+
+ <./BR-030.jpg>]
+<BR-031.jpg, id=2482, 1154.3125pt x 742.775pt>
+File: BR-031.jpg Graphic file (type jpg)
+<use BR-031.jpg>
+Package pdftex.def Info: BR-031.jpg  used on input line 1738.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[78
+
+ <./BR-031.jpg>]
+<BR-032.jpg, id=2488, 1154.3125pt x 742.775pt>
+File: BR-032.jpg Graphic file (type jpg)
+<use BR-032.jpg>
+Package pdftex.def Info: BR-032.jpg  used on input line 1759.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [79
+
+ <./BR-032.jpg>]
+<BR-033.jpg, id=2493, 1154.3125pt x 742.775pt>
+File: BR-033.jpg Graphic file (type jpg)
+<use BR-033.jpg>
+Package pdftex.def Info: BR-033.jpg  used on input line 1780.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [80
+
+ <./BR-033.jpg>]
+<BR-034.jpg, id=2498, 1154.3125pt x 742.775pt>
+File: BR-034.jpg Graphic file (type jpg)
+<use BR-034.jpg>
+Package pdftex.def Info: BR-034.jpg  used on input line 1801.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [81
+
+ <./BR-034.jpg>]
+<BR-035.jpg, id=2503, 1154.3125pt x 742.775pt>
+File: BR-035.jpg Graphic file (type jpg)
+<use BR-035.jpg>
+Package pdftex.def Info: BR-035.jpg  used on input line 1822.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+[82
+
+ <./BR-035.jpg>]
+<BR-036.jpg, id=2508, 1154.3125pt x 742.775pt>
+File: BR-036.jpg Graphic file (type jpg)
+<use BR-036.jpg>
+Package pdftex.def Info: BR-036.jpg  used on input line 1843.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [83
+
+ <./BR-036.jpg>]
+<BR-037.jpg, id=2513, 1154.3125pt x 742.775pt>
+File: BR-037.jpg Graphic file (type jpg)
+<use BR-037.jpg>
+Package pdftex.def Info: BR-037.jpg  used on input line 1864.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [84
+
+ <./BR-037.jpg>]
+<BR-038.jpg, id=2519, 1154.3125pt x 742.775pt>
+File: BR-038.jpg Graphic file (type jpg)
+<use BR-038.jpg>
+Package pdftex.def Info: BR-038.jpg  used on input line 1885.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [85
+
+ <./BR-038.jpg>]
+<BR-039.jpg, id=2524, 1154.3125pt x 742.775pt>
+File: BR-039.jpg Graphic file (type jpg)
+<use BR-039.jpg>
+Package pdftex.def Info: BR-039.jpg  used on input line 1906.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+[86
+
+ <./BR-039.jpg>]
+<BR-040.jpg, id=2529, 1154.3125pt x 742.775pt>
+File: BR-040.jpg Graphic file (type jpg)
+<use BR-040.jpg>
+Package pdftex.def Info: BR-040.jpg  used on input line 1927.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [87
+
+ <./BR-040.jpg>]
+<BR-041.jpg, id=2534, 1154.3125pt x 742.775pt>
+File: BR-041.jpg Graphic file (type jpg)
+<use BR-041.jpg>
+Package pdftex.def Info: BR-041.jpg  used on input line 1948.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [88
+
+ <./BR-041.jpg>]
+<BR-042.jpg, id=2539, 1154.3125pt x 742.775pt>
+File: BR-042.jpg Graphic file (type jpg)
+<use BR-042.jpg>
+Package pdftex.def Info: BR-042.jpg  used on input line 1969.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [89
+
+ <./BR-042.jpg>]
+<BR-043.jpg, id=2544, 1154.3125pt x 742.775pt>
+File: BR-043.jpg Graphic file (type jpg)
+<use BR-043.jpg>
+Package pdftex.def Info: BR-043.jpg  used on input line 1990.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+[90
+
+ <./BR-043.jpg>]
+<BR-044.jpg, id=2550, 1154.3125pt x 742.775pt>
+File: BR-044.jpg Graphic file (type jpg)
+<use BR-044.jpg>
+Package pdftex.def Info: BR-044.jpg  used on input line 2011.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [91
+
+ <./BR-044.jpg>]
+<BR-045.jpg, id=2555, 1154.3125pt x 742.775pt>
+File: BR-045.jpg Graphic file (type jpg)
+<use BR-045.jpg>
+Package pdftex.def Info: BR-045.jpg  used on input line 2032.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [92
+
+ <./BR-045.jpg>]
+<BR-046.jpg, id=2560, 1154.3125pt x 742.775pt>
+File: BR-046.jpg Graphic file (type jpg)
+<use BR-046.jpg>
+Package pdftex.def Info: BR-046.jpg  used on input line 2053.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [93
+
+ <./BR-046.jpg>]
+<BR-047.jpg, id=2565, 1154.3125pt x 742.775pt>
+File: BR-047.jpg Graphic file (type jpg)
+<use BR-047.jpg>
+Package pdftex.def Info: BR-047.jpg  used on input line 2074.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+[94
+
+ <./BR-047.jpg>]
+<BR-048.jpg, id=2570, 1154.3125pt x 742.775pt>
+File: BR-048.jpg Graphic file (type jpg)
+<use BR-048.jpg>
+Package pdftex.def Info: BR-048.jpg  used on input line 2095.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [95
+
+ <./BR-048.jpg>]
+<BR-049.jpg, id=2575, 1154.3125pt x 742.775pt>
+File: BR-049.jpg Graphic file (type jpg)
+<use BR-049.jpg>
+Package pdftex.def Info: BR-049.jpg  used on input line 2116.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [96
+
+ <./BR-049.jpg>]
+<BR-050.jpg, id=2581, 1154.3125pt x 742.775pt>
+File: BR-050.jpg Graphic file (type jpg)
+<use BR-050.jpg>
+Package pdftex.def Info: BR-050.jpg  used on input line 2137.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [97
+
+ <./BR-050.jpg>]
+<BR-051.jpg, id=2586, 1154.3125pt x 742.775pt>
+File: BR-051.jpg Graphic file (type jpg)
+<use BR-051.jpg>
+Package pdftex.def Info: BR-051.jpg  used on input line 2158.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+[98
+
+ <./BR-051.jpg>]
+<BR-052.jpg, id=2591, 1154.3125pt x 742.775pt>
+File: BR-052.jpg Graphic file (type jpg)
+<use BR-052.jpg>
+Package pdftex.def Info: BR-052.jpg  used on input line 2179.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [99
+
+ <./BR-052.jpg>]
+<BR-053.jpg, id=2596, 1154.3125pt x 742.775pt>
+File: BR-053.jpg Graphic file (type jpg)
+<use BR-053.jpg>
+Package pdftex.def Info: BR-053.jpg  used on input line 2201.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [100
+
+ <./BR-053.jpg>]
+<BR-054.jpg, id=2601, 1154.3125pt x 742.775pt>
+File: BR-054.jpg Graphic file (type jpg)
+<use BR-054.jpg>
+Package pdftex.def Info: BR-054.jpg  used on input line 2223.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [101
+
+ <./BR-054.jpg>]
+<BR-055.jpg, id=2606, 1154.3125pt x 742.775pt>
+File: BR-055.jpg Graphic file (type jpg)
+<use BR-055.jpg>
+Package pdftex.def Info: BR-055.jpg  used on input line 2245.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [102
+
+ <./BR-055.jpg>]
+<BR-056.jpg, id=2612, 1154.3125pt x 742.775pt>
+File: BR-056.jpg Graphic file (type jpg)
+<use BR-056.jpg>
+Package pdftex.def Info: BR-056.jpg  used on input line 2267.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [103
+
+ <./BR-056.jpg>]
+<BR-057.jpg, id=2617, 1154.3125pt x 742.775pt>
+File: BR-057.jpg Graphic file (type jpg)
+<use BR-057.jpg>
+Package pdftex.def Info: BR-057.jpg  used on input line 2288.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [104
+
+ <./BR-057.jpg>]
+<BR-058.jpg, id=2622, 1154.3125pt x 742.775pt>
+File: BR-058.jpg Graphic file (type jpg)
+<use BR-058.jpg>
+Package pdftex.def Info: BR-058.jpg  used on input line 2309.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [105
+
+ <./BR-058.jpg>]
+<BR-059.jpg, id=2627, 1154.3125pt x 742.775pt>
+File: BR-059.jpg Graphic file (type jpg)
+<use BR-059.jpg>
+Package pdftex.def Info: BR-059.jpg  used on input line 2330.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [106
+
+ <./BR-059.jpg>]
+<BR-060.jpg, id=2632, 1154.3125pt x 742.775pt>
+File: BR-060.jpg Graphic file (type jpg)
+<use BR-060.jpg>
+Package pdftex.def Info: BR-060.jpg  used on input line 2351.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [107
+
+ <./BR-060.jpg>]
+<BR-061.jpg, id=2637, 1154.3125pt x 742.775pt>
+File: BR-061.jpg Graphic file (type jpg)
+<use BR-061.jpg>
+Package pdftex.def Info: BR-061.jpg  used on input line 2372.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [108
+
+ <./BR-061.jpg>]
+<BR-062.jpg, id=2643, 1154.3125pt x 742.775pt>
+File: BR-062.jpg Graphic file (type jpg)
+<use BR-062.jpg>
+Package pdftex.def Info: BR-062.jpg  used on input line 2393.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [109
+
+ <./BR-062.jpg>]
+<BR-063.jpg, id=2648, 1154.3125pt x 742.775pt>
+File: BR-063.jpg Graphic file (type jpg)
+<use BR-063.jpg>
+Package pdftex.def Info: BR-063.jpg  used on input line 2414.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [110
+
+ <./BR-063.jpg>]
+<BR-064.jpg, id=2653, 1154.3125pt x 742.775pt>
+File: BR-064.jpg Graphic file (type jpg)
+<use BR-064.jpg>
+Package pdftex.def Info: BR-064.jpg  used on input line 2435.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [111
+
+ <./BR-064.jpg>]
+<BR-065.jpg, id=2658, 1154.3125pt x 742.775pt>
+File: BR-065.jpg Graphic file (type jpg)
+<use BR-065.jpg>
+Package pdftex.def Info: BR-065.jpg  used on input line 2456.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [112
+
+ <./BR-065.jpg>]
+<BR-066.jpg, id=2663, 1154.3125pt x 742.775pt>
+File: BR-066.jpg Graphic file (type jpg)
+<use BR-066.jpg>
+Package pdftex.def Info: BR-066.jpg  used on input line 2477.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[113
+
+ <./BR-066.jpg>]
+<BR-067.jpg, id=2668, 1154.3125pt x 742.775pt>
+File: BR-067.jpg Graphic file (type jpg)
+<use BR-067.jpg>
+Package pdftex.def Info: BR-067.jpg  used on input line 2498.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [114
+
+ <./BR-067.jpg>]
+<BR-068.jpg, id=2674, 1154.3125pt x 742.775pt>
+File: BR-068.jpg Graphic file (type jpg)
+<use BR-068.jpg>
+Package pdftex.def Info: BR-068.jpg  used on input line 2519.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [115
+
+ <./BR-068.jpg>]
+<BR-069.jpg, id=2679, 1154.3125pt x 742.775pt>
+File: BR-069.jpg Graphic file (type jpg)
+<use BR-069.jpg>
+Package pdftex.def Info: BR-069.jpg  used on input line 2540.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [116
+
+ <./BR-069.jpg>]
+<BR-070.jpg, id=2684, 1154.3125pt x 742.775pt>
+File: BR-070.jpg Graphic file (type jpg)
+<use BR-070.jpg>
+Package pdftex.def Info: BR-070.jpg  used on input line 2561.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [117
+
+ <./BR-070.jpg>]
+<BR-071.jpg, id=2689, 1154.3125pt x 742.775pt>
+File: BR-071.jpg Graphic file (type jpg)
+<use BR-071.jpg>
+Package pdftex.def Info: BR-071.jpg  used on input line 2582.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [118
+
+ <./BR-071.jpg>]
+<BR-072.jpg, id=2694, 1154.3125pt x 742.775pt>
+File: BR-072.jpg Graphic file (type jpg)
+<use BR-072.jpg>
+Package pdftex.def Info: BR-072.jpg  used on input line 2603.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [119
+
+ <./BR-072.jpg>]
+<BR-073.jpg, id=2699, 1154.3125pt x 742.775pt>
+File: BR-073.jpg Graphic file (type jpg)
+<use BR-073.jpg>
+Package pdftex.def Info: BR-073.jpg  used on input line 2624.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [120
+
+ <./BR-073.jpg>]
+<BR-074.jpg, id=2705, 1154.3125pt x 742.775pt>
+File: BR-074.jpg Graphic file (type jpg)
+<use BR-074.jpg>
+Package pdftex.def Info: BR-074.jpg  used on input line 2645.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [121
+
+ <./BR-074.jpg>]
+<BR-075.jpg, id=2710, 1154.3125pt x 742.775pt>
+File: BR-075.jpg Graphic file (type jpg)
+<use BR-075.jpg>
+Package pdftex.def Info: BR-075.jpg  used on input line 2666.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [122
+
+ <./BR-075.jpg>]
+<BR-076.jpg, id=2715, 1154.3125pt x 742.775pt>
+File: BR-076.jpg Graphic file (type jpg)
+<use BR-076.jpg>
+Package pdftex.def Info: BR-076.jpg  used on input line 2687.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [123
+
+ <./BR-076.jpg>]
+<BR-077.jpg, id=2720, 1154.3125pt x 742.775pt>
+File: BR-077.jpg Graphic file (type jpg)
+<use BR-077.jpg>
+Package pdftex.def Info: BR-077.jpg  used on input line 2708.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[124
+
+ <./BR-077.jpg>]
+<BR-078.jpg, id=2725, 1154.3125pt x 742.775pt>
+File: BR-078.jpg Graphic file (type jpg)
+<use BR-078.jpg>
+Package pdftex.def Info: BR-078.jpg  used on input line 2729.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [125
+
+ <./BR-078.jpg>]
+<BR-079.jpg, id=2730, 1154.3125pt x 742.775pt>
+File: BR-079.jpg Graphic file (type jpg)
+<use BR-079.jpg>
+Package pdftex.def Info: BR-079.jpg  used on input line 2750.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [126
+
+ <./BR-079.jpg>]
+<BR-080.jpg, id=2736, 1154.3125pt x 742.775pt>
+File: BR-080.jpg Graphic file (type jpg)
+<use BR-080.jpg>
+Package pdftex.def Info: BR-080.jpg  used on input line 2771.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [127
+
+ <./BR-080.jpg>]
+<BR-081.jpg, id=2741, 1154.3125pt x 742.775pt>
+File: BR-081.jpg Graphic file (type jpg)
+<use BR-081.jpg>
+Package pdftex.def Info: BR-081.jpg  used on input line 2792.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [128
+
+ <./BR-081.jpg>]
+<BR-082.jpg, id=2746, 1154.3125pt x 742.775pt>
+File: BR-082.jpg Graphic file (type jpg)
+<use BR-082.jpg>
+Package pdftex.def Info: BR-082.jpg  used on input line 2813.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [129
+
+ <./BR-082.jpg>]
+<BR-083.jpg, id=2751, 1154.3125pt x 742.775pt>
+File: BR-083.jpg Graphic file (type jpg)
+<use BR-083.jpg>
+Package pdftex.def Info: BR-083.jpg  used on input line 2834.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [130
+
+ <./BR-083.jpg>]
+<BR-084.jpg, id=2756, 1154.3125pt x 742.775pt>
+File: BR-084.jpg Graphic file (type jpg)
+<use BR-084.jpg>
+Package pdftex.def Info: BR-084.jpg  used on input line 2855.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [131
+
+ <./BR-084.jpg>]
+<BR-085.jpg, id=2761, 1154.3125pt x 742.775pt>
+File: BR-085.jpg Graphic file (type jpg)
+<use BR-085.jpg>
+Package pdftex.def Info: BR-085.jpg  used on input line 2876.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [132
+
+ <./BR-085.jpg>]
+<BR-086.jpg, id=2767, 1154.3125pt x 742.775pt>
+File: BR-086.jpg Graphic file (type jpg)
+<use BR-086.jpg>
+Package pdftex.def Info: BR-086.jpg  used on input line 2897.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [133
+
+ <./BR-086.jpg>]
+<BR-087.jpg, id=2772, 1154.3125pt x 742.775pt>
+File: BR-087.jpg Graphic file (type jpg)
+<use BR-087.jpg>
+Package pdftex.def Info: BR-087.jpg  used on input line 2918.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [134
+
+ <./BR-087.jpg>]
+<BR-088.jpg, id=2777, 1154.3125pt x 742.775pt>
+File: BR-088.jpg Graphic file (type jpg)
+<use BR-088.jpg>
+Package pdftex.def Info: BR-088.jpg  used on input line 2939.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[135
+
+ <./BR-088.jpg>]
+<BR-089.jpg, id=2782, 1154.3125pt x 742.775pt>
+File: BR-089.jpg Graphic file (type jpg)
+<use BR-089.jpg>
+Package pdftex.def Info: BR-089.jpg  used on input line 2960.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [136
+
+ <./BR-089.jpg>]
+<BR-090.jpg, id=2787, 1154.3125pt x 742.775pt>
+File: BR-090.jpg Graphic file (type jpg)
+<use BR-090.jpg>
+Package pdftex.def Info: BR-090.jpg  used on input line 2981.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [137
+
+ <./BR-090.jpg>]
+<BR-091.jpg, id=2792, 1154.3125pt x 742.775pt>
+File: BR-091.jpg Graphic file (type jpg)
+<use BR-091.jpg>
+Package pdftex.def Info: BR-091.jpg  used on input line 3002.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [138
+
+ <./BR-091.jpg>]
+<BR-092.jpg, id=2798, 1154.3125pt x 742.775pt>
+File: BR-092.jpg Graphic file (type jpg)
+<use BR-092.jpg>
+Package pdftex.def Info: BR-092.jpg  used on input line 3023.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [139
+
+ <./BR-092.jpg>]
+<BR-093.jpg, id=2803, 1154.3125pt x 742.775pt>
+File: BR-093.jpg Graphic file (type jpg)
+<use BR-093.jpg>
+Package pdftex.def Info: BR-093.jpg  used on input line 3044.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [140
+
+ <./BR-093.jpg>]
+<BR-094.jpg, id=2808, 1154.3125pt x 742.775pt>
+File: BR-094.jpg Graphic file (type jpg)
+<use BR-094.jpg>
+Package pdftex.def Info: BR-094.jpg  used on input line 3065.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [141
+
+ <./BR-094.jpg>]
+<BR-095.jpg, id=2813, 1154.3125pt x 742.775pt>
+File: BR-095.jpg Graphic file (type jpg)
+<use BR-095.jpg>
+Package pdftex.def Info: BR-095.jpg  used on input line 3086.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [142
+
+ <./BR-095.jpg>]
+<BR-096.jpg, id=2818, 1154.3125pt x 742.775pt>
+File: BR-096.jpg Graphic file (type jpg)
+<use BR-096.jpg>
+Package pdftex.def Info: BR-096.jpg  used on input line 3107.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [143
+
+ <./BR-096.jpg>]
+<BR-097.jpg, id=2823, 1154.3125pt x 742.775pt>
+File: BR-097.jpg Graphic file (type jpg)
+<use BR-097.jpg>
+Package pdftex.def Info: BR-097.jpg  used on input line 3128.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [144
+
+ <./BR-097.jpg>]
+<BR-098.jpg, id=2829, 1154.3125pt x 742.775pt>
+File: BR-098.jpg Graphic file (type jpg)
+<use BR-098.jpg>
+Package pdftex.def Info: BR-098.jpg  used on input line 3149.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [145
+
+ <./BR-098.jpg>]
+<BR-099.jpg, id=2834, 1154.3125pt x 742.775pt>
+File: BR-099.jpg Graphic file (type jpg)
+<use BR-099.jpg>
+Package pdftex.def Info: BR-099.jpg  used on input line 3170.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[146
+
+ <./BR-099.jpg>]
+<BR-100.jpg, id=2839, 1154.3125pt x 742.775pt>
+File: BR-100.jpg Graphic file (type jpg)
+<use BR-100.jpg>
+Package pdftex.def Info: BR-100.jpg  used on input line 3191.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [147
+
+ <./BR-100.jpg>]
+<BR-101.jpg, id=2844, 1154.3125pt x 742.775pt>
+File: BR-101.jpg Graphic file (type jpg)
+<use BR-101.jpg>
+Package pdftex.def Info: BR-101.jpg  used on input line 3212.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [148
+
+ <./BR-101.jpg>]
+<BR-102.jpg, id=2849, 1154.3125pt x 742.775pt>
+File: BR-102.jpg Graphic file (type jpg)
+<use BR-102.jpg>
+Package pdftex.def Info: BR-102.jpg  used on input line 3233.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [149
+
+ <./BR-102.jpg>]
+<BR-103.jpg, id=2854, 1154.3125pt x 742.775pt>
+File: BR-103.jpg Graphic file (type jpg)
+<use BR-103.jpg>
+Package pdftex.def Info: BR-103.jpg  used on input line 3254.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [150
+
+ <./BR-103.jpg>]
+<BR-104.jpg, id=2860, 1154.3125pt x 742.775pt>
+File: BR-104.jpg Graphic file (type jpg)
+<use BR-104.jpg>
+Package pdftex.def Info: BR-104.jpg  used on input line 3275.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [151
+
+ <./BR-104.jpg>]
+<BR-105.jpg, id=2865, 1154.3125pt x 742.775pt>
+File: BR-105.jpg Graphic file (type jpg)
+<use BR-105.jpg>
+Package pdftex.def Info: BR-105.jpg  used on input line 3296.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [152
+
+ <./BR-105.jpg>]
+<BR-106.jpg, id=2870, 1154.3125pt x 742.775pt>
+File: BR-106.jpg Graphic file (type jpg)
+<use BR-106.jpg>
+Package pdftex.def Info: BR-106.jpg  used on input line 3317.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [153
+
+ <./BR-106.jpg>]
+<BR-107.jpg, id=2875, 1154.3125pt x 742.775pt>
+File: BR-107.jpg Graphic file (type jpg)
+<use BR-107.jpg>
+Package pdftex.def Info: BR-107.jpg  used on input line 3338.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [154
+
+ <./BR-107.jpg>]
+<BR-108.jpg, id=2880, 1154.3125pt x 742.775pt>
+File: BR-108.jpg Graphic file (type jpg)
+<use BR-108.jpg>
+Package pdftex.def Info: BR-108.jpg  used on input line 3359.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [155
+
+ <./BR-108.jpg>]
+<BR-109.jpg, id=2885, 1154.3125pt x 742.775pt>
+File: BR-109.jpg Graphic file (type jpg)
+<use BR-109.jpg>
+Package pdftex.def Info: BR-109.jpg  used on input line 3380.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [156
+
+ <./BR-109.jpg>]
+<BR-110.jpg, id=2891, 1154.3125pt x 742.775pt>
+File: BR-110.jpg Graphic file (type jpg)
+<use BR-110.jpg>
+Package pdftex.def Info: BR-110.jpg  used on input line 3401.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[157
+
+ <./BR-110.jpg>]
+<BR-111.jpg, id=2896, 1154.3125pt x 742.775pt>
+File: BR-111.jpg Graphic file (type jpg)
+<use BR-111.jpg>
+Package pdftex.def Info: BR-111.jpg  used on input line 3422.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [158
+
+ <./BR-111.jpg>]
+<BR-112.jpg, id=2901, 1154.3125pt x 742.775pt>
+File: BR-112.jpg Graphic file (type jpg)
+<use BR-112.jpg>
+Package pdftex.def Info: BR-112.jpg  used on input line 3443.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [159
+
+ <./BR-112.jpg>]
+<BR-113.jpg, id=2906, 1154.3125pt x 742.775pt>
+File: BR-113.jpg Graphic file (type jpg)
+<use BR-113.jpg>
+Package pdftex.def Info: BR-113.jpg  used on input line 3464.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [160
+
+ <./BR-113.jpg>]
+<BR-114.jpg, id=2911, 1154.3125pt x 742.775pt>
+File: BR-114.jpg Graphic file (type jpg)
+<use BR-114.jpg>
+Package pdftex.def Info: BR-114.jpg  used on input line 3485.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [161
+
+ <./BR-114.jpg>]
+<BR-115.jpg, id=2916, 1154.3125pt x 742.775pt>
+File: BR-115.jpg Graphic file (type jpg)
+<use BR-115.jpg>
+Package pdftex.def Info: BR-115.jpg  used on input line 3506.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [162
+
+ <./BR-115.jpg>]
+<BR-116.jpg, id=2922, 1154.3125pt x 742.775pt>
+File: BR-116.jpg Graphic file (type jpg)
+<use BR-116.jpg>
+Package pdftex.def Info: BR-116.jpg  used on input line 3527.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [163
+
+ <./BR-116.jpg>]
+<BR-117.jpg, id=2927, 1154.3125pt x 742.775pt>
+File: BR-117.jpg Graphic file (type jpg)
+<use BR-117.jpg>
+Package pdftex.def Info: BR-117.jpg  used on input line 3548.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [164
+
+ <./BR-117.jpg>]
+<BR-118.jpg, id=2932, 1154.3125pt x 742.775pt>
+File: BR-118.jpg Graphic file (type jpg)
+<use BR-118.jpg>
+Package pdftex.def Info: BR-118.jpg  used on input line 3569.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [165
+
+ <./BR-118.jpg>]
+<BR-119.jpg, id=2937, 1154.3125pt x 742.775pt>
+File: BR-119.jpg Graphic file (type jpg)
+<use BR-119.jpg>
+Package pdftex.def Info: BR-119.jpg  used on input line 3590.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [166
+
+ <./BR-119.jpg>]
+<BR-120.jpg, id=2942, 1154.3125pt x 742.775pt>
+File: BR-120.jpg Graphic file (type jpg)
+<use BR-120.jpg>
+Package pdftex.def Info: BR-120.jpg  used on input line 3611.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [167
+
+ <./BR-120.jpg>]
+<BR-121.jpg, id=2947, 1154.3125pt x 742.775pt>
+File: BR-121.jpg Graphic file (type jpg)
+<use BR-121.jpg>
+Package pdftex.def Info: BR-121.jpg  used on input line 3632.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[168
+
+ <./BR-121.jpg>]
+<BR-122.jpg, id=2953, 1154.3125pt x 742.775pt>
+File: BR-122.jpg Graphic file (type jpg)
+<use BR-122.jpg>
+Package pdftex.def Info: BR-122.jpg  used on input line 3653.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [169
+
+ <./BR-122.jpg>]
+<BR-123.jpg, id=2958, 1154.3125pt x 742.775pt>
+File: BR-123.jpg Graphic file (type jpg)
+<use BR-123.jpg>
+Package pdftex.def Info: BR-123.jpg  used on input line 3674.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [170
+
+ <./BR-123.jpg>]
+<BR-124.jpg, id=2963, 1154.3125pt x 742.775pt>
+File: BR-124.jpg Graphic file (type jpg)
+<use BR-124.jpg>
+Package pdftex.def Info: BR-124.jpg  used on input line 3695.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [171
+
+ <./BR-124.jpg>]
+<BR-125.jpg, id=2968, 1154.3125pt x 742.775pt>
+File: BR-125.jpg Graphic file (type jpg)
+<use BR-125.jpg>
+Package pdftex.def Info: BR-125.jpg  used on input line 3716.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [172
+
+ <./BR-125.jpg>]
+<BR-126.jpg, id=2973, 1154.3125pt x 742.775pt>
+File: BR-126.jpg Graphic file (type jpg)
+<use BR-126.jpg>
+Package pdftex.def Info: BR-126.jpg  used on input line 3737.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [173
+
+ <./BR-126.jpg>]
+<BR-127.jpg, id=2978, 1154.3125pt x 742.775pt>
+File: BR-127.jpg Graphic file (type jpg)
+<use BR-127.jpg>
+Package pdftex.def Info: BR-127.jpg  used on input line 3758.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [174
+
+ <./BR-127.jpg>]
+<BR-128.jpg, id=2984, 1154.3125pt x 742.775pt>
+File: BR-128.jpg Graphic file (type jpg)
+<use BR-128.jpg>
+Package pdftex.def Info: BR-128.jpg  used on input line 3779.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [175
+
+ <./BR-128.jpg>]
+<BR-129.jpg, id=2989, 1154.3125pt x 742.775pt>
+File: BR-129.jpg Graphic file (type jpg)
+<use BR-129.jpg>
+Package pdftex.def Info: BR-129.jpg  used on input line 3800.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [176
+
+ <./BR-129.jpg>]
+<BR-130.jpg, id=2994, 1154.3125pt x 742.775pt>
+File: BR-130.jpg Graphic file (type jpg)
+<use BR-130.jpg>
+Package pdftex.def Info: BR-130.jpg  used on input line 3821.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [177
+
+ <./BR-130.jpg>]
+<BR-131.jpg, id=2999, 1154.3125pt x 742.775pt>
+File: BR-131.jpg Graphic file (type jpg)
+<use BR-131.jpg>
+Package pdftex.def Info: BR-131.jpg  used on input line 3842.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [178
+
+ <./BR-131.jpg>]
+<BR-132.jpg, id=3004, 1154.3125pt x 742.775pt>
+File: BR-132.jpg Graphic file (type jpg)
+<use BR-132.jpg>
+Package pdftex.def Info: BR-132.jpg  used on input line 3863.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[179
+
+ <./BR-132.jpg>]
+<BR-133.jpg, id=3009, 1154.3125pt x 742.775pt>
+File: BR-133.jpg Graphic file (type jpg)
+<use BR-133.jpg>
+Package pdftex.def Info: BR-133.jpg  used on input line 3884.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [180
+
+ <./BR-133.jpg>]
+<BR-134.jpg, id=3015, 1154.3125pt x 742.775pt>
+File: BR-134.jpg Graphic file (type jpg)
+<use BR-134.jpg>
+Package pdftex.def Info: BR-134.jpg  used on input line 3905.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [181
+
+ <./BR-134.jpg>]
+<BR-135.jpg, id=3020, 1154.3125pt x 742.775pt>
+File: BR-135.jpg Graphic file (type jpg)
+<use BR-135.jpg>
+Package pdftex.def Info: BR-135.jpg  used on input line 3926.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [182
+
+ <./BR-135.jpg>]
+<BR-136.jpg, id=3025, 1154.3125pt x 742.775pt>
+File: BR-136.jpg Graphic file (type jpg)
+<use BR-136.jpg>
+Package pdftex.def Info: BR-136.jpg  used on input line 3947.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [183
+
+ <./BR-136.jpg>]
+<BR-137.jpg, id=3030, 1154.3125pt x 742.775pt>
+File: BR-137.jpg Graphic file (type jpg)
+<use BR-137.jpg>
+Package pdftex.def Info: BR-137.jpg  used on input line 3968.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [184
+
+ <./BR-137.jpg>]
+<BR-138.jpg, id=3035, 1154.3125pt x 742.775pt>
+File: BR-138.jpg Graphic file (type jpg)
+<use BR-138.jpg>
+Package pdftex.def Info: BR-138.jpg  used on input line 3989.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [185
+
+ <./BR-138.jpg>]
+<BR-139.jpg, id=3040, 1154.3125pt x 742.775pt>
+File: BR-139.jpg Graphic file (type jpg)
+<use BR-139.jpg>
+Package pdftex.def Info: BR-139.jpg  used on input line 4010.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [186
+
+ <./BR-139.jpg>]
+<BR-140.jpg, id=3046, 1154.3125pt x 742.775pt>
+File: BR-140.jpg Graphic file (type jpg)
+<use BR-140.jpg>
+Package pdftex.def Info: BR-140.jpg  used on input line 4031.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [187
+
+ <./BR-140.jpg>]
+<BR-141.jpg, id=3051, 1154.3125pt x 742.775pt>
+File: BR-141.jpg Graphic file (type jpg)
+<use BR-141.jpg>
+Package pdftex.def Info: BR-141.jpg  used on input line 4052.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [188
+
+ <./BR-141.jpg>]
+<BR-142.jpg, id=3056, 1154.3125pt x 742.775pt>
+File: BR-142.jpg Graphic file (type jpg)
+<use BR-142.jpg>
+Package pdftex.def Info: BR-142.jpg  used on input line 4073.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [189
+
+ <./BR-142.jpg>]
+<BR-143.jpg, id=3061, 1154.3125pt x 742.775pt>
+File: BR-143.jpg Graphic file (type jpg)
+<use BR-143.jpg>
+Package pdftex.def Info: BR-143.jpg  used on input line 4094.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[190
+
+ <./BR-143.jpg>]
+<BR-144.jpg, id=3066, 1154.3125pt x 742.775pt>
+File: BR-144.jpg Graphic file (type jpg)
+<use BR-144.jpg>
+Package pdftex.def Info: BR-144.jpg  used on input line 4115.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [191
+
+ <./BR-144.jpg>]
+<BR-145.jpg, id=3071, 1154.3125pt x 742.775pt>
+File: BR-145.jpg Graphic file (type jpg)
+<use BR-145.jpg>
+Package pdftex.def Info: BR-145.jpg  used on input line 4136.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [192
+
+ <./BR-145.jpg>]
+<BR-146.jpg, id=3077, 1154.3125pt x 742.775pt>
+File: BR-146.jpg Graphic file (type jpg)
+<use BR-146.jpg>
+Package pdftex.def Info: BR-146.jpg  used on input line 4157.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [193
+
+ <./BR-146.jpg>]
+<BR-147.jpg, id=3082, 1154.3125pt x 742.775pt>
+File: BR-147.jpg Graphic file (type jpg)
+<use BR-147.jpg>
+Package pdftex.def Info: BR-147.jpg  used on input line 4178.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [194
+
+ <./BR-147.jpg>]
+<BR-148.jpg, id=3087, 1154.3125pt x 742.775pt>
+File: BR-148.jpg Graphic file (type jpg)
+<use BR-148.jpg>
+Package pdftex.def Info: BR-148.jpg  used on input line 4199.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [195
+
+ <./BR-148.jpg>]
+<BR-149.jpg, id=3092, 1154.3125pt x 742.775pt>
+File: BR-149.jpg Graphic file (type jpg)
+<use BR-149.jpg>
+Package pdftex.def Info: BR-149.jpg  used on input line 4220.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [196
+
+ <./BR-149.jpg>]
+<BR-150.jpg, id=3097, 1154.3125pt x 742.775pt>
+File: BR-150.jpg Graphic file (type jpg)
+<use BR-150.jpg>
+Package pdftex.def Info: BR-150.jpg  used on input line 4241.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [197
+
+ <./BR-150.jpg>]
+<BR-151.jpg, id=3102, 1154.3125pt x 742.775pt>
+File: BR-151.jpg Graphic file (type jpg)
+<use BR-151.jpg>
+Package pdftex.def Info: BR-151.jpg  used on input line 4262.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [198
+
+ <./BR-151.jpg>]
+<BR-152.jpg, id=3108, 1154.3125pt x 742.775pt>
+File: BR-152.jpg Graphic file (type jpg)
+<use BR-152.jpg>
+Package pdftex.def Info: BR-152.jpg  used on input line 4283.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [199
+
+ <./BR-152.jpg>]
+<BR-153.jpg, id=3113, 1154.3125pt x 742.775pt>
+File: BR-153.jpg Graphic file (type jpg)
+<use BR-153.jpg>
+Package pdftex.def Info: BR-153.jpg  used on input line 4304.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [200
+
+ <./BR-153.jpg>]
+<BR-154.jpg, id=3118, 1154.3125pt x 742.775pt>
+File: BR-154.jpg Graphic file (type jpg)
+<use BR-154.jpg>
+Package pdftex.def Info: BR-154.jpg  used on input line 4325.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[201
+
+ <./BR-154.jpg>]
+<BR-155.jpg, id=3123, 1154.3125pt x 742.775pt>
+File: BR-155.jpg Graphic file (type jpg)
+<use BR-155.jpg>
+Package pdftex.def Info: BR-155.jpg  used on input line 4346.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [202
+
+ <./BR-155.jpg>]
+<BR-156.jpg, id=3128, 1154.3125pt x 742.775pt>
+File: BR-156.jpg Graphic file (type jpg)
+<use BR-156.jpg>
+Package pdftex.def Info: BR-156.jpg  used on input line 4367.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [203
+
+ <./BR-156.jpg>]
+<BR-157.jpg, id=3133, 1154.3125pt x 742.775pt>
+File: BR-157.jpg Graphic file (type jpg)
+<use BR-157.jpg>
+Package pdftex.def Info: BR-157.jpg  used on input line 4388.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [204
+
+ <./BR-157.jpg>]
+<BR-158.jpg, id=3139, 1154.3125pt x 742.775pt>
+File: BR-158.jpg Graphic file (type jpg)
+<use BR-158.jpg>
+Package pdftex.def Info: BR-158.jpg  used on input line 4409.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [205
+
+ <./BR-158.jpg>]
+<BR-159.jpg, id=3144, 1154.3125pt x 742.775pt>
+File: BR-159.jpg Graphic file (type jpg)
+<use BR-159.jpg>
+Package pdftex.def Info: BR-159.jpg  used on input line 4430.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [206
+
+ <./BR-159.jpg>]
+<BR-160.jpg, id=3149, 1154.3125pt x 742.775pt>
+File: BR-160.jpg Graphic file (type jpg)
+<use BR-160.jpg>
+Package pdftex.def Info: BR-160.jpg  used on input line 4451.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [207
+
+ <./BR-160.jpg>]
+<BR-161.jpg, id=3154, 1154.3125pt x 742.775pt>
+File: BR-161.jpg Graphic file (type jpg)
+<use BR-161.jpg>
+Package pdftex.def Info: BR-161.jpg  used on input line 4473.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [208
+
+ <./BR-161.jpg>]
+<BR-162.jpg, id=3159, 1154.3125pt x 742.775pt>
+File: BR-162.jpg Graphic file (type jpg)
+<use BR-162.jpg>
+Package pdftex.def Info: BR-162.jpg  used on input line 4494.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [209
+
+ <./BR-162.jpg>]
+<BR-163.jpg, id=3164, 1154.3125pt x 742.775pt>
+File: BR-163.jpg Graphic file (type jpg)
+<use BR-163.jpg>
+Package pdftex.def Info: BR-163.jpg  used on input line 4515.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [210
+
+ <./BR-163.jpg>]
+<BR-164.jpg, id=3170, 1154.3125pt x 742.775pt>
+File: BR-164.jpg Graphic file (type jpg)
+<use BR-164.jpg>
+Package pdftex.def Info: BR-164.jpg  used on input line 4536.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [211
+
+ <./BR-164.jpg>]
+<BR-165.jpg, id=3175, 1154.3125pt x 742.775pt>
+File: BR-165.jpg Graphic file (type jpg)
+<use BR-165.jpg>
+Package pdftex.def Info: BR-165.jpg  used on input line 4557.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[212
+
+ <./BR-165.jpg>]
+<BR-166.jpg, id=3180, 1154.3125pt x 742.775pt>
+File: BR-166.jpg Graphic file (type jpg)
+<use BR-166.jpg>
+Package pdftex.def Info: BR-166.jpg  used on input line 4579.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [213
+
+ <./BR-166.jpg>]
+<BR-167.jpg, id=3185, 1154.3125pt x 742.775pt>
+File: BR-167.jpg Graphic file (type jpg)
+<use BR-167.jpg>
+Package pdftex.def Info: BR-167.jpg  used on input line 4600.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [214
+
+ <./BR-167.jpg>]
+<BR-168.jpg, id=3190, 1154.3125pt x 742.775pt>
+File: BR-168.jpg Graphic file (type jpg)
+<use BR-168.jpg>
+Package pdftex.def Info: BR-168.jpg  used on input line 4621.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [215
+
+ <./BR-168.jpg>]
+<BR-169.jpg, id=3195, 1154.3125pt x 742.775pt>
+File: BR-169.jpg Graphic file (type jpg)
+<use BR-169.jpg>
+Package pdftex.def Info: BR-169.jpg  used on input line 4642.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [216
+
+ <./BR-169.jpg>]
+<BR-170.jpg, id=3201, 1154.3125pt x 742.775pt>
+File: BR-170.jpg Graphic file (type jpg)
+<use BR-170.jpg>
+Package pdftex.def Info: BR-170.jpg  used on input line 4663.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [217
+
+ <./BR-170.jpg>]
+<BR-171.jpg, id=3206, 1154.3125pt x 742.775pt>
+File: BR-171.jpg Graphic file (type jpg)
+<use BR-171.jpg>
+Package pdftex.def Info: BR-171.jpg  used on input line 4685.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [218
+
+ <./BR-171.jpg>]
+<BR-172.jpg, id=3211, 1154.3125pt x 742.775pt>
+File: BR-172.jpg Graphic file (type jpg)
+<use BR-172.jpg>
+Package pdftex.def Info: BR-172.jpg  used on input line 4706.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [219
+
+ <./BR-172.jpg>]
+<BR-173.jpg, id=3216, 1154.3125pt x 742.775pt>
+File: BR-173.jpg Graphic file (type jpg)
+<use BR-173.jpg>
+Package pdftex.def Info: BR-173.jpg  used on input line 4727.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [220
+
+ <./BR-173.jpg>]
+<BR-174.jpg, id=3221, 1154.3125pt x 742.775pt>
+File: BR-174.jpg Graphic file (type jpg)
+<use BR-174.jpg>
+Package pdftex.def Info: BR-174.jpg  used on input line 4748.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [221
+
+ <./BR-174.jpg>]
+<BR-175.jpg, id=3226, 1154.3125pt x 742.775pt>
+File: BR-175.jpg Graphic file (type jpg)
+<use BR-175.jpg>
+Package pdftex.def Info: BR-175.jpg  used on input line 4769.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [222
+
+ <./BR-175.jpg>]
+<BR-176.jpg, id=3232, 1154.3125pt x 742.775pt>
+File: BR-176.jpg Graphic file (type jpg)
+<use BR-176.jpg>
+Package pdftex.def Info: BR-176.jpg  used on input line 4791.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[223
+
+ <./BR-176.jpg>]
+<BR-177.jpg, id=3237, 1154.3125pt x 742.775pt>
+File: BR-177.jpg Graphic file (type jpg)
+<use BR-177.jpg>
+Package pdftex.def Info: BR-177.jpg  used on input line 4812.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [224
+
+ <./BR-177.jpg>]
+<BR-178.jpg, id=3242, 1154.3125pt x 742.775pt>
+File: BR-178.jpg Graphic file (type jpg)
+<use BR-178.jpg>
+Package pdftex.def Info: BR-178.jpg  used on input line 4833.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [225
+
+ <./BR-178.jpg>]
+<BR-179.jpg, id=3247, 1154.3125pt x 742.775pt>
+File: BR-179.jpg Graphic file (type jpg)
+<use BR-179.jpg>
+Package pdftex.def Info: BR-179.jpg  used on input line 4854.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [226
+
+ <./BR-179.jpg>]
+<BR-180.jpg, id=3252, 1154.3125pt x 742.775pt>
+File: BR-180.jpg Graphic file (type jpg)
+<use BR-180.jpg>
+Package pdftex.def Info: BR-180.jpg  used on input line 4875.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [227
+
+ <./BR-180.jpg>]
+<BR-181.jpg, id=3257, 1154.3125pt x 742.775pt>
+File: BR-181.jpg Graphic file (type jpg)
+<use BR-181.jpg>
+Package pdftex.def Info: BR-181.jpg  used on input line 4896.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [228
+
+ <./BR-181.jpg>]
+<BR-182.jpg, id=3263, 1154.3125pt x 742.775pt>
+File: BR-182.jpg Graphic file (type jpg)
+<use BR-182.jpg>
+Package pdftex.def Info: BR-182.jpg  used on input line 4917.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [229
+
+ <./BR-182.jpg>]
+<BR-183.jpg, id=3268, 1154.3125pt x 742.775pt>
+File: BR-183.jpg Graphic file (type jpg)
+<use BR-183.jpg>
+Package pdftex.def Info: BR-183.jpg  used on input line 4938.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [230
+
+ <./BR-183.jpg>]
+<BR-184.jpg, id=3273, 1154.3125pt x 742.775pt>
+File: BR-184.jpg Graphic file (type jpg)
+<use BR-184.jpg>
+Package pdftex.def Info: BR-184.jpg  used on input line 4959.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [231
+
+ <./BR-184.jpg>]
+<BR-185.jpg, id=3278, 1154.3125pt x 742.775pt>
+File: BR-185.jpg Graphic file (type jpg)
+<use BR-185.jpg>
+Package pdftex.def Info: BR-185.jpg  used on input line 4980.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [232
+
+ <./BR-185.jpg>]
+<BR-186.jpg, id=3283, 1154.3125pt x 742.775pt>
+File: BR-186.jpg Graphic file (type jpg)
+<use BR-186.jpg>
+Package pdftex.def Info: BR-186.jpg  used on input line 5001.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [233
+
+ <./BR-186.jpg>]
+<BR-187.jpg, id=3288, 1154.3125pt x 742.775pt>
+File: BR-187.jpg Graphic file (type jpg)
+<use BR-187.jpg>
+Package pdftex.def Info: BR-187.jpg  used on input line 5022.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[234
+
+ <./BR-187.jpg>]
+<BR-188.jpg, id=3294, 1154.3125pt x 742.775pt>
+File: BR-188.jpg Graphic file (type jpg)
+<use BR-188.jpg>
+Package pdftex.def Info: BR-188.jpg  used on input line 5043.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [235
+
+ <./BR-188.jpg>]
+<BR-189.jpg, id=3299, 1154.3125pt x 742.775pt>
+File: BR-189.jpg Graphic file (type jpg)
+<use BR-189.jpg>
+Package pdftex.def Info: BR-189.jpg  used on input line 5064.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [236
+
+ <./BR-189.jpg>]
+<BR-190.jpg, id=3304, 1154.3125pt x 742.775pt>
+File: BR-190.jpg Graphic file (type jpg)
+<use BR-190.jpg>
+Package pdftex.def Info: BR-190.jpg  used on input line 5085.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [237
+
+ <./BR-190.jpg>]
+<BR-191.jpg, id=3309, 1154.3125pt x 742.775pt>
+File: BR-191.jpg Graphic file (type jpg)
+<use BR-191.jpg>
+Package pdftex.def Info: BR-191.jpg  used on input line 5106.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [238
+
+ <./BR-191.jpg>]
+<BR-192.jpg, id=3314, 1154.3125pt x 742.775pt>
+File: BR-192.jpg Graphic file (type jpg)
+<use BR-192.jpg>
+Package pdftex.def Info: BR-192.jpg  used on input line 5127.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [239
+
+ <./BR-192.jpg>]
+<BR-193.jpg, id=3319, 1154.3125pt x 742.775pt>
+File: BR-193.jpg Graphic file (type jpg)
+<use BR-193.jpg>
+Package pdftex.def Info: BR-193.jpg  used on input line 5148.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [240
+
+ <./BR-193.jpg>]
+<BR-194.jpg, id=3325, 1154.3125pt x 742.775pt>
+File: BR-194.jpg Graphic file (type jpg)
+<use BR-194.jpg>
+Package pdftex.def Info: BR-194.jpg  used on input line 5169.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [241
+
+ <./BR-194.jpg>]
+<BR-195.jpg, id=3330, 1154.3125pt x 742.775pt>
+File: BR-195.jpg Graphic file (type jpg)
+<use BR-195.jpg>
+Package pdftex.def Info: BR-195.jpg  used on input line 5190.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [242
+
+ <./BR-195.jpg>]
+<BR-196.jpg, id=3335, 1154.3125pt x 742.775pt>
+File: BR-196.jpg Graphic file (type jpg)
+<use BR-196.jpg>
+Package pdftex.def Info: BR-196.jpg  used on input line 5211.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [243
+
+ <./BR-196.jpg>]
+<BR-197.jpg, id=3340, 1154.3125pt x 742.775pt>
+File: BR-197.jpg Graphic file (type jpg)
+<use BR-197.jpg>
+Package pdftex.def Info: BR-197.jpg  used on input line 5232.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [244
+
+ <./BR-197.jpg>]
+<BR-198.jpg, id=3345, 1154.3125pt x 742.775pt>
+File: BR-198.jpg Graphic file (type jpg)
+<use BR-198.jpg>
+Package pdftex.def Info: BR-198.jpg  used on input line 5253.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[245
+
+ <./BR-198.jpg>]
+<BR-199.jpg, id=3350, 1154.3125pt x 742.775pt>
+File: BR-199.jpg Graphic file (type jpg)
+<use BR-199.jpg>
+Package pdftex.def Info: BR-199.jpg  used on input line 5274.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [246
+
+ <./BR-199.jpg>]
+<BR-200.jpg, id=3356, 1154.3125pt x 742.775pt>
+File: BR-200.jpg Graphic file (type jpg)
+<use BR-200.jpg>
+Package pdftex.def Info: BR-200.jpg  used on input line 5295.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [247
+
+ <./BR-200.jpg>]
+<BR-201.jpg, id=3361, 1154.3125pt x 742.775pt>
+File: BR-201.jpg Graphic file (type jpg)
+<use BR-201.jpg>
+Package pdftex.def Info: BR-201.jpg  used on input line 5316.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [248
+
+ <./BR-201.jpg>]
+<BR-202.jpg, id=3366, 1154.3125pt x 742.775pt>
+File: BR-202.jpg Graphic file (type jpg)
+<use BR-202.jpg>
+Package pdftex.def Info: BR-202.jpg  used on input line 5337.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [249
+
+ <./BR-202.jpg>]
+<BR-203.jpg, id=3371, 1154.3125pt x 742.775pt>
+File: BR-203.jpg Graphic file (type jpg)
+<use BR-203.jpg>
+Package pdftex.def Info: BR-203.jpg  used on input line 5358.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [250
+
+ <./BR-203.jpg>]
+<BR-204.jpg, id=3376, 1154.3125pt x 742.775pt>
+File: BR-204.jpg Graphic file (type jpg)
+<use BR-204.jpg>
+Package pdftex.def Info: BR-204.jpg  used on input line 5379.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [251
+
+ <./BR-204.jpg>]
+<BR-205.jpg, id=3381, 1154.3125pt x 742.775pt>
+File: BR-205.jpg Graphic file (type jpg)
+<use BR-205.jpg>
+Package pdftex.def Info: BR-205.jpg  used on input line 5400.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [252
+
+ <./BR-205.jpg>]
+<BR-206.jpg, id=3387, 1154.3125pt x 742.775pt>
+File: BR-206.jpg Graphic file (type jpg)
+<use BR-206.jpg>
+Package pdftex.def Info: BR-206.jpg  used on input line 5421.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [253
+
+ <./BR-206.jpg>]
+<BR-207.jpg, id=3392, 1154.3125pt x 742.775pt>
+File: BR-207.jpg Graphic file (type jpg)
+<use BR-207.jpg>
+Package pdftex.def Info: BR-207.jpg  used on input line 5442.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [254
+
+ <./BR-207.jpg>]
+<BR-208.jpg, id=3397, 1154.3125pt x 742.775pt>
+File: BR-208.jpg Graphic file (type jpg)
+<use BR-208.jpg>
+Package pdftex.def Info: BR-208.jpg  used on input line 5463.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [255
+
+ <./BR-208.jpg>]
+<BR-209.jpg, id=3402, 1154.3125pt x 742.775pt>
+File: BR-209.jpg Graphic file (type jpg)
+<use BR-209.jpg>
+Package pdftex.def Info: BR-209.jpg  used on input line 5484.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[256
+
+ <./BR-209.jpg>]
+<BR-210.jpg, id=3407, 1154.3125pt x 742.775pt>
+File: BR-210.jpg Graphic file (type jpg)
+<use BR-210.jpg>
+Package pdftex.def Info: BR-210.jpg  used on input line 5505.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [257
+
+ <./BR-210.jpg>]
+<BR-211.jpg, id=3412, 1154.3125pt x 742.775pt>
+File: BR-211.jpg Graphic file (type jpg)
+<use BR-211.jpg>
+Package pdftex.def Info: BR-211.jpg  used on input line 5526.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [258
+
+ <./BR-211.jpg>]
+<BR-212.jpg, id=3418, 1154.3125pt x 742.775pt>
+File: BR-212.jpg Graphic file (type jpg)
+<use BR-212.jpg>
+Package pdftex.def Info: BR-212.jpg  used on input line 5547.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [259
+
+ <./BR-212.jpg>]
+<BR-213.jpg, id=3423, 1154.3125pt x 742.775pt>
+File: BR-213.jpg Graphic file (type jpg)
+<use BR-213.jpg>
+Package pdftex.def Info: BR-213.jpg  used on input line 5568.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [260
+
+ <./BR-213.jpg>]
+<BR-214.jpg, id=3428, 1154.3125pt x 742.775pt>
+File: BR-214.jpg Graphic file (type jpg)
+<use BR-214.jpg>
+Package pdftex.def Info: BR-214.jpg  used on input line 5589.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [261
+
+ <./BR-214.jpg>]
+<BR-215.jpg, id=3433, 1154.3125pt x 742.775pt>
+File: BR-215.jpg Graphic file (type jpg)
+<use BR-215.jpg>
+Package pdftex.def Info: BR-215.jpg  used on input line 5610.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [262
+
+ <./BR-215.jpg>]
+<BR-216.jpg, id=3438, 1154.3125pt x 742.775pt>
+File: BR-216.jpg Graphic file (type jpg)
+<use BR-216.jpg>
+Package pdftex.def Info: BR-216.jpg  used on input line 5631.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [263
+
+ <./BR-216.jpg>]
+<BR-217.jpg, id=3443, 1154.3125pt x 742.775pt>
+File: BR-217.jpg Graphic file (type jpg)
+<use BR-217.jpg>
+Package pdftex.def Info: BR-217.jpg  used on input line 5652.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [264
+
+ <./BR-217.jpg>]
+<BR-218.jpg, id=3449, 1154.3125pt x 742.775pt>
+File: BR-218.jpg Graphic file (type jpg)
+<use BR-218.jpg>
+Package pdftex.def Info: BR-218.jpg  used on input line 5673.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [265
+
+ <./BR-218.jpg>]
+<BR-219.jpg, id=3454, 1154.3125pt x 742.775pt>
+File: BR-219.jpg Graphic file (type jpg)
+<use BR-219.jpg>
+Package pdftex.def Info: BR-219.jpg  used on input line 5694.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [266
+
+ <./BR-219.jpg>]
+<BR-220.jpg, id=3459, 1154.3125pt x 742.775pt>
+File: BR-220.jpg Graphic file (type jpg)
+<use BR-220.jpg>
+Package pdftex.def Info: BR-220.jpg  used on input line 5715.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[267
+
+ <./BR-220.jpg>]
+<BR-221.jpg, id=3464, 1154.3125pt x 742.775pt>
+File: BR-221.jpg Graphic file (type jpg)
+<use BR-221.jpg>
+Package pdftex.def Info: BR-221.jpg  used on input line 5736.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [268
+
+ <./BR-221.jpg>]
+<BR-222.jpg, id=3469, 1154.3125pt x 742.775pt>
+File: BR-222.jpg Graphic file (type jpg)
+<use BR-222.jpg>
+Package pdftex.def Info: BR-222.jpg  used on input line 5757.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [269
+
+ <./BR-222.jpg>]
+<BR-223.jpg, id=3474, 1154.3125pt x 742.775pt>
+File: BR-223.jpg Graphic file (type jpg)
+<use BR-223.jpg>
+Package pdftex.def Info: BR-223.jpg  used on input line 5778.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [270
+
+ <./BR-223.jpg>]
+<BR-224.jpg, id=3480, 1154.3125pt x 742.775pt>
+File: BR-224.jpg Graphic file (type jpg)
+<use BR-224.jpg>
+Package pdftex.def Info: BR-224.jpg  used on input line 5799.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [271
+
+ <./BR-224.jpg>]
+<BR-225.jpg, id=3485, 1154.3125pt x 742.775pt>
+File: BR-225.jpg Graphic file (type jpg)
+<use BR-225.jpg>
+Package pdftex.def Info: BR-225.jpg  used on input line 5820.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [272
+
+ <./BR-225.jpg>]
+<BR-226.jpg, id=3490, 1154.3125pt x 742.775pt>
+File: BR-226.jpg Graphic file (type jpg)
+<use BR-226.jpg>
+Package pdftex.def Info: BR-226.jpg  used on input line 5841.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [273
+
+ <./BR-226.jpg>]
+<BR-227.jpg, id=3495, 1154.3125pt x 742.775pt>
+File: BR-227.jpg Graphic file (type jpg)
+<use BR-227.jpg>
+Package pdftex.def Info: BR-227.jpg  used on input line 5862.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [274
+
+ <./BR-227.jpg>]
+<BR-228.jpg, id=3500, 1154.3125pt x 742.775pt>
+File: BR-228.jpg Graphic file (type jpg)
+<use BR-228.jpg>
+Package pdftex.def Info: BR-228.jpg  used on input line 5883.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [275
+
+ <./BR-228.jpg>]
+<BR-229.jpg, id=3505, 1154.3125pt x 742.775pt>
+File: BR-229.jpg Graphic file (type jpg)
+<use BR-229.jpg>
+Package pdftex.def Info: BR-229.jpg  used on input line 5904.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [276
+
+ <./BR-229.jpg>]
+<BR-230.jpg, id=3511, 1154.3125pt x 742.775pt>
+File: BR-230.jpg Graphic file (type jpg)
+<use BR-230.jpg>
+Package pdftex.def Info: BR-230.jpg  used on input line 5925.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [277
+
+ <./BR-230.jpg>]
+<BR-231.jpg, id=3516, 1154.3125pt x 742.775pt>
+File: BR-231.jpg Graphic file (type jpg)
+<use BR-231.jpg>
+Package pdftex.def Info: BR-231.jpg  used on input line 5946.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[278
+
+ <./BR-231.jpg>]
+<BR-232.jpg, id=3521, 1154.3125pt x 742.775pt>
+File: BR-232.jpg Graphic file (type jpg)
+<use BR-232.jpg>
+Package pdftex.def Info: BR-232.jpg  used on input line 5967.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [279
+
+ <./BR-232.jpg>]
+<BR-233.jpg, id=3526, 1154.3125pt x 742.775pt>
+File: BR-233.jpg Graphic file (type jpg)
+<use BR-233.jpg>
+Package pdftex.def Info: BR-233.jpg  used on input line 5988.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [280
+
+ <./BR-233.jpg>]
+<BR-234.jpg, id=3531, 1154.3125pt x 742.775pt>
+File: BR-234.jpg Graphic file (type jpg)
+<use BR-234.jpg>
+Package pdftex.def Info: BR-234.jpg  used on input line 6009.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [281
+
+ <./BR-234.jpg>]
+<BR-235.jpg, id=3536, 1154.3125pt x 742.775pt>
+File: BR-235.jpg Graphic file (type jpg)
+<use BR-235.jpg>
+Package pdftex.def Info: BR-235.jpg  used on input line 6030.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [282
+
+ <./BR-235.jpg>]
+<BR-236.jpg, id=3542, 1154.3125pt x 742.775pt>
+File: BR-236.jpg Graphic file (type jpg)
+<use BR-236.jpg>
+Package pdftex.def Info: BR-236.jpg  used on input line 6051.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [283
+
+ <./BR-236.jpg>]
+<BR-237.jpg, id=3547, 1154.3125pt x 742.775pt>
+File: BR-237.jpg Graphic file (type jpg)
+<use BR-237.jpg>
+Package pdftex.def Info: BR-237.jpg  used on input line 6072.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [284
+
+ <./BR-237.jpg>]
+<BR-238.jpg, id=3552, 1154.3125pt x 742.775pt>
+File: BR-238.jpg Graphic file (type jpg)
+<use BR-238.jpg>
+Package pdftex.def Info: BR-238.jpg  used on input line 6094.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [285
+
+ <./BR-238.jpg>]
+<BR-239.jpg, id=3557, 1154.3125pt x 742.775pt>
+File: BR-239.jpg Graphic file (type jpg)
+<use BR-239.jpg>
+Package pdftex.def Info: BR-239.jpg  used on input line 6115.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [286
+
+ <./BR-239.jpg>]
+<BR-240.jpg, id=3562, 1154.3125pt x 742.775pt>
+File: BR-240.jpg Graphic file (type jpg)
+<use BR-240.jpg>
+Package pdftex.def Info: BR-240.jpg  used on input line 6136.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [287
+
+ <./BR-240.jpg>]
+<BR-241.jpg, id=3567, 1154.3125pt x 742.775pt>
+File: BR-241.jpg Graphic file (type jpg)
+<use BR-241.jpg>
+Package pdftex.def Info: BR-241.jpg  used on input line 6157.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [288
+
+ <./BR-241.jpg>]
+<BR-242.jpg, id=3573, 1154.3125pt x 742.775pt>
+File: BR-242.jpg Graphic file (type jpg)
+<use BR-242.jpg>
+Package pdftex.def Info: BR-242.jpg  used on input line 6178.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[289
+
+ <./BR-242.jpg>]
+<BR-243.jpg, id=3578, 1154.3125pt x 742.775pt>
+File: BR-243.jpg Graphic file (type jpg)
+<use BR-243.jpg>
+Package pdftex.def Info: BR-243.jpg  used on input line 6199.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [290
+
+ <./BR-243.jpg>]
+<BR-244.jpg, id=3583, 1154.3125pt x 742.775pt>
+File: BR-244.jpg Graphic file (type jpg)
+<use BR-244.jpg>
+Package pdftex.def Info: BR-244.jpg  used on input line 6220.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [291
+
+ <./BR-244.jpg>]
+<BR-245.jpg, id=3588, 1154.3125pt x 742.775pt>
+File: BR-245.jpg Graphic file (type jpg)
+<use BR-245.jpg>
+Package pdftex.def Info: BR-245.jpg  used on input line 6241.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [292
+
+ <./BR-245.jpg>]
+<BR-246.jpg, id=3593, 1154.3125pt x 742.775pt>
+File: BR-246.jpg Graphic file (type jpg)
+<use BR-246.jpg>
+Package pdftex.def Info: BR-246.jpg  used on input line 6262.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [293
+
+ <./BR-246.jpg>]
+<BR-247.jpg, id=3598, 1154.3125pt x 742.775pt>
+File: BR-247.jpg Graphic file (type jpg)
+<use BR-247.jpg>
+Package pdftex.def Info: BR-247.jpg  used on input line 6283.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [294
+
+ <./BR-247.jpg>]
+<BR-248.jpg, id=3604, 1154.3125pt x 742.775pt>
+File: BR-248.jpg Graphic file (type jpg)
+<use BR-248.jpg>
+Package pdftex.def Info: BR-248.jpg  used on input line 6304.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [295
+
+ <./BR-248.jpg>]
+<BR-249.jpg, id=3609, 1154.3125pt x 742.775pt>
+File: BR-249.jpg Graphic file (type jpg)
+<use BR-249.jpg>
+Package pdftex.def Info: BR-249.jpg  used on input line 6325.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [296
+
+ <./BR-249.jpg>]
+<BR-250.jpg, id=3614, 1154.3125pt x 742.775pt>
+File: BR-250.jpg Graphic file (type jpg)
+<use BR-250.jpg>
+Package pdftex.def Info: BR-250.jpg  used on input line 6346.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [297
+
+ <./BR-250.jpg>]
+<BR-251.jpg, id=3619, 1154.3125pt x 742.775pt>
+File: BR-251.jpg Graphic file (type jpg)
+<use BR-251.jpg>
+Package pdftex.def Info: BR-251.jpg  used on input line 6367.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [298
+
+ <./BR-251.jpg>]
+<BR-252.jpg, id=3624, 1154.3125pt x 742.775pt>
+File: BR-252.jpg Graphic file (type jpg)
+<use BR-252.jpg>
+Package pdftex.def Info: BR-252.jpg  used on input line 6388.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [299
+
+ <./BR-252.jpg>]
+<BR-253.jpg, id=3629, 1154.3125pt x 742.775pt>
+File: BR-253.jpg Graphic file (type jpg)
+<use BR-253.jpg>
+Package pdftex.def Info: BR-253.jpg  used on input line 6409.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[300
+
+ <./BR-253.jpg>]
+<BR-254.jpg, id=3635, 1154.3125pt x 742.775pt>
+File: BR-254.jpg Graphic file (type jpg)
+<use BR-254.jpg>
+Package pdftex.def Info: BR-254.jpg  used on input line 6430.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [301
+
+ <./BR-254.jpg>]
+<BR-255.jpg, id=3640, 1154.3125pt x 742.775pt>
+File: BR-255.jpg Graphic file (type jpg)
+<use BR-255.jpg>
+Package pdftex.def Info: BR-255.jpg  used on input line 6451.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [302
+
+ <./BR-255.jpg>]
+<BR-256.jpg, id=3645, 1154.3125pt x 742.775pt>
+File: BR-256.jpg Graphic file (type jpg)
+<use BR-256.jpg>
+Package pdftex.def Info: BR-256.jpg  used on input line 6472.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [303
+
+ <./BR-256.jpg>]
+<BR-257.jpg, id=3650, 1154.3125pt x 742.775pt>
+File: BR-257.jpg Graphic file (type jpg)
+<use BR-257.jpg>
+Package pdftex.def Info: BR-257.jpg  used on input line 6493.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [304
+
+ <./BR-257.jpg>]
+<BR-258.jpg, id=3655, 1154.3125pt x 742.775pt>
+File: BR-258.jpg Graphic file (type jpg)
+<use BR-258.jpg>
+Package pdftex.def Info: BR-258.jpg  used on input line 6514.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [305
+
+ <./BR-258.jpg>]
+<BR-259.jpg, id=3660, 1154.3125pt x 742.775pt>
+File: BR-259.jpg Graphic file (type jpg)
+<use BR-259.jpg>
+Package pdftex.def Info: BR-259.jpg  used on input line 6535.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [306
+
+ <./BR-259.jpg>]
+<BR-260.jpg, id=3666, 1154.3125pt x 742.775pt>
+File: BR-260.jpg Graphic file (type jpg)
+<use BR-260.jpg>
+Package pdftex.def Info: BR-260.jpg  used on input line 6556.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [307
+
+ <./BR-260.jpg>]
+<BR-261.jpg, id=3671, 1154.3125pt x 742.775pt>
+File: BR-261.jpg Graphic file (type jpg)
+<use BR-261.jpg>
+Package pdftex.def Info: BR-261.jpg  used on input line 6577.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [308
+
+ <./BR-261.jpg>]
+<BR-262.jpg, id=3676, 1154.3125pt x 742.775pt>
+File: BR-262.jpg Graphic file (type jpg)
+<use BR-262.jpg>
+Package pdftex.def Info: BR-262.jpg  used on input line 6598.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [309
+
+ <./BR-262.jpg>]
+<BR-263.jpg, id=3681, 1154.3125pt x 742.775pt>
+File: BR-263.jpg Graphic file (type jpg)
+<use BR-263.jpg>
+Package pdftex.def Info: BR-263.jpg  used on input line 6619.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [310
+
+ <./BR-263.jpg>]
+<BR-264.jpg, id=3686, 1154.3125pt x 742.775pt>
+File: BR-264.jpg Graphic file (type jpg)
+<use BR-264.jpg>
+Package pdftex.def Info: BR-264.jpg  used on input line 6640.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[311
+
+ <./BR-264.jpg>]
+<BR-265.jpg, id=3691, 1154.3125pt x 742.775pt>
+File: BR-265.jpg Graphic file (type jpg)
+<use BR-265.jpg>
+Package pdftex.def Info: BR-265.jpg  used on input line 6661.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [312
+
+ <./BR-265.jpg>]
+<BR-266.jpg, id=3697, 1154.3125pt x 742.775pt>
+File: BR-266.jpg Graphic file (type jpg)
+<use BR-266.jpg>
+Package pdftex.def Info: BR-266.jpg  used on input line 6682.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [313
+
+ <./BR-266.jpg>]
+<BR-267.jpg, id=3702, 1154.3125pt x 742.775pt>
+File: BR-267.jpg Graphic file (type jpg)
+<use BR-267.jpg>
+Package pdftex.def Info: BR-267.jpg  used on input line 6703.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [314
+
+ <./BR-267.jpg>]
+<BR-268.jpg, id=3707, 1154.3125pt x 742.775pt>
+File: BR-268.jpg Graphic file (type jpg)
+<use BR-268.jpg>
+Package pdftex.def Info: BR-268.jpg  used on input line 6724.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [315
+
+ <./BR-268.jpg>]
+<BR-269.jpg, id=3712, 1154.3125pt x 742.775pt>
+File: BR-269.jpg Graphic file (type jpg)
+<use BR-269.jpg>
+Package pdftex.def Info: BR-269.jpg  used on input line 6745.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [316
+
+ <./BR-269.jpg>]
+<BR-270.jpg, id=3717, 1154.3125pt x 742.775pt>
+File: BR-270.jpg Graphic file (type jpg)
+<use BR-270.jpg>
+Package pdftex.def Info: BR-270.jpg  used on input line 6766.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [317
+
+ <./BR-270.jpg>]
+<BR-271.jpg, id=3722, 1154.3125pt x 742.775pt>
+File: BR-271.jpg Graphic file (type jpg)
+<use BR-271.jpg>
+Package pdftex.def Info: BR-271.jpg  used on input line 6787.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [318
+
+ <./BR-271.jpg>]
+<BR-272.jpg, id=3728, 1154.3125pt x 742.775pt>
+File: BR-272.jpg Graphic file (type jpg)
+<use BR-272.jpg>
+Package pdftex.def Info: BR-272.jpg  used on input line 6808.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [319
+
+ <./BR-272.jpg>]
+<BR-273.jpg, id=3733, 1154.3125pt x 742.775pt>
+File: BR-273.jpg Graphic file (type jpg)
+<use BR-273.jpg>
+Package pdftex.def Info: BR-273.jpg  used on input line 6829.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [320
+
+ <./BR-273.jpg>]
+<BR-274.jpg, id=3738, 1154.3125pt x 742.775pt>
+File: BR-274.jpg Graphic file (type jpg)
+<use BR-274.jpg>
+Package pdftex.def Info: BR-274.jpg  used on input line 6850.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [321
+
+ <./BR-274.jpg>]
+<BR-275.jpg, id=3743, 1154.3125pt x 742.775pt>
+File: BR-275.jpg Graphic file (type jpg)
+<use BR-275.jpg>
+Package pdftex.def Info: BR-275.jpg  used on input line 6871.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[322
+
+ <./BR-275.jpg>]
+<BR-276.jpg, id=3748, 1154.3125pt x 742.775pt>
+File: BR-276.jpg Graphic file (type jpg)
+<use BR-276.jpg>
+Package pdftex.def Info: BR-276.jpg  used on input line 6892.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [323
+
+ <./BR-276.jpg>]
+<BR-277.jpg, id=3753, 1154.3125pt x 742.775pt>
+File: BR-277.jpg Graphic file (type jpg)
+<use BR-277.jpg>
+Package pdftex.def Info: BR-277.jpg  used on input line 6913.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [324
+
+ <./BR-277.jpg>]
+<BR-278.jpg, id=3759, 1154.3125pt x 742.775pt>
+File: BR-278.jpg Graphic file (type jpg)
+<use BR-278.jpg>
+Package pdftex.def Info: BR-278.jpg  used on input line 6934.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [325
+
+ <./BR-278.jpg>]
+<BR-279.jpg, id=3764, 1154.3125pt x 742.775pt>
+File: BR-279.jpg Graphic file (type jpg)
+<use BR-279.jpg>
+Package pdftex.def Info: BR-279.jpg  used on input line 6955.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [326
+
+ <./BR-279.jpg>]
+<BR-280.jpg, id=3769, 1154.3125pt x 742.775pt>
+File: BR-280.jpg Graphic file (type jpg)
+<use BR-280.jpg>
+Package pdftex.def Info: BR-280.jpg  used on input line 6976.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [327
+
+ <./BR-280.jpg>]
+<BR-281.jpg, id=3774, 1154.3125pt x 742.775pt>
+File: BR-281.jpg Graphic file (type jpg)
+<use BR-281.jpg>
+Package pdftex.def Info: BR-281.jpg  used on input line 6997.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [328
+
+ <./BR-281.jpg>]
+<BR-282.jpg, id=3779, 1154.3125pt x 742.775pt>
+File: BR-282.jpg Graphic file (type jpg)
+<use BR-282.jpg>
+Package pdftex.def Info: BR-282.jpg  used on input line 7018.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [329
+
+ <./BR-282.jpg>]
+<BR-283.jpg, id=3784, 1154.3125pt x 742.775pt>
+File: BR-283.jpg Graphic file (type jpg)
+<use BR-283.jpg>
+Package pdftex.def Info: BR-283.jpg  used on input line 7039.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [330
+
+ <./BR-283.jpg>]
+<BR-284.jpg, id=3790, 1154.3125pt x 742.775pt>
+File: BR-284.jpg Graphic file (type jpg)
+<use BR-284.jpg>
+Package pdftex.def Info: BR-284.jpg  used on input line 7060.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [331
+
+ <./BR-284.jpg>]
+<BR-285.jpg, id=3795, 1154.3125pt x 742.775pt>
+File: BR-285.jpg Graphic file (type jpg)
+<use BR-285.jpg>
+Package pdftex.def Info: BR-285.jpg  used on input line 7081.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [332
+
+ <./BR-285.jpg>]
+<BR-286.jpg, id=3800, 1154.3125pt x 742.775pt>
+File: BR-286.jpg Graphic file (type jpg)
+<use BR-286.jpg>
+Package pdftex.def Info: BR-286.jpg  used on input line 7102.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[333
+
+ <./BR-286.jpg>]
+<BR-287.jpg, id=3805, 1154.3125pt x 742.775pt>
+File: BR-287.jpg Graphic file (type jpg)
+<use BR-287.jpg>
+Package pdftex.def Info: BR-287.jpg  used on input line 7123.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [334
+
+ <./BR-287.jpg>]
+<BR-288.jpg, id=3810, 1154.3125pt x 742.775pt>
+File: BR-288.jpg Graphic file (type jpg)
+<use BR-288.jpg>
+Package pdftex.def Info: BR-288.jpg  used on input line 7144.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [335
+
+ <./BR-288.jpg>]
+<BR-289.jpg, id=3815, 1154.3125pt x 742.775pt>
+File: BR-289.jpg Graphic file (type jpg)
+<use BR-289.jpg>
+Package pdftex.def Info: BR-289.jpg  used on input line 7165.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [336
+
+ <./BR-289.jpg>]
+<BR-290.jpg, id=3821, 1154.3125pt x 742.775pt>
+File: BR-290.jpg Graphic file (type jpg)
+<use BR-290.jpg>
+Package pdftex.def Info: BR-290.jpg  used on input line 7186.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [337
+
+ <./BR-290.jpg>]
+<BR-291.jpg, id=3826, 1154.3125pt x 742.775pt>
+File: BR-291.jpg Graphic file (type jpg)
+<use BR-291.jpg>
+Package pdftex.def Info: BR-291.jpg  used on input line 7207.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [338
+
+ <./BR-291.jpg>]
+<BR-292.jpg, id=3831, 1154.3125pt x 742.775pt>
+File: BR-292.jpg Graphic file (type jpg)
+<use BR-292.jpg>
+Package pdftex.def Info: BR-292.jpg  used on input line 7228.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [339
+
+ <./BR-292.jpg>]
+<BR-293.jpg, id=3836, 1154.3125pt x 742.775pt>
+File: BR-293.jpg Graphic file (type jpg)
+<use BR-293.jpg>
+Package pdftex.def Info: BR-293.jpg  used on input line 7249.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [340
+
+ <./BR-293.jpg>]
+<BR-294.jpg, id=3841, 1154.3125pt x 742.775pt>
+File: BR-294.jpg Graphic file (type jpg)
+<use BR-294.jpg>
+Package pdftex.def Info: BR-294.jpg  used on input line 7270.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [341
+
+ <./BR-294.jpg>]
+<BR-295.jpg, id=3846, 1154.3125pt x 742.775pt>
+File: BR-295.jpg Graphic file (type jpg)
+<use BR-295.jpg>
+Package pdftex.def Info: BR-295.jpg  used on input line 7291.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [342
+
+ <./BR-295.jpg>]
+<BR-296.jpg, id=3852, 1154.3125pt x 742.775pt>
+File: BR-296.jpg Graphic file (type jpg)
+<use BR-296.jpg>
+Package pdftex.def Info: BR-296.jpg  used on input line 7313.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [343
+
+ <./BR-296.jpg>]
+<BR-297.jpg, id=3857, 1154.3125pt x 742.775pt>
+File: BR-297.jpg Graphic file (type jpg)
+<use BR-297.jpg>
+Package pdftex.def Info: BR-297.jpg  used on input line 7335.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[344
+
+ <./BR-297.jpg>]
+<BR-298.jpg, id=3862, 1154.3125pt x 742.775pt>
+File: BR-298.jpg Graphic file (type jpg)
+<use BR-298.jpg>
+Package pdftex.def Info: BR-298.jpg  used on input line 7357.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [345
+
+ <./BR-298.jpg>]
+<BR-299.jpg, id=3867, 1154.3125pt x 742.775pt>
+File: BR-299.jpg Graphic file (type jpg)
+<use BR-299.jpg>
+Package pdftex.def Info: BR-299.jpg  used on input line 7378.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [346
+
+ <./BR-299.jpg>]
+<BR-300.jpg, id=3872, 1154.3125pt x 742.775pt>
+File: BR-300.jpg Graphic file (type jpg)
+<use BR-300.jpg>
+Package pdftex.def Info: BR-300.jpg  used on input line 7399.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [347
+
+ <./BR-300.jpg>]
+<BR-301.jpg, id=3877, 1154.3125pt x 742.775pt>
+File: BR-301.jpg Graphic file (type jpg)
+<use BR-301.jpg>
+Package pdftex.def Info: BR-301.jpg  used on input line 7420.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [348
+
+ <./BR-301.jpg>]
+<BR-302.jpg, id=3883, 1154.3125pt x 742.775pt>
+File: BR-302.jpg Graphic file (type jpg)
+<use BR-302.jpg>
+Package pdftex.def Info: BR-302.jpg  used on input line 7441.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [349
+
+ <./BR-302.jpg>]
+<BR-303.jpg, id=3888, 1154.3125pt x 742.775pt>
+File: BR-303.jpg Graphic file (type jpg)
+<use BR-303.jpg>
+Package pdftex.def Info: BR-303.jpg  used on input line 7462.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [350
+
+ <./BR-303.jpg>]
+<BR-304.jpg, id=3893, 1154.3125pt x 742.775pt>
+File: BR-304.jpg Graphic file (type jpg)
+<use BR-304.jpg>
+Package pdftex.def Info: BR-304.jpg  used on input line 7483.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [351
+
+ <./BR-304.jpg>]
+<BR-305.jpg, id=3898, 1154.3125pt x 742.775pt>
+File: BR-305.jpg Graphic file (type jpg)
+<use BR-305.jpg>
+Package pdftex.def Info: BR-305.jpg  used on input line 7504.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [352
+
+ <./BR-305.jpg>]
+<BR-306.jpg, id=3903, 1154.3125pt x 742.775pt>
+File: BR-306.jpg Graphic file (type jpg)
+<use BR-306.jpg>
+Package pdftex.def Info: BR-306.jpg  used on input line 7525.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [353
+
+ <./BR-306.jpg>]
+<BR-307.jpg, id=3908, 1154.3125pt x 742.775pt>
+File: BR-307.jpg Graphic file (type jpg)
+<use BR-307.jpg>
+Package pdftex.def Info: BR-307.jpg  used on input line 7546.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [354
+
+ <./BR-307.jpg>]
+<BR-308.jpg, id=3914, 1154.3125pt x 742.775pt>
+File: BR-308.jpg Graphic file (type jpg)
+<use BR-308.jpg>
+Package pdftex.def Info: BR-308.jpg  used on input line 7567.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[355
+
+ <./BR-308.jpg>]
+<BR-309.jpg, id=3919, 1154.3125pt x 742.775pt>
+File: BR-309.jpg Graphic file (type jpg)
+<use BR-309.jpg>
+Package pdftex.def Info: BR-309.jpg  used on input line 7588.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [356
+
+ <./BR-309.jpg>]
+<BR-310.jpg, id=3924, 1154.3125pt x 742.775pt>
+File: BR-310.jpg Graphic file (type jpg)
+<use BR-310.jpg>
+Package pdftex.def Info: BR-310.jpg  used on input line 7609.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [357
+
+ <./BR-310.jpg>]
+<BR-311.jpg, id=3929, 1154.3125pt x 742.775pt>
+File: BR-311.jpg Graphic file (type jpg)
+<use BR-311.jpg>
+Package pdftex.def Info: BR-311.jpg  used on input line 7630.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [358
+
+ <./BR-311.jpg>]
+<BR-312.jpg, id=3934, 1154.3125pt x 742.775pt>
+File: BR-312.jpg Graphic file (type jpg)
+<use BR-312.jpg>
+Package pdftex.def Info: BR-312.jpg  used on input line 7651.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [359
+
+ <./BR-312.jpg>]
+<BR-313.jpg, id=3939, 1154.3125pt x 742.775pt>
+File: BR-313.jpg Graphic file (type jpg)
+<use BR-313.jpg>
+Package pdftex.def Info: BR-313.jpg  used on input line 7672.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [360
+
+ <./BR-313.jpg>]
+<BR-314.jpg, id=3945, 1154.3125pt x 742.775pt>
+File: BR-314.jpg Graphic file (type jpg)
+<use BR-314.jpg>
+Package pdftex.def Info: BR-314.jpg  used on input line 7693.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [361
+
+ <./BR-314.jpg>]
+<BR-315.jpg, id=3950, 1154.3125pt x 742.775pt>
+File: BR-315.jpg Graphic file (type jpg)
+<use BR-315.jpg>
+Package pdftex.def Info: BR-315.jpg  used on input line 7714.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [362
+
+ <./BR-315.jpg>]
+<BR-316.jpg, id=3955, 1154.3125pt x 742.775pt>
+File: BR-316.jpg Graphic file (type jpg)
+<use BR-316.jpg>
+Package pdftex.def Info: BR-316.jpg  used on input line 7735.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [363
+
+ <./BR-316.jpg>]
+<BR-317.jpg, id=3960, 1154.3125pt x 742.775pt>
+File: BR-317.jpg Graphic file (type jpg)
+<use BR-317.jpg>
+Package pdftex.def Info: BR-317.jpg  used on input line 7756.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [364
+
+ <./BR-317.jpg>]
+<BR-318.jpg, id=3965, 1154.3125pt x 742.775pt>
+File: BR-318.jpg Graphic file (type jpg)
+<use BR-318.jpg>
+Package pdftex.def Info: BR-318.jpg  used on input line 7777.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [365
+
+ <./BR-318.jpg>]
+<BR-319.jpg, id=3970, 1154.3125pt x 742.775pt>
+File: BR-319.jpg Graphic file (type jpg)
+<use BR-319.jpg>
+Package pdftex.def Info: BR-319.jpg  used on input line 7798.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[366
+
+ <./BR-319.jpg>]
+<BR-320.jpg, id=3976, 1154.3125pt x 742.775pt>
+File: BR-320.jpg Graphic file (type jpg)
+<use BR-320.jpg>
+Package pdftex.def Info: BR-320.jpg  used on input line 7819.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [367
+
+ <./BR-320.jpg>]
+<BR-321.jpg, id=3981, 1154.3125pt x 742.775pt>
+File: BR-321.jpg Graphic file (type jpg)
+<use BR-321.jpg>
+Package pdftex.def Info: BR-321.jpg  used on input line 7840.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [368
+
+ <./BR-321.jpg>]
+<BR-322.jpg, id=3986, 1154.3125pt x 742.775pt>
+File: BR-322.jpg Graphic file (type jpg)
+<use BR-322.jpg>
+Package pdftex.def Info: BR-322.jpg  used on input line 7861.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [369
+
+ <./BR-322.jpg>]
+<BR-323.jpg, id=3991, 1154.3125pt x 742.775pt>
+File: BR-323.jpg Graphic file (type jpg)
+<use BR-323.jpg>
+Package pdftex.def Info: BR-323.jpg  used on input line 7882.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [370
+
+ <./BR-323.jpg>]
+<BR-324.jpg, id=3996, 1154.3125pt x 742.775pt>
+File: BR-324.jpg Graphic file (type jpg)
+<use BR-324.jpg>
+Package pdftex.def Info: BR-324.jpg  used on input line 7903.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [371
+
+ <./BR-324.jpg>]
+<BR-325.jpg, id=4001, 1154.3125pt x 742.775pt>
+File: BR-325.jpg Graphic file (type jpg)
+<use BR-325.jpg>
+Package pdftex.def Info: BR-325.jpg  used on input line 7924.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [372
+
+ <./BR-325.jpg>]
+<BR-326.jpg, id=4007, 1154.3125pt x 742.775pt>
+File: BR-326.jpg Graphic file (type jpg)
+<use BR-326.jpg>
+Package pdftex.def Info: BR-326.jpg  used on input line 7945.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [373
+
+ <./BR-326.jpg>]
+<BR-327.jpg, id=4012, 1154.3125pt x 742.775pt>
+File: BR-327.jpg Graphic file (type jpg)
+<use BR-327.jpg>
+Package pdftex.def Info: BR-327.jpg  used on input line 7966.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [374
+
+ <./BR-327.jpg>]
+<BR-328.jpg, id=4017, 1154.3125pt x 742.775pt>
+File: BR-328.jpg Graphic file (type jpg)
+<use BR-328.jpg>
+Package pdftex.def Info: BR-328.jpg  used on input line 7987.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [375
+
+ <./BR-328.jpg>]
+<BR-329.jpg, id=4022, 1154.3125pt x 742.775pt>
+File: BR-329.jpg Graphic file (type jpg)
+<use BR-329.jpg>
+Package pdftex.def Info: BR-329.jpg  used on input line 8008.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [376
+
+ <./BR-329.jpg>]
+<BR-330.jpg, id=4027, 1154.3125pt x 742.775pt>
+File: BR-330.jpg Graphic file (type jpg)
+<use BR-330.jpg>
+Package pdftex.def Info: BR-330.jpg  used on input line 8029.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[377
+
+ <./BR-330.jpg>]
+<BR-331.jpg, id=4032, 1154.3125pt x 742.775pt>
+File: BR-331.jpg Graphic file (type jpg)
+<use BR-331.jpg>
+Package pdftex.def Info: BR-331.jpg  used on input line 8050.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [378
+
+ <./BR-331.jpg>]
+<BR-332.jpg, id=4038, 1154.3125pt x 742.775pt>
+File: BR-332.jpg Graphic file (type jpg)
+<use BR-332.jpg>
+Package pdftex.def Info: BR-332.jpg  used on input line 8071.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [379
+
+ <./BR-332.jpg>]
+<BR-333.jpg, id=4043, 1154.3125pt x 742.775pt>
+File: BR-333.jpg Graphic file (type jpg)
+<use BR-333.jpg>
+Package pdftex.def Info: BR-333.jpg  used on input line 8092.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [380
+
+ <./BR-333.jpg>]
+<BR-334.jpg, id=4048, 1154.3125pt x 742.775pt>
+File: BR-334.jpg Graphic file (type jpg)
+<use BR-334.jpg>
+Package pdftex.def Info: BR-334.jpg  used on input line 8113.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [381
+
+ <./BR-334.jpg>]
+<BR-335.jpg, id=4053, 1154.3125pt x 742.775pt>
+File: BR-335.jpg Graphic file (type jpg)
+<use BR-335.jpg>
+Package pdftex.def Info: BR-335.jpg  used on input line 8134.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [382
+
+ <./BR-335.jpg>]
+<BR-336.jpg, id=4058, 1154.3125pt x 742.775pt>
+File: BR-336.jpg Graphic file (type jpg)
+<use BR-336.jpg>
+Package pdftex.def Info: BR-336.jpg  used on input line 8155.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [383
+
+ <./BR-336.jpg>]
+<BR-337.jpg, id=4063, 1154.3125pt x 742.775pt>
+File: BR-337.jpg Graphic file (type jpg)
+<use BR-337.jpg>
+Package pdftex.def Info: BR-337.jpg  used on input line 8176.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [384
+
+ <./BR-337.jpg>]
+<BR-338.jpg, id=4069, 1154.3125pt x 742.775pt>
+File: BR-338.jpg Graphic file (type jpg)
+<use BR-338.jpg>
+Package pdftex.def Info: BR-338.jpg  used on input line 8197.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [385
+
+ <./BR-338.jpg>]
+<BR-339.jpg, id=4074, 1154.3125pt x 742.775pt>
+File: BR-339.jpg Graphic file (type jpg)
+<use BR-339.jpg>
+Package pdftex.def Info: BR-339.jpg  used on input line 8218.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [386
+
+ <./BR-339.jpg>]
+<BR-340.jpg, id=4079, 1154.3125pt x 742.775pt>
+File: BR-340.jpg Graphic file (type jpg)
+<use BR-340.jpg>
+Package pdftex.def Info: BR-340.jpg  used on input line 8239.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [387
+
+ <./BR-340.jpg>]
+<TR-001.jpg, id=4084, 1154.3125pt x 742.775pt>
+File: TR-001.jpg Graphic file (type jpg)
+<use TR-001.jpg>
+Package pdftex.def Info: TR-001.jpg  used on input line 8260.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[388
+
+ <./TR-001.jpg>]
+<TR-002.jpg, id=4089, 1154.3125pt x 742.775pt>
+File: TR-002.jpg Graphic file (type jpg)
+<use TR-002.jpg>
+Package pdftex.def Info: TR-002.jpg  used on input line 8281.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [389
+
+ <./TR-002.jpg>]
+<TR-003.jpg, id=4094, 1154.3125pt x 742.775pt>
+File: TR-003.jpg Graphic file (type jpg)
+<use TR-003.jpg>
+Package pdftex.def Info: TR-003.jpg  used on input line 8302.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [390
+
+ <./TR-003.jpg>]
+<TR-004.jpg, id=4100, 1154.3125pt x 742.775pt>
+File: TR-004.jpg Graphic file (type jpg)
+<use TR-004.jpg>
+Package pdftex.def Info: TR-004.jpg  used on input line 8323.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [391
+
+ <./TR-004.jpg>]
+<TR-005.jpg, id=4105, 1154.3125pt x 742.775pt>
+File: TR-005.jpg Graphic file (type jpg)
+<use TR-005.jpg>
+Package pdftex.def Info: TR-005.jpg  used on input line 8344.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [392
+
+ <./TR-005.jpg>]
+<TR-006.jpg, id=4110, 1154.3125pt x 742.775pt>
+File: TR-006.jpg Graphic file (type jpg)
+<use TR-006.jpg>
+Package pdftex.def Info: TR-006.jpg  used on input line 8365.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [393
+
+ <./TR-006.jpg>]
+<TR-007.jpg, id=4115, 1154.3125pt x 742.775pt>
+File: TR-007.jpg Graphic file (type jpg)
+<use TR-007.jpg>
+Package pdftex.def Info: TR-007.jpg  used on input line 8387.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [394
+
+ <./TR-007.jpg>]
+<TR-008.jpg, id=4120, 1154.3125pt x 742.775pt>
+File: TR-008.jpg Graphic file (type jpg)
+<use TR-008.jpg>
+Package pdftex.def Info: TR-008.jpg  used on input line 8409.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [395
+
+ <./TR-008.jpg>]
+<TR-009.jpg, id=4125, 1154.3125pt x 742.775pt>
+File: TR-009.jpg Graphic file (type jpg)
+<use TR-009.jpg>
+Package pdftex.def Info: TR-009.jpg  used on input line 8431.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [396
+
+ <./TR-009.jpg>]
+<TR-010.jpg, id=4131, 1154.3125pt x 742.775pt>
+File: TR-010.jpg Graphic file (type jpg)
+<use TR-010.jpg>
+Package pdftex.def Info: TR-010.jpg  used on input line 8453.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [397
+
+ <./TR-010.jpg>]
+<TR-011.jpg, id=4136, 1154.3125pt x 742.775pt>
+File: TR-011.jpg Graphic file (type jpg)
+<use TR-011.jpg>
+Package pdftex.def Info: TR-011.jpg  used on input line 8474.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [398
+
+ <./TR-011.jpg>]
+<TR-012.jpg, id=4141, 1154.3125pt x 742.775pt>
+File: TR-012.jpg Graphic file (type jpg)
+<use TR-012.jpg>
+Package pdftex.def Info: TR-012.jpg  used on input line 8495.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[399
+
+ <./TR-012.jpg>]
+<TR-013.jpg, id=4146, 1154.3125pt x 742.775pt>
+File: TR-013.jpg Graphic file (type jpg)
+<use TR-013.jpg>
+Package pdftex.def Info: TR-013.jpg  used on input line 8516.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [400
+
+ <./TR-013.jpg>]
+<TR-014.jpg, id=4151, 1154.3125pt x 742.775pt>
+File: TR-014.jpg Graphic file (type jpg)
+<use TR-014.jpg>
+Package pdftex.def Info: TR-014.jpg  used on input line 8537.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [401
+
+ <./TR-014.jpg>]
+<TR-015.jpg, id=4156, 1154.3125pt x 742.775pt>
+File: TR-015.jpg Graphic file (type jpg)
+<use TR-015.jpg>
+Package pdftex.def Info: TR-015.jpg  used on input line 8558.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [402
+
+ <./TR-015.jpg>]
+<TR-016.jpg, id=4162, 1154.3125pt x 742.775pt>
+File: TR-016.jpg Graphic file (type jpg)
+<use TR-016.jpg>
+Package pdftex.def Info: TR-016.jpg  used on input line 8579.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [403
+
+ <./TR-016.jpg>]
+<TR-017.jpg, id=4167, 1154.3125pt x 742.775pt>
+File: TR-017.jpg Graphic file (type jpg)
+<use TR-017.jpg>
+Package pdftex.def Info: TR-017.jpg  used on input line 8600.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [404
+
+ <./TR-017.jpg>]
+<TR-018.jpg, id=4172, 1154.3125pt x 742.775pt>
+File: TR-018.jpg Graphic file (type jpg)
+<use TR-018.jpg>
+Package pdftex.def Info: TR-018.jpg  used on input line 8621.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [405
+
+ <./TR-018.jpg>]
+<TR-019.jpg, id=4177, 1154.3125pt x 742.775pt>
+File: TR-019.jpg Graphic file (type jpg)
+<use TR-019.jpg>
+Package pdftex.def Info: TR-019.jpg  used on input line 8642.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [406
+
+ <./TR-019.jpg>]
+<TR-020.jpg, id=4182, 1154.3125pt x 742.775pt>
+File: TR-020.jpg Graphic file (type jpg)
+<use TR-020.jpg>
+Package pdftex.def Info: TR-020.jpg  used on input line 8663.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [407
+
+ <./TR-020.jpg>]
+<TR-021.jpg, id=4187, 1154.3125pt x 742.775pt>
+File: TR-021.jpg Graphic file (type jpg)
+<use TR-021.jpg>
+Package pdftex.def Info: TR-021.jpg  used on input line 8684.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [408
+
+ <./TR-021.jpg>]
+<TR-022.jpg, id=4193, 1154.3125pt x 742.775pt>
+File: TR-022.jpg Graphic file (type jpg)
+<use TR-022.jpg>
+Package pdftex.def Info: TR-022.jpg  used on input line 8705.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [409
+
+ <./TR-022.jpg>]
+<TR-023.jpg, id=4198, 1154.3125pt x 742.775pt>
+File: TR-023.jpg Graphic file (type jpg)
+<use TR-023.jpg>
+Package pdftex.def Info: TR-023.jpg  used on input line 8726.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[410
+
+ <./TR-023.jpg>]
+<TR-024.jpg, id=4203, 1154.3125pt x 742.775pt>
+File: TR-024.jpg Graphic file (type jpg)
+<use TR-024.jpg>
+Package pdftex.def Info: TR-024.jpg  used on input line 8747.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [411
+
+ <./TR-024.jpg>]
+<TR-025.jpg, id=4208, 1154.3125pt x 742.775pt>
+File: TR-025.jpg Graphic file (type jpg)
+<use TR-025.jpg>
+Package pdftex.def Info: TR-025.jpg  used on input line 8768.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [412
+
+ <./TR-025.jpg>]
+<TR-026.jpg, id=4213, 1154.3125pt x 742.775pt>
+File: TR-026.jpg Graphic file (type jpg)
+<use TR-026.jpg>
+Package pdftex.def Info: TR-026.jpg  used on input line 8789.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [413
+
+ <./TR-026.jpg>]
+<TR-027.jpg, id=4218, 1154.3125pt x 742.775pt>
+File: TR-027.jpg Graphic file (type jpg)
+<use TR-027.jpg>
+Package pdftex.def Info: TR-027.jpg  used on input line 8810.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [414
+
+ <./TR-027.jpg>]
+<TR-028.jpg, id=4224, 1154.3125pt x 742.775pt>
+File: TR-028.jpg Graphic file (type jpg)
+<use TR-028.jpg>
+Package pdftex.def Info: TR-028.jpg  used on input line 8831.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [415
+
+ <./TR-028.jpg>]
+<TR-029.jpg, id=4229, 1154.3125pt x 742.775pt>
+File: TR-029.jpg Graphic file (type jpg)
+<use TR-029.jpg>
+Package pdftex.def Info: TR-029.jpg  used on input line 8852.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [416
+
+ <./TR-029.jpg>]
+<TR-030.jpg, id=4234, 1154.3125pt x 742.775pt>
+File: TR-030.jpg Graphic file (type jpg)
+<use TR-030.jpg>
+Package pdftex.def Info: TR-030.jpg  used on input line 8873.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [417
+
+ <./TR-030.jpg>]
+<TR-031.jpg, id=4239, 1154.3125pt x 742.775pt>
+File: TR-031.jpg Graphic file (type jpg)
+<use TR-031.jpg>
+Package pdftex.def Info: TR-031.jpg  used on input line 8894.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [418
+
+ <./TR-031.jpg>]
+<TR-032.jpg, id=4244, 1154.3125pt x 742.775pt>
+File: TR-032.jpg Graphic file (type jpg)
+<use TR-032.jpg>
+Package pdftex.def Info: TR-032.jpg  used on input line 8915.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [419
+
+ <./TR-032.jpg>]
+<TR-033.jpg, id=4249, 1154.3125pt x 742.775pt>
+File: TR-033.jpg Graphic file (type jpg)
+<use TR-033.jpg>
+Package pdftex.def Info: TR-033.jpg  used on input line 8936.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [420
+
+ <./TR-033.jpg>]
+<TR-034.jpg, id=4255, 1154.3125pt x 742.775pt>
+File: TR-034.jpg Graphic file (type jpg)
+<use TR-034.jpg>
+Package pdftex.def Info: TR-034.jpg  used on input line 8957.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[421
+
+ <./TR-034.jpg>]
+<TR-035.jpg, id=4260, 1154.3125pt x 742.775pt>
+File: TR-035.jpg Graphic file (type jpg)
+<use TR-035.jpg>
+Package pdftex.def Info: TR-035.jpg  used on input line 8978.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [422
+
+ <./TR-035.jpg>]
+<TR-036.jpg, id=4265, 1154.3125pt x 742.775pt>
+File: TR-036.jpg Graphic file (type jpg)
+<use TR-036.jpg>
+Package pdftex.def Info: TR-036.jpg  used on input line 8999.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [423
+
+ <./TR-036.jpg>]
+<TR-037.jpg, id=4270, 1154.3125pt x 742.775pt>
+File: TR-037.jpg Graphic file (type jpg)
+<use TR-037.jpg>
+Package pdftex.def Info: TR-037.jpg  used on input line 9020.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [424
+
+ <./TR-037.jpg>]
+<TR-038.jpg, id=4275, 1154.3125pt x 742.775pt>
+File: TR-038.jpg Graphic file (type jpg)
+<use TR-038.jpg>
+Package pdftex.def Info: TR-038.jpg  used on input line 9041.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [425
+
+ <./TR-038.jpg>]
+<TR-039.jpg, id=4280, 1154.3125pt x 742.775pt>
+File: TR-039.jpg Graphic file (type jpg)
+<use TR-039.jpg>
+Package pdftex.def Info: TR-039.jpg  used on input line 9062.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [426
+
+ <./TR-039.jpg>]
+<TR-040.jpg, id=4286, 1154.3125pt x 742.775pt>
+File: TR-040.jpg Graphic file (type jpg)
+<use TR-040.jpg>
+Package pdftex.def Info: TR-040.jpg  used on input line 9083.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [427
+
+ <./TR-040.jpg>]
+<TR-041.jpg, id=4291, 1154.3125pt x 742.775pt>
+File: TR-041.jpg Graphic file (type jpg)
+<use TR-041.jpg>
+Package pdftex.def Info: TR-041.jpg  used on input line 9104.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [428
+
+ <./TR-041.jpg>]
+<TR-042.jpg, id=4296, 1154.3125pt x 742.775pt>
+File: TR-042.jpg Graphic file (type jpg)
+<use TR-042.jpg>
+Package pdftex.def Info: TR-042.jpg  used on input line 9125.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [429
+
+ <./TR-042.jpg>]
+<TR-043.jpg, id=4301, 1154.3125pt x 742.775pt>
+File: TR-043.jpg Graphic file (type jpg)
+<use TR-043.jpg>
+Package pdftex.def Info: TR-043.jpg  used on input line 9146.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [430
+
+ <./TR-043.jpg>]
+<TR-044.jpg, id=4306, 1154.3125pt x 742.775pt>
+File: TR-044.jpg Graphic file (type jpg)
+<use TR-044.jpg>
+Package pdftex.def Info: TR-044.jpg  used on input line 9167.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [431
+
+ <./TR-044.jpg>]
+<TR-045.jpg, id=4311, 1154.3125pt x 742.775pt>
+File: TR-045.jpg Graphic file (type jpg)
+<use TR-045.jpg>
+Package pdftex.def Info: TR-045.jpg  used on input line 9188.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[432
+
+ <./TR-045.jpg>]
+<TR-046.jpg, id=4317, 1154.3125pt x 742.775pt>
+File: TR-046.jpg Graphic file (type jpg)
+<use TR-046.jpg>
+Package pdftex.def Info: TR-046.jpg  used on input line 9209.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [433
+
+ <./TR-046.jpg>]
+<TR-047.jpg, id=4322, 1154.3125pt x 742.775pt>
+File: TR-047.jpg Graphic file (type jpg)
+<use TR-047.jpg>
+Package pdftex.def Info: TR-047.jpg  used on input line 9230.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [434
+
+ <./TR-047.jpg>]
+<TR-048.jpg, id=4327, 1154.3125pt x 742.775pt>
+File: TR-048.jpg Graphic file (type jpg)
+<use TR-048.jpg>
+Package pdftex.def Info: TR-048.jpg  used on input line 9251.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [435
+
+ <./TR-048.jpg>]
+<TR-049.jpg, id=4332, 1154.3125pt x 742.775pt>
+File: TR-049.jpg Graphic file (type jpg)
+<use TR-049.jpg>
+Package pdftex.def Info: TR-049.jpg  used on input line 9272.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [436
+
+ <./TR-049.jpg>]
+<TR-050.jpg, id=4337, 1154.3125pt x 742.775pt>
+File: TR-050.jpg Graphic file (type jpg)
+<use TR-050.jpg>
+Package pdftex.def Info: TR-050.jpg  used on input line 9293.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [437
+
+ <./TR-050.jpg>]
+<TR-051.jpg, id=4342, 1154.3125pt x 742.775pt>
+File: TR-051.jpg Graphic file (type jpg)
+<use TR-051.jpg>
+Package pdftex.def Info: TR-051.jpg  used on input line 9314.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [438
+
+ <./TR-051.jpg>]
+<TR-052.jpg, id=4348, 1154.3125pt x 742.775pt>
+File: TR-052.jpg Graphic file (type jpg)
+<use TR-052.jpg>
+Package pdftex.def Info: TR-052.jpg  used on input line 9335.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [439
+
+ <./TR-052.jpg>]
+<TR-053.jpg, id=4353, 1154.3125pt x 742.775pt>
+File: TR-053.jpg Graphic file (type jpg)
+<use TR-053.jpg>
+Package pdftex.def Info: TR-053.jpg  used on input line 9356.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [440
+
+ <./TR-053.jpg>]
+<TR-054.jpg, id=4358, 1154.3125pt x 742.775pt>
+File: TR-054.jpg Graphic file (type jpg)
+<use TR-054.jpg>
+Package pdftex.def Info: TR-054.jpg  used on input line 9377.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [441
+
+ <./TR-054.jpg>]
+<TR-055.jpg, id=4363, 1154.3125pt x 742.775pt>
+File: TR-055.jpg Graphic file (type jpg)
+<use TR-055.jpg>
+Package pdftex.def Info: TR-055.jpg  used on input line 9398.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [442
+
+ <./TR-055.jpg>]
+<TR-056.jpg, id=4368, 1154.3125pt x 742.775pt>
+File: TR-056.jpg Graphic file (type jpg)
+<use TR-056.jpg>
+Package pdftex.def Info: TR-056.jpg  used on input line 9419.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[443
+
+ <./TR-056.jpg>]
+<TR-057.jpg, id=4373, 1154.3125pt x 742.775pt>
+File: TR-057.jpg Graphic file (type jpg)
+<use TR-057.jpg>
+Package pdftex.def Info: TR-057.jpg  used on input line 9440.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [444
+
+ <./TR-057.jpg>]
+<TR-058.jpg, id=4379, 1154.3125pt x 742.775pt>
+File: TR-058.jpg Graphic file (type jpg)
+<use TR-058.jpg>
+Package pdftex.def Info: TR-058.jpg  used on input line 9461.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [445
+
+ <./TR-058.jpg>]
+<TR-059.jpg, id=4384, 1154.3125pt x 742.775pt>
+File: TR-059.jpg Graphic file (type jpg)
+<use TR-059.jpg>
+Package pdftex.def Info: TR-059.jpg  used on input line 9482.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [446
+
+ <./TR-059.jpg>]
+<TR-060.jpg, id=4389, 1154.3125pt x 742.775pt>
+File: TR-060.jpg Graphic file (type jpg)
+<use TR-060.jpg>
+Package pdftex.def Info: TR-060.jpg  used on input line 9503.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [447
+
+ <./TR-060.jpg>]
+<TR-061.jpg, id=4394, 1154.3125pt x 742.775pt>
+File: TR-061.jpg Graphic file (type jpg)
+<use TR-061.jpg>
+Package pdftex.def Info: TR-061.jpg  used on input line 9524.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [448
+
+ <./TR-061.jpg>]
+<TR-062.jpg, id=4399, 1154.3125pt x 742.775pt>
+File: TR-062.jpg Graphic file (type jpg)
+<use TR-062.jpg>
+Package pdftex.def Info: TR-062.jpg  used on input line 9545.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [449
+
+ <./TR-062.jpg>]
+<TR-063.jpg, id=4404, 1154.3125pt x 742.775pt>
+File: TR-063.jpg Graphic file (type jpg)
+<use TR-063.jpg>
+Package pdftex.def Info: TR-063.jpg  used on input line 9566.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [450
+
+ <./TR-063.jpg>]
+<TR-064.jpg, id=4410, 1154.3125pt x 742.775pt>
+File: TR-064.jpg Graphic file (type jpg)
+<use TR-064.jpg>
+Package pdftex.def Info: TR-064.jpg  used on input line 9587.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [451
+
+ <./TR-064.jpg>]
+<TR-065.jpg, id=4415, 1154.3125pt x 742.775pt>
+File: TR-065.jpg Graphic file (type jpg)
+<use TR-065.jpg>
+Package pdftex.def Info: TR-065.jpg  used on input line 9608.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [452
+
+ <./TR-065.jpg>]
+<TR-066.jpg, id=4420, 1154.3125pt x 742.775pt>
+File: TR-066.jpg Graphic file (type jpg)
+<use TR-066.jpg>
+Package pdftex.def Info: TR-066.jpg  used on input line 9629.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [453
+
+ <./TR-066.jpg>]
+<TR-067.jpg, id=4425, 1154.3125pt x 742.775pt>
+File: TR-067.jpg Graphic file (type jpg)
+<use TR-067.jpg>
+Package pdftex.def Info: TR-067.jpg  used on input line 9650.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[454
+
+ <./TR-067.jpg>]
+<TR-068.jpg, id=4430, 1154.3125pt x 742.775pt>
+File: TR-068.jpg Graphic file (type jpg)
+<use TR-068.jpg>
+Package pdftex.def Info: TR-068.jpg  used on input line 9671.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [455
+
+ <./TR-068.jpg>]
+<TR-069.jpg, id=4435, 1154.3125pt x 742.775pt>
+File: TR-069.jpg Graphic file (type jpg)
+<use TR-069.jpg>
+Package pdftex.def Info: TR-069.jpg  used on input line 9692.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [456
+
+ <./TR-069.jpg>]
+<TR-070.jpg, id=4441, 1154.3125pt x 742.775pt>
+File: TR-070.jpg Graphic file (type jpg)
+<use TR-070.jpg>
+Package pdftex.def Info: TR-070.jpg  used on input line 9713.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [457
+
+ <./TR-070.jpg>]
+<TR-071.jpg, id=4446, 1154.3125pt x 742.775pt>
+File: TR-071.jpg Graphic file (type jpg)
+<use TR-071.jpg>
+Package pdftex.def Info: TR-071.jpg  used on input line 9734.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [458
+
+ <./TR-071.jpg>]
+<TR-072.jpg, id=4451, 1154.3125pt x 742.775pt>
+File: TR-072.jpg Graphic file (type jpg)
+<use TR-072.jpg>
+Package pdftex.def Info: TR-072.jpg  used on input line 9755.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [459
+
+ <./TR-072.jpg>]
+<TR-073.jpg, id=4456, 1154.3125pt x 742.775pt>
+File: TR-073.jpg Graphic file (type jpg)
+<use TR-073.jpg>
+Package pdftex.def Info: TR-073.jpg  used on input line 9776.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [460
+
+ <./TR-073.jpg>]
+<TR-074.jpg, id=4461, 1154.3125pt x 742.775pt>
+File: TR-074.jpg Graphic file (type jpg)
+<use TR-074.jpg>
+Package pdftex.def Info: TR-074.jpg  used on input line 9797.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [461
+
+ <./TR-074.jpg>]
+<TR-075.jpg, id=4466, 1154.3125pt x 742.775pt>
+File: TR-075.jpg Graphic file (type jpg)
+<use TR-075.jpg>
+Package pdftex.def Info: TR-075.jpg  used on input line 9818.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [462
+
+ <./TR-075.jpg>]
+<TR-076.jpg, id=4472, 1154.3125pt x 742.775pt>
+File: TR-076.jpg Graphic file (type jpg)
+<use TR-076.jpg>
+Package pdftex.def Info: TR-076.jpg  used on input line 9839.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [463
+
+ <./TR-076.jpg>]
+<TR-077.jpg, id=4477, 1154.3125pt x 742.775pt>
+File: TR-077.jpg Graphic file (type jpg)
+<use TR-077.jpg>
+Package pdftex.def Info: TR-077.jpg  used on input line 9861.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [464
+
+ <./TR-077.jpg>]
+<TR-078.jpg, id=4482, 1154.3125pt x 742.775pt>
+File: TR-078.jpg Graphic file (type jpg)
+<use TR-078.jpg>
+Package pdftex.def Info: TR-078.jpg  used on input line 9882.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[465
+
+ <./TR-078.jpg>]
+<TR-079.jpg, id=4487, 1154.3125pt x 742.775pt>
+File: TR-079.jpg Graphic file (type jpg)
+<use TR-079.jpg>
+Package pdftex.def Info: TR-079.jpg  used on input line 9903.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [466
+
+ <./TR-079.jpg>]
+<TR-080.jpg, id=4492, 1154.3125pt x 742.775pt>
+File: TR-080.jpg Graphic file (type jpg)
+<use TR-080.jpg>
+Package pdftex.def Info: TR-080.jpg  used on input line 9924.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [467
+
+ <./TR-080.jpg>]
+<TR-081.jpg, id=4497, 1154.3125pt x 742.775pt>
+File: TR-081.jpg Graphic file (type jpg)
+<use TR-081.jpg>
+Package pdftex.def Info: TR-081.jpg  used on input line 9945.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [468
+
+ <./TR-081.jpg>]
+<TR-082.jpg, id=4503, 1154.3125pt x 742.775pt>
+File: TR-082.jpg Graphic file (type jpg)
+<use TR-082.jpg>
+Package pdftex.def Info: TR-082.jpg  used on input line 9967.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [469
+
+ <./TR-082.jpg>]
+<TR-083.jpg, id=4508, 1154.3125pt x 742.775pt>
+File: TR-083.jpg Graphic file (type jpg)
+<use TR-083.jpg>
+Package pdftex.def Info: TR-083.jpg  used on input line 9988.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [470
+
+ <./TR-083.jpg>]
+<TR-084.jpg, id=4513, 1154.3125pt x 742.775pt>
+File: TR-084.jpg Graphic file (type jpg)
+<use TR-084.jpg>
+Package pdftex.def Info: TR-084.jpg  used on input line 10009.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [471
+
+ <./TR-084.jpg>]
+<TR-085.jpg, id=4518, 1154.3125pt x 742.775pt>
+File: TR-085.jpg Graphic file (type jpg)
+<use TR-085.jpg>
+Package pdftex.def Info: TR-085.jpg  used on input line 10030.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [472
+
+ <./TR-085.jpg>]
+<TR-086.jpg, id=4523, 1154.3125pt x 742.775pt>
+File: TR-086.jpg Graphic file (type jpg)
+<use TR-086.jpg>
+Package pdftex.def Info: TR-086.jpg  used on input line 10051.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [473
+
+ <./TR-086.jpg>]
+<TR-087.jpg, id=4528, 1154.3125pt x 742.775pt>
+File: TR-087.jpg Graphic file (type jpg)
+<use TR-087.jpg>
+Package pdftex.def Info: TR-087.jpg  used on input line 10072.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [474
+
+ <./TR-087.jpg>]
+<TR-088.jpg, id=4534, 1154.3125pt x 742.775pt>
+File: TR-088.jpg Graphic file (type jpg)
+<use TR-088.jpg>
+Package pdftex.def Info: TR-088.jpg  used on input line 10093.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [475
+
+ <./TR-088.jpg>]
+<TR-089.jpg, id=4539, 1154.3125pt x 742.775pt>
+File: TR-089.jpg Graphic file (type jpg)
+<use TR-089.jpg>
+Package pdftex.def Info: TR-089.jpg  used on input line 10114.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[476
+
+ <./TR-089.jpg>]
+<TR-090.jpg, id=4544, 1154.3125pt x 742.775pt>
+File: TR-090.jpg Graphic file (type jpg)
+<use TR-090.jpg>
+Package pdftex.def Info: TR-090.jpg  used on input line 10135.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [477
+
+ <./TR-090.jpg>]
+<TR-091.jpg, id=4549, 1154.3125pt x 742.775pt>
+File: TR-091.jpg Graphic file (type jpg)
+<use TR-091.jpg>
+Package pdftex.def Info: TR-091.jpg  used on input line 10156.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [478
+
+ <./TR-091.jpg>]
+<TR-092.jpg, id=4554, 1154.3125pt x 742.775pt>
+File: TR-092.jpg Graphic file (type jpg)
+<use TR-092.jpg>
+Package pdftex.def Info: TR-092.jpg  used on input line 10177.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [479
+
+ <./TR-092.jpg>]
+<TR-093.jpg, id=4559, 1154.3125pt x 742.775pt>
+File: TR-093.jpg Graphic file (type jpg)
+<use TR-093.jpg>
+Package pdftex.def Info: TR-093.jpg  used on input line 10198.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [480
+
+ <./TR-093.jpg>]
+<TR-094.jpg, id=4565, 1154.3125pt x 742.775pt>
+File: TR-094.jpg Graphic file (type jpg)
+<use TR-094.jpg>
+Package pdftex.def Info: TR-094.jpg  used on input line 10219.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [481
+
+ <./TR-094.jpg>]
+<TR-095.jpg, id=4570, 1154.3125pt x 742.775pt>
+File: TR-095.jpg Graphic file (type jpg)
+<use TR-095.jpg>
+Package pdftex.def Info: TR-095.jpg  used on input line 10240.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [482
+
+ <./TR-095.jpg>]
+<TR-096.jpg, id=4575, 1154.3125pt x 742.775pt>
+File: TR-096.jpg Graphic file (type jpg)
+<use TR-096.jpg>
+Package pdftex.def Info: TR-096.jpg  used on input line 10261.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [483
+
+ <./TR-096.jpg>]
+<TR-097.jpg, id=4580, 1154.3125pt x 742.775pt>
+File: TR-097.jpg Graphic file (type jpg)
+<use TR-097.jpg>
+Package pdftex.def Info: TR-097.jpg  used on input line 10282.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [484
+
+ <./TR-097.jpg>]
+<TR-098.jpg, id=4585, 1154.3125pt x 742.775pt>
+File: TR-098.jpg Graphic file (type jpg)
+<use TR-098.jpg>
+Package pdftex.def Info: TR-098.jpg  used on input line 10303.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [485
+
+ <./TR-098.jpg>]
+<TR-099.jpg, id=4590, 1154.3125pt x 742.775pt>
+File: TR-099.jpg Graphic file (type jpg)
+<use TR-099.jpg>
+Package pdftex.def Info: TR-099.jpg  used on input line 10324.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [486
+
+ <./TR-099.jpg>]
+<TR-100.jpg, id=4596, 1154.3125pt x 742.775pt>
+File: TR-100.jpg Graphic file (type jpg)
+<use TR-100.jpg>
+Package pdftex.def Info: TR-100.jpg  used on input line 10345.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[487
+
+ <./TR-100.jpg>]
+<TR-101.jpg, id=4601, 1154.3125pt x 742.775pt>
+File: TR-101.jpg Graphic file (type jpg)
+<use TR-101.jpg>
+Package pdftex.def Info: TR-101.jpg  used on input line 10366.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [488
+
+ <./TR-101.jpg>]
+<TR-102.jpg, id=4606, 1154.3125pt x 742.775pt>
+File: TR-102.jpg Graphic file (type jpg)
+<use TR-102.jpg>
+Package pdftex.def Info: TR-102.jpg  used on input line 10387.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [489
+
+ <./TR-102.jpg>]
+<TR-103.jpg, id=4611, 1154.3125pt x 742.775pt>
+File: TR-103.jpg Graphic file (type jpg)
+<use TR-103.jpg>
+Package pdftex.def Info: TR-103.jpg  used on input line 10408.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [490
+
+ <./TR-103.jpg>]
+<TR-104.jpg, id=4616, 1154.3125pt x 742.775pt>
+File: TR-104.jpg Graphic file (type jpg)
+<use TR-104.jpg>
+Package pdftex.def Info: TR-104.jpg  used on input line 10429.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [491
+
+ <./TR-104.jpg>]
+<TR-105.jpg, id=4621, 1154.3125pt x 742.775pt>
+File: TR-105.jpg Graphic file (type jpg)
+<use TR-105.jpg>
+Package pdftex.def Info: TR-105.jpg  used on input line 10450.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [492
+
+ <./TR-105.jpg>]
+<TR-106.jpg, id=4627, 1154.3125pt x 742.775pt>
+File: TR-106.jpg Graphic file (type jpg)
+<use TR-106.jpg>
+Package pdftex.def Info: TR-106.jpg  used on input line 10471.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [493
+
+ <./TR-106.jpg>]
+<TR-107.jpg, id=4632, 1154.3125pt x 742.775pt>
+File: TR-107.jpg Graphic file (type jpg)
+<use TR-107.jpg>
+Package pdftex.def Info: TR-107.jpg  used on input line 10493.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [494
+
+ <./TR-107.jpg>]
+<TR-108.jpg, id=4637, 1154.3125pt x 742.775pt>
+File: TR-108.jpg Graphic file (type jpg)
+<use TR-108.jpg>
+Package pdftex.def Info: TR-108.jpg  used on input line 10515.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [495
+
+ <./TR-108.jpg>]
+<TR-109.jpg, id=4642, 1154.3125pt x 742.775pt>
+File: TR-109.jpg Graphic file (type jpg)
+<use TR-109.jpg>
+Package pdftex.def Info: TR-109.jpg  used on input line 10536.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [496
+
+ <./TR-109.jpg>]
+<TR-110.jpg, id=4647, 1154.3125pt x 742.775pt>
+File: TR-110.jpg Graphic file (type jpg)
+<use TR-110.jpg>
+Package pdftex.def Info: TR-110.jpg  used on input line 10557.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [497
+
+ <./TR-110.jpg>]
+<TR-111.jpg, id=4652, 1154.3125pt x 742.775pt>
+File: TR-111.jpg Graphic file (type jpg)
+<use TR-111.jpg>
+Package pdftex.def Info: TR-111.jpg  used on input line 10578.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[498
+
+ <./TR-111.jpg>]
+<TR-112.jpg, id=4658, 1154.3125pt x 742.775pt>
+File: TR-112.jpg Graphic file (type jpg)
+<use TR-112.jpg>
+Package pdftex.def Info: TR-112.jpg  used on input line 10599.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [499
+
+ <./TR-112.jpg>]
+<TR-113.jpg, id=4663, 1154.3125pt x 742.775pt>
+File: TR-113.jpg Graphic file (type jpg)
+<use TR-113.jpg>
+Package pdftex.def Info: TR-113.jpg  used on input line 10620.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [500
+
+ <./TR-113.jpg>]
+<TR-114.jpg, id=4668, 1154.3125pt x 742.775pt>
+File: TR-114.jpg Graphic file (type jpg)
+<use TR-114.jpg>
+Package pdftex.def Info: TR-114.jpg  used on input line 10641.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [501
+
+ <./TR-114.jpg>]
+<TR-115.jpg, id=4673, 1154.3125pt x 742.775pt>
+File: TR-115.jpg Graphic file (type jpg)
+<use TR-115.jpg>
+Package pdftex.def Info: TR-115.jpg  used on input line 10662.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [502
+
+ <./TR-115.jpg>]
+<TR-116.jpg, id=4678, 1154.3125pt x 742.775pt>
+File: TR-116.jpg Graphic file (type jpg)
+<use TR-116.jpg>
+Package pdftex.def Info: TR-116.jpg  used on input line 10684.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [503
+
+ <./TR-116.jpg>]
+<TR-117.jpg, id=4683, 1154.3125pt x 742.775pt>
+File: TR-117.jpg Graphic file (type jpg)
+<use TR-117.jpg>
+Package pdftex.def Info: TR-117.jpg  used on input line 10706.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [504
+
+ <./TR-117.jpg>]
+<TR-118.jpg, id=4689, 1154.3125pt x 742.775pt>
+File: TR-118.jpg Graphic file (type jpg)
+<use TR-118.jpg>
+Package pdftex.def Info: TR-118.jpg  used on input line 10727.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [505
+
+ <./TR-118.jpg>]
+<TR-119.jpg, id=4694, 1154.3125pt x 742.775pt>
+File: TR-119.jpg Graphic file (type jpg)
+<use TR-119.jpg>
+Package pdftex.def Info: TR-119.jpg  used on input line 10748.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [506
+
+ <./TR-119.jpg>]
+<TR-120.jpg, id=4699, 1154.3125pt x 742.775pt>
+File: TR-120.jpg Graphic file (type jpg)
+<use TR-120.jpg>
+Package pdftex.def Info: TR-120.jpg  used on input line 10769.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [507
+
+ <./TR-120.jpg>]
+<TR-121.jpg, id=4704, 1154.3125pt x 742.775pt>
+File: TR-121.jpg Graphic file (type jpg)
+<use TR-121.jpg>
+Package pdftex.def Info: TR-121.jpg  used on input line 10790.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [508
+
+ <./TR-121.jpg>]
+<TR-122.jpg, id=4709, 1154.3125pt x 742.775pt>
+File: TR-122.jpg Graphic file (type jpg)
+<use TR-122.jpg>
+Package pdftex.def Info: TR-122.jpg  used on input line 10811.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+
+[509
+
+ <./TR-122.jpg>]
+<TR-123.jpg, id=4714, 1154.3125pt x 742.775pt>
+File: TR-123.jpg Graphic file (type jpg)
+<use TR-123.jpg>
+Package pdftex.def Info: TR-123.jpg  used on input line 10832.
+(pdftex.def)             Requested size: 442.1836pt x 284.53552pt.
+ [510
+
+ <./TR-123.jpg>]
+Underfull \hbox (badness 1205) in paragraph at lines 10866--10867
+[]|\T1/cmr/m/n/9 Retired phys-i-
+ []
+
+
+Underfull \hbox (badness 1205) in paragraph at lines 10867--10868
+[]|\T1/cmr/m/n/9 Retired phys-i-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10892--10892
+[]|\T1/cmr/bx/n/9 Overlap
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10892--10892
+[]|\T1/cmr/bx/n/9 New name
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10895--10895
+[]|\T1/cmr/bx/n/9 Overlap
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10895--10895
+[]|\T1/cmr/bx/n/9 New name
+ []
+
+[511
+
+]
+Underfull \hbox (badness 5345) in paragraph at lines 10924--10924
+\T1/cmr/m/n/9 clude sym-met-ric and one-
+ []
+
+
+Underfull \hbox (badness 1931) in paragraph at lines 10924--10924
+\T1/cmr/m/n/9 pads; re-al-is-tic bolted foot con-
+ []
+
+
+Underfull \hbox (badness 1874) in paragraph at lines 10924--10924
+\T1/cmr/m/n/9 tact/preload and ap-proved weld
+ []
+
+
+Underfull \hbox (badness 1377) in paragraph at lines 10924--10925
+\T1/cmr/m/n/9 ideal con-straint, fork open-
+ []
+
+
+Underfull \hbox (badness 1762) in paragraph at lines 10924--10925
+\T1/cmr/m/n/9 global com-pli-ance; com-pare
+ []
+
+
+Underfull \hbox (badness 3375) in paragraph at lines 10925--10925
+[]|\T1/cmr/m/n/9 Measured ra-dial/axial load,
+ []
+
+
+Underfull \hbox (badness 5245) in paragraph at lines 10925--10926
+[]|\T1/cmr/m/n/9 Recover equiv-a-lent/principal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10925--10926
+\T1/cmr/m/n/9 stress, bend-ing and seat
+ []
+
+
+Underfull \hbox (badness 1590) in paragraph at lines 10925--10926
+\T1/cmr/m/n/9 dis-place-ment; use cat-a-logue
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10926--10926
+[]|\T1/cmr/m/n/9 Measured climb/stop re-ac-
+ []
+
+
+Underfull \hbox (badness 5316) in paragraph at lines 10926--10926
+\T1/cmr/m/n/9 tions, brake re-sponse and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10927--10927
+[]|\T1/cmr/m/n/9 TR-S01 ex-tended
+ []
+
+
+Underfull \hbox (badness 7685) in paragraph at lines 10927--10928
+[]|\T1/cmr/m/n/9 Calibrate loaded de-flec-tion
+ []
+
+
+Underfull \hbox (badness 5908) in paragraph at lines 10928--10928
+[]|\T1/cmr/m/n/9 TR-S02 chas-sis and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10928--10928
+\T1/cmr/m/n/9 brak-ing torque by wheel,
+ []
+
+
+Underfull \hbox (badness 1817) in paragraph at lines 10928--10929
+\T1/cmr/m/n/9 cy-cle stress and per-ma-nent
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10929--10929
+[]|\T1/cmr/m/n/9 Both: buck-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10929--10929
+[]|\T1/cmr/m/n/9 Validate fix-tures, stress-strain
+ []
+
+
+Underfull \hbox (badness 2503) in paragraph at lines 10929--10929
+\T1/cmr/m/n/9 curve, con-tact/opening, ge-o-met-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10929--10929
+\T1/cmr/m/n/9 ric im-per-fec-tions and en-ergy
+ []
+
+
+Underfull \hbox (badness 5711) in paragraph at lines 10929--10930
+[]|\T1/cmr/m/n/9 Eigenvalue modes are not
+ []
+
+[512]
+Underfull \hbox (badness 1320) in paragraph at lines 10946--10946
+\T1/cmr/m/n/9 tured as-sem-blies, sam-ple wheel nor-mal
+ []
+
+
+Underfull \hbox (badness 2326) in paragraph at lines 10947--10947
+[]|\T1/cmr/m/n/9 Wheel torque/speed/current, grade ac-
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 10948--10948
+\T1/cmr/m/n/9 weld pro-ce-dure, fas-tener class, ac-tual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10949--10949
+[]|\T1/cmr/m/n/9 Exact mo-tor cylin-ders bear-
+ []
+
+
+Underfull \hbox (badness 6592) in paragraph at lines 10949--10949
+\T1/cmr/m/n/9 ings/belts/valves/quill com-po-nents and
+ []
+
+
+Underfull \hbox (badness 1019) in paragraph at lines 10951--10951
+[]|\T1/cmr/m/n/9 Rear sup-port mech-a-nism and true lat-
+ []
+
+
+Underfull \hbox (badness 1668) in paragraph at lines 10952--10952
+[]|\T1/cmr/m/n/9 Actual paired sys-tem with loads, car-
+ []
+
+
+Underfull \hbox (badness 2096) in paragraph at lines 10952--10953
+[]|\T1/cmr/m/n/9 Reproduce di-rect hand-off and set-tle clear-ances.
+ []
+
+
+Underfull \hbox (badness 5189) in paragraph at lines 10953--10953
+[]|\T1/cmr/m/n/9 Native draw-ing and
+ []
+
+
+Underfull \hbox (badness 1648) in paragraph at lines 10953--10954
+\T1/cmr/m/n/9 tolerance-controlled sec-tions, crit-i-cal de-tail/stress
+ []
+
+[513] (dossier.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+ ***********
+
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 1.83pt have occurred.
+
+Package rerunfilecheck Info: File `dossier.out' has not changed.
+(rerunfilecheck)             Checksum: 3281D2042DF7B35C94DBEF71587F76F0;4968.
+ ) 
+Here is how much of TeX's memory you used:
+ 16393 strings out of 474486
+ 249584 string characters out of 5745172
+ 2214542 words of memory out of 5000000
+ 36982 multiletter control sequences out of 15000+600000
+ 579399 words of font info for 75 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 75i,12n,79p,1353b,597s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm080
+0.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsx
+0800.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\e
+ctt1000.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
+0\ecbx0900.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
+i600\ecrm0900.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi600\ecbx1200.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ecti1000.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\ecbx1000.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour/jk
+nappen/ec/dpi600\tcss0800.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\ecss0800.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/ljf
+our/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/pk/
+ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\HP\AppData\Local\MiKTeX\fonts/
+pk/ljfour/jknappen/ec/dpi600\ecss1000.pk> <C:\Users\HP\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecsx1000.pk> <C:\Users\HP\AppData\Local\MiKTeX\
+fonts/pk/ljfour/jknappen/ec/dpi600\tcss0900.pk> <C:\Users\HP\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsx1200.pk> <C:\Users\HP\AppData\Local\M
+iKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecss0900.pk> <C:\Users\HP\AppData\Loca
+l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsx3583.pk> <C:\Users\HP\AppData\L
+ocal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecss1200.pk> <C:\Users\HP\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsx1440.pk><C:/Users/HP/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/H
+P/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/U
+sers/HP/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb
+><C:/Users/HP/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi
+7.pfb><C:/Users/HP/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmr10.pfb><C:/Users/HP/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr7.pfb><C:/Users/HP/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmsy10.pfb><C:/Users/HP/AppData/Local/Programs/MiKTeX/fonts/type1/pub
+lic/amsfonts/cm/cmsy7.pfb>
+Output written on dossier.pdf (514 pages, 18772068 bytes).
+PDF statistics:
+ 5939 PDF objects out of 6186 (max. 8388607)
+ 1529 named destinations out of 1728 (max. 500000)
+ 2574 words of extra memory for PDF output out of 10000 (max. 10000000)
+

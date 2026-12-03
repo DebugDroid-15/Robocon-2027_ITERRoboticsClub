@@ -1,0 +1,10 @@
+# Arena Provenance Summary (Checkpoint 5)
+arena_id: "robocon_2027_provisional"
+official_rulebook_v1_1_pdf_local: false
+official_field_appendix_v1_1_pdf_local: false
+rulebook_sha256_cited_in_brief: "3fb22ecea1ac7216d63cb9043707a2d61d1d1213cd2d59641bd2386f63fefe14"
+appendix_sha256_cited_in_brief: "2dfdbb57d43611a56cde31b11ddd7be6af0f5f56952a65c9990d86e8142e4414"
+evidence_status: "PROVISIONAL"
+notes:
+  - "Core dimensions (11x11m board, L1 6x6x0.6m, L2 3x3x0.9m, stairs 0.3x0.15x1.0m, 3.5m ramp, pillars, Earth/Sky/Mustika sizes/masses) come from IMPL_BRIEF Section E3."
+  - "Exact X/Y coordinates of zones, ramp orientation, and friction coefficients remain PROVISIONAL pending local Field Appendix V1.1 PDF cross-check and physical bench measurements."

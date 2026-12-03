@@ -1,0 +1,10 @@
+robot_id: "tr"
+fidelity_tier: "TIER_1_SYNTHETIC_FIXTURE"
+source: "IMPL_BRIEF Section B + synthetic 25kg fixture"
+wheel_radius_m: 0.076
+track_width_m: 0.600
+wheelbase_m: 0.354
+synthetic_fixture_mass_kg:
+  value: 25.0
+  status: "SYNTHETIC_FIXTURE"
+  note: "Artificial fixture mass for Gazebo rigid-body stepping; real TR-27 physical mass (U01) is UNRESOLVED."

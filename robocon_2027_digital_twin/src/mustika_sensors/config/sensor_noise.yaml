@@ -1,0 +1,14 @@
+noise_profiles:
+  synthetic_nominal:
+    classification: "synthetic_test_noise"
+    gaussian_stddev: 0.01
+    bias: 0.0
+    drift_per_s: 0.0
+    dropout_prob: 0.0
+  degraded_dropout:
+    classification: "synthetic_test_noise"
+    gaussian_stddev: 0.05
+    bias: 0.02
+    drift_per_s: 0.001
+    dropout_prob: 0.3
+source: "Checkpoint 8 synthetic noise & failure profiles"

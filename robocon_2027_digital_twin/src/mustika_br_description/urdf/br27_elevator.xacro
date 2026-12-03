@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="br27_elevator" params="prefix parent">
+    <joint name="${prefix}gantry_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}gantry_link"/>
+      <origin xyz="-0.102 0.0 0.353" rpy="0 0 0"/>
+    </joint>
+
+    <!-- Fixed elevator gantry: 153 x 380 x 586 mm -->
+    <link name="${prefix}gantry_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.153 0.380 0.586"/></geometry>
+        <material name="br_dark_frame"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.153 0.380 0.586"/></geometry>
+      </collision>
+    </link>
+
+    <!-- Native Joint A: 0 to 0.340 m along +Z -->
+    <joint name="${prefix}mast_joint" type="prismatic">
+      <parent link="${prefix}gantry_link"/>
+      <child link="${prefix}mast_link"/>
+      <origin xyz="0.017 0.0 0.114" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="0.0" upper="0.340" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}mast_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.071 0.349 0.600"/></geometry>
+        <material name="br_alu_silver"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.071 0.349 0.600"/></geometry>
+      </collision>
+    </link>
+
+    <!-- Native Joint B: -0.018 to +0.445 m along -Z -->
+    <joint name="${prefix}carriage_joint" type="prismatic">
+      <parent link="${prefix}mast_link"/>
+      <child link="${prefix}carriage_link"/>
+      <origin xyz="0.175 0.0 0.139" rpy="0 0 0"/>
+      <axis xyz="0 0 -1"/>
+      <limit lower="-0.018" upper="0.445" effort="0.0" velocity="0.0"/>
+    </joint>
+
+    <link name="${prefix}carriage_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.310 0.340 0.101"/></geometry>
+        <material name="br_climb_teal"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.310 0.340 0.101"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+</robot>

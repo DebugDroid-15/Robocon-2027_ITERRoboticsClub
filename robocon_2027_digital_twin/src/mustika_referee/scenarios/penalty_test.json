@@ -1,0 +1,14 @@
+{
+  "scenario_id": "penalty_test",
+  "mode": "PROVISIONAL_TEST",
+  "ruleset_id": "provisional_test_v1",
+  "provenance": "PROVISIONAL",
+  "match_config": {"duration_s": 120.0, "robots": ["br27"]},
+  "initial_objects": [],
+  "events": [
+    {"event_id": "ev_pen_1", "timestamp_s": 8.0, "robot_id": "br27", "event_type": "BOUNDARY_VIOLATION", "source": "REFEREE_SYSTEM", "evidence_level": 3, "evidence_refs": ["boundary_guard"]}
+  ],
+  "expected_decisions": ["PROVISIONAL"],
+  "expected_score": -5,
+  "expected_final_state": "MATCH_COMPLETED"
+}

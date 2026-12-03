@@ -1,0 +1,70 @@
+# CAD / 3D Models & Meshes
+*.stl
+*.STL
+*.step
+*.stp
+*.iges
+*.igs
+*.obj
+*.fbx
+*.dae
+*.glb
+*.gltf
+*.blend
+*.sldprt
+*.sldasm
+*.ply
+*.3mf
+
+# Large Media, Recordings & Archives
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.bag
+*.db3
+*.mcap
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# ROS 2 / colcon / CMake build artifacts
+build/
+install/
+log/
+*.o
+*.so
+*.a
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Dashboard
+node_modules/
+dist/
+
+# Generated simulation & release artifacts
+robocon_2027_digital_twin/artifacts/runs/*
+robocon_2027_digital_twin/artifacts/reports/*
+robocon_2027_digital_twin/artifacts/figures/*
+robocon_2027_digital_twin/artifacts/recordings/*
+!robocon_2027_digital_twin/artifacts/runs/.gitkeep
+!robocon_2027_digital_twin/artifacts/reports/.gitkeep
+!robocon_2027_digital_twin/artifacts/figures/.gitkeep
+!robocon_2027_digital_twin/artifacts/recordings/.gitkeep
+
+# OS / IDE / Temp
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+review_runs/
+*.lck
+PCB/.history/

@@ -1,0 +1,4 @@
+completion_criteria:
+  require_all_steps_completed: true
+  require_safety_not_bypassed: true
+  blocked_simulation_never_passes: true

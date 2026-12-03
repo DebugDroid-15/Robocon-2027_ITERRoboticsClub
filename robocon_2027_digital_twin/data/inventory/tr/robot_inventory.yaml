@@ -1,0 +1,35 @@
+robot_id: "tr"
+name: "TR-27"
+role: "Transporter Robot"
+cad_source:
+  document: "MUSTIKA TR-27 | Transporter"
+  live_revision: "cloud v3 (timeline 295/295)"
+  historical_export: "Robocon/engineering_review_ljzrq7ou/TR_cad.json (version=2, timeline=295)"
+  unique_solids: 123
+  installed_instances: 285
+  cad_warnings: "Two live pattern/transform reference failures at timeline 286/294."
+dimensions_stowed_mm:
+  length: 687
+  width: 672
+  height: 670
+  cad_aabb_min_mm: [-336, -408, 0]
+  cad_aabb_max_mm: [336, 279, 670]
+mass_properties:
+  physical_mass_kg: null
+  physical_mass_status: "UNRESOLVED"
+  cad_card_mass_kg_diagnostic_only: 97.0098
+  cad_card_com_mm_diagnostic_only: [0.4207, 35.0384, 239.3527]
+  cad_card_note: "Nonphysical; all TR cards assigned Steel."
+drive_architecture:
+  type: "4-wheel A/B diagonal mecanum"
+  nominal_wheel_diameter_mm: 152.0
+  track_mm: 600.0
+  wheelbase_mm: 354.0
+  cad_wheel_centers_mm: ["X=+/-300, Y=-175 or +179, Z=76"]
+  wheel_axis_cad: "+X"
+native_joints:
+  A: { motion: "vertical_translation", axis_cad: "+Z", range_mm: [0, 415] }
+  B: { motion: "vertical_translation", axis_cad: "+Z", range_mm: [-352, 40] }
+  C: { motion: "boom_extension", axis_cad: "+Y", range_mm: [-200, 0] }
+  D: { motion: "wrist_roll", axis_cad: "+Y", range_deg: [0, 180] }
+  E: { motion: "vacuum_cup_deploy", axis_cad: "+Z", range_mm: [-44, 0] }

@@ -1,0 +1,9 @@
+{
+  "scenario": "multi_object_mission",
+  "robot": "br27",
+  "targets": [
+    {"object_class": "earth_block", "place_xy_m": [1.0, 0.5]},
+    {"object_class": "earth_block", "place_xy_m": [1.4, 0.5]}
+  ],
+  "expected_outcome": "COMPLETE"
+}

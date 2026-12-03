@@ -1,0 +1,4 @@
+provenance:
+  control_backend: "native_gazebo_harmonic_and_ros_gz_bridge"
+  ros2_control_status: "BLOCKED (missing ros-jazzy-gz-ros2-control and colcon)"
+  hardware_certification: "NONE (simulation-only software safety)"
