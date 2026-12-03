@@ -22,6 +22,12 @@
 
 ## 2. Original Robots — Mechanical & CAD Architecture
 
+| MUSTIKA BR-27 (Isometric 3D Export) | MUSTIKA TR-27 (Isometric 3D Export) |
+|---|---|
+| ![BR-27 Isometric](MUSTIKA_Original_Robots_Engineering_Library/Images/BR/01_Assembly_Views/BR_iso.jpg) | ![TR-27 Isometric](MUSTIKA_Original_Robots_Engineering_Library/Images/TR/01_Assembly_Views/TR_iso.jpg) |
+| ![BR-27 Exploded](MUSTIKA_Original_Robots_Engineering_Library/Images/BR/01_Assembly_Views/BR_explode.jpg) | ![TR-27 Exploded](MUSTIKA_Original_Robots_Engineering_Library/Images/TR/01_Assembly_Views/TR_explode.jpg) |
+| ![BR-27 Numbered Map](MUSTIKA_Original_Robots_Engineering_Library/Images/BR/01_Assembly_Views/BR_numbered_map.png) | ![TR-27 Numbered Map](MUSTIKA_Original_Robots_Engineering_Library/Images/TR/01_Assembly_Views/TR_numbered_map.png) |
+
 The submission covers the two original MUSTIKA 2027 competition robots without redesigning legacy mechanics:
 
 | Subsystem | MUSTIKA BR-27 (Builder Robot) | MUSTIKA TR-27 (Transporter Robot) |
